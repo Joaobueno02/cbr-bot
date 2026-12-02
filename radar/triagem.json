@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-02T10:09:47Z",
- "pauta_quando": "2026-12-02T10:09:46Z",
+ "quando": "2026-12-02T11:20:30Z",
+ "pauta_quando": "2026-12-02T11:20:29Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,22 +9,22 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 20,
-  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
-  "pedidos_hoje": 4
+  "avaliados_agora": 21,
+  "falhas_antes": null,
+  "pedidos_hoje": 5
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 131,
- "novos_3h": 9,
- "esquentaram": 0,
+ "total_assuntos": 136,
+ "novos_3h": 14,
+ "esquentaram": 2,
  "candidatos": [
   {
    "manchete": "Fabio Serapião: PF faz operação contra fraude em criptoativos; Paulo Guedes é investigado",
    "secoes": [
     "B"
    ],
-   "veiculos": 43,
-   "veiculos_3h": 2,
+   "veiculos": 44,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-01T22:09:30Z",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/pf-faz-operacao-sobre-suspeitas-de-fraudes-em-criptomoedas-e-paulo-guedes-e-investigado.shtml",
    "editoria": "politica",
@@ -73,127 +73,98 @@
    }
   },
   {
-   "manchete": "MP faz operação contra esquema do PCC para fraudar licitações e pagar propina a servidores de prefeituras da Grande SP",
+   "manchete": "PF investiga denúncias de que diretor da Anvisa criou esquema para liberar insumos de canetas emagrecedoras",
    "secoes": [
     "B",
-    "C-nacional"
+    "C-pesquisa"
    ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
+   "veiculos": 18,
+   "veiculos_3h": 16,
    "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/02/mp-faz-operacao-contra-esquema-do-pcc-para-fraudar-licitacoes-e-pagar-propina-a-servidores-de-prefeituras-da-grande-sp.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/02/pf-investiga-denuncias-de-que-diretor-da-anvisa-criou-esquema-para-liberar-insumos-de-canetas-emagrecedoras.ghtml",
    "editoria": "politica",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "propina"
-   ],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Operação contra fraude em licitações envolvendo o PCC.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Brasil registra queda histórica de HIV, aids e mortalidade, mas infecções aumentam entre mulheres",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 28,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-01T16:09:45Z",
-   "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/brasil-registra-primeira-queda-de-hiv-aids-e-mortes-em-40-anos-mas-infeccao-cresce-entre-mulheres.shtml",
-   "editoria": "saude",
    "nota": 4,
-   "esquentou": false,
+   "esquentou": true,
    "lente": [],
    "ia": {
     "editoria": "saude",
     "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Queda na mortalidade por HIV e aids no Brasil.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Ibama flagra queima de agrotóxicos, pista clandestina e crânios baleados em fazendas entre Mato Gro…",
-   "secoes": [
-    "C-pesquisa",
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPT3ppc0JVc1RIODM1a3l6bGNkTjVlZ1BZSzRsMDY0U2xFaGF1Y043NzVWSFI5WV9Ia1J1WTRoQ005SDMzV2JyTklkbGJrYVhVRV81ZlRBb1BRUGZpdWQ5ckhWUFNJc01rYzFLeDByRDJqVklrb0paeGdxZ0Vxcmota0NYVmZRVlNGNlNmZ2pLOHU2SzdMSWl5TzJqaXFmNlR2Snd1bEhqQmhKcEJUUUxfTmRNbWJqOTA5aTNvNWFzQVpUOXlBZzcxblBnXzNsOXl2bjVOZUlMdEVXVml5UVJMeUtqQW9NeG1EVXBpSTY5X3RVem8wNThzQ0lyVFpwWENWTmc0ZDYwZGNfZw?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "agrotoxic"
-   ],
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 2,
-    "P": 2,
+    "V": 3,
+    "P": 1,
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Ibama flagra crimes ambientais e trabalho ilegal em fazendas.",
-    "soma": 4
+    "motivo": "PF investiga diretor da Anvisa por canetas emagrecedoras.",
+    "soma": 5
    }
   },
   {
-   "manchete": "Ex-primeira-dama do Paraguai, esposa de Santiago Peña, é presa por suspeita de lavagem de dinheiro",
+   "manchete": "PF formaliza acordo na Interpol para criar força-tarefa contra crime organizado na América do Sul",
    "secoes": [
+    "B",
     "D-america_latina"
    ],
-   "veiculos": 23,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-01T20:09:54Z",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/01/ex-primeira-dama-do-paraguai-e-detida-por-suspeita-de-enriquecimento-ilicito.ghtml",
+   "veiculos": 30,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-01T22:09:30Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/01/pf-anuncia-forca-tarefa-sul-americana-para-combate-ao-crime-organizado.ghtml",
    "editoria": "america_latina",
-   "nota": 6,
+   "nota": 5,
+   "esquentou": true,
+   "lente": [],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 3,
+    "P": 1,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Força-tarefa da Interpol contra crime organizado.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Promotoria mira esquema de lavagem de dinheiro do PCC ligado a contratos de prefeituras da Grande São Paulo",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/promotoria-mira-esquema-de-lavagem-de-dinheiro-do-pcc-ligado-a-contratos-de-prefeituras-da-grande-sao-paulo.shtml",
+   "editoria": "politica",
+   "nota": 5,
    "esquentou": false,
    "lente": [
     "lavagem"
    ],
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "gerais",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Prisão de ex-primeira-dama no Paraguai por lavagem de dinheiro.",
+    "motivo": "Esquema do PCC em prefeituras da Grande SP.",
     "soma": 4
    }
   },
   {
-   "manchete": "Flávio Bolsonaro espalha suspeita de fraude eleitoral já desmentida por TSE -",
+   "manchete": "TSE analisará ação de Flávio contra Lula por fala sobre Justiça Eleitoral",
    "secoes": [
     "B"
    ],
-   "veiculos": 9,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-02T02:10:17Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/02/tse-decide-que-autodeclaracao-de-genero-para-fins-eleitorais-pode-ser-contestada.ghtml",
+   "veiculos": 12,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-02T00:09:31Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaXNxT3NsVUJqSmhjTjF3aTA5QXplWDdXcEpJN2UydjlhYkIxdENUVUpiRm0zcDE5ZWtDVExiSTRkRmZRYkhFNzJRUHd3VllwbXFBdklFeFJaZFJFcGZZb1BwcVl0alU3TC1RMkZzNDdhWFBOczlNeDM2NTQ4LW9tWGVYdGNHejN6VkQ1alQ2X000M0dmbEVQZVBxajY1djZRRFRPRE93aHlkUXBvc2lhdnpR?oc=5",
    "editoria": "eleicoes",
-   "nota": 6,
+   "nota": 5,
    "esquentou": false,
    "lente": [
-    "bolsonar",
     "flavio"
    ],
    "ia": {
@@ -204,9 +175,207 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Fake news eleitoral disseminada por filho de Bolsonaro.",
+    "motivo": "Disputa jurídica eleitoral envolve Lula e Flávio.",
     "soma": 4
    }
+  },
+  {
+   "manchete": "BP obtém licença para exploração de gás offshore na Venezuela",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 11,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-02T00:09:31Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/bp-obtem-licenca-para-exploracao-de-gas-offshore-na-venezuela.shtml",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "BP obtém licença para gás offshore na Venezuela.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Filho de presidente do STJ cotado para o STF chamava Vorcaro de ‘liderança’ e advogou para o Master",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMzBjcVlTel8wd0pFbERLd0lLSHJ2d1NWc2VHaG1JYTM5ZG1vZl96Mk94VUtsVWVqdDBobkxCS21YNTJRZ0YtbVMzQjR2OEwyckVFMEs3YnBiYW02YjQ4WE5PNmVSd0dzVF8ybFhPdXdtdzlDNGZYdUdEY2ltRG9FM2xsUm1sYU5EcUtETWNEOUpfMlREMlZjY1NudHFjUUQwTmhJM0o2d2FHSlpoclFDSXp3c21mMnRnZ2NZNFF0SEs4TG05VXJvNVo4UU11V0xCUkRGb0hFYmZHYTR6UWluc3A0bTl5dmFGc2Y0elFLeUdfM3Jwa1hBRWdkaFNjNFHSAf8BQVVfeXFMTjMwY3FZU3pfMHdKRWxES3dJS0hydndTVnNlR2htSWEzOWRtb2ZfejJPeFVLbFVlanQwaG5MQkttWDUyUWdGLW1TM0I0djhMMnJFRTBLN2JwYmFtNmI0OFhOTzZlUndHc1RfMmxYT3V3bXc5QzRmWHVHRGNpbURvRTNsbFJtbGFORHFLRE1jRDlKXzJURDJWY2NTbnRxY1FEME5oSTNKNndhR0paaHJRQ0l6d3NtZjJ0Z2djWTRRdEhLOExtOVVybzVaOFFNdVdMQlJERm9IRWJmR2E0elFpbnNwNG05eXZhRnNmNHpRS3lHXzNycGtYQUVnZGhTYzRR?oc=5",
+   "editoria": "politica",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "vorcaro",
+    "master"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Filho de ministro do STJ ligado a Vorcaro.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Tomate aumenta 51,1% e contribui para a alta da cesta básica em Ribeirão Preto",
+   "secoes": [
+    "C-nacional",
+    "D-terra"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-02T10:09:46Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOREdMRFhqdk9qTEt4VkNDa2tQVmJjekE4TEEwcEtLMllSMWs3U1NiOVp4TDB0UURUWjF3aFVJbk9jaWxQZ3NXc19VS3h3OEtocC1sQ2hzTEx3TTdVc1N3YVVST041Wkk5UGk3ZVB2UC1FY0ktSjVPbzBKbXNTcVhJVTM0TWN4TlVSaXRFQ1E3Snk2eUZyVHFaUmFpOVRCMkZ0WFc4TjBRRGxpNnJ6dk1XMTlRVjhBUXZ3b2tlZ3NIa2JMYjQySGZCQ01n?oc=5",
+   "editoria": "roca",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "cesta basica"
+   ]
+  },
+  {
+   "manchete": "Ibama multa fazendas em R$ 2,9 milhões por uso irregular de agrotóxicos em RO e MT",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-01T20:09:54Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1NnYnNRQnRCR29CbzNVaEJSQndYbmtEOU51cGg1M08wVER2MlhSMXZjdUZVb0JRdy10c1BZdTBkZzhyM2tDLTNQdWo4Rmw1NUFuRUxTLVQtS1FKbF9FWFV6bW9palIxek1paUhWX2ZjSzdkcXNObzlOT0F2enZRRjZKSUhTckk0NWZSaFRXZEtLSXpJM04ta2tBakMzYW10TU4xc1ZB0gG0AUFVX3lxTE0yNDJGXzBQMnBDaEIxNldQTlhVdDAwdTlwcVg1cHh0QWdKWVZFN21Ed0NGODN0clNpZjBNeEFjUnNFWXB4RGxid0JXYWxiUlpha2VkbVVhUEt1Q3VhU1lraW1abHM2Um1ubi1PMlBtbUg5Vko3NTNsXzItQVdkWVE2bWdTVlBzNVhZemJsRUdBUXFJaFdobk15UEN1anRwVExmOXZoUENVeGlkVHhPTmppSG04Rg?oc=5",
+   "editoria": "roca",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "agrotoxic"
+   ]
+  },
+  {
+   "manchete": "Governo federal entrega titulação de 17 comunidades quilombolas",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRTB3NEVVbl8xSV9vVlRpa3FTMkMzVXJsWVNTa2ZUN3ZMSTVaNjJlaFk0bE90ZldHdXVSM2owdGFlaGFKWUZIaENtY0QwRFdiWk9WdnRIVTQyaFEyNzluR29rMDNuaFo5MFUxeFIwMHZQbzU1Ymh4UlRUeGxNZ3FOR0RjOXBlejJFU0JoRTV1QQ?oc=5",
+   "editoria": "roca",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "quilombola"
+   ]
+  },
+  {
+   "manchete": "Brasil e Venezuela assinam acordo em Brasília para retomar cooperação e discutir dívida com o BNDES",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 4,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQy1ORUQyQ2xBUk43MHZNRnFOQ3lCZTBsVnVPZkFacnNwNldNZWl5ZTg3OTF6MTlucDJWX3AtWE5PRExUSGUzZmRkZU1VYnBrRGx4aEtIVkNIS0dWV0h5WHhJQkpFYmg2REU2Z040S3hYd2U3V184SWJ2ZnZtTjlKMGxCSTFzMVZKb0x6NUlld1BwQ1RRZm9lVGtQejdQLXFpLWQxOHA5TzRtNFRmQXZjSU5jYnVCbFJFRWtnaEZxaUFnNUNoNUE?oc=5",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Com Trabuco, agro pode economizar R$ 37,5 bi em juros em 2028, prevê Farsul",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 4,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQnV4WUtaVEVHbDJ2bl9xTUMyNDJWWDFwdVR3T1hoYURvOTBsQl82NTNUeTRGckN4VklhT3ZoNnA5ZWdkdnBPcUNTNElJZnM5OTBjV2pYUGdrTEhCX3dfR0sxdFRMVkxQNW5CZ2I0dnRiblBONmRNVFFleXNPQnREZXBpczVlT283OU1BN3VMMnV2ZVNDcFM1VW5RUVZQXzZWTkZGdVJsMDBPUQ?oc=5",
+   "editoria": "economia",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "juros"
+   ]
+  },
+  {
+   "manchete": "PL busca manter unidade e fortalecer candidatura de Marinho no Senado",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0ttTzllYktQMXpLblh1dG9MTXVMUE5wX3R3dnBsdDZoZ2hJa0NXZ0oxLVBCN1BwV0VYVnRXakpnUXJ0WDVIeTZLb0p5bTFVU1J0Nm5CN0hQbFBjcHNWVE82RVFTQ2ZfWm9OY0dKZGhsSVpESTNTVFpMcW1qcElidUVZd3huU0xRVXhIblZzNTRDeWlkR2g1Ym9LSE54WF9fRUZmMjMtNUdCY0VO?oc=5",
+   "editoria": "eleicoes",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "pl"
+   ]
+  },
+  {
+   "manchete": "Grupo suspeito de se passar por transportadora gaúcha e aplicar golpe do falso emprego é alvo de operação em SP",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-02T10:09:46Z",
+   "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/02/policia-operacao-golpe-falso-emprego-motoristas-rs-sp.ghtml",
+   "editoria": "politica",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "golpe"
+   ]
+  },
+  {
+   "manchete": "El Niño amplia risco de fome no mundo e eleva para 16 o número de pontos críticos de insegurança alimentar, alerta ONU",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVkIwTWJudFRteTdqYlBxTWFxTkRqVmE5TGI1Z1A1d1FuaGtVczJncEdqNFFOSXZZYWM1amI2TUpkQmVRY00yU2FHZUlhMnJlaWI3eFphdlc0UTF0eGlORjd2aXFST1VYY0pKQUIzN1FYMlpRWGN0ME4yYzllNGpObWpTSUpmdl8wUXVrYloxNW1Vb3BhQlhjeXFjdFpQUUkxZGJ2dW9YV3FqbW1FQ1pNNzladEM2cVZxMU5ZOFVwN0RmbUlZakRqSFFtck9yaGd1RENHOVBuWVBETllMbS1rTFpEcDdybmc0WXQ1SnA5dGE?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "fome"
+   ]
+  },
+  {
+   "manchete": "Merenda escolar: prefeituras devem destinar 45% dos repasses federais à agricultura familiar",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWdXYjhKcUlUYy15VW52ZzRXZURwTDZkdjFRVmgtcHZ6R2VWazVKMEZKaFo5Tjh3eGxoSmpMMU9rYnd5ODZFZ0N2RUtnYWkwVlZrcEFBZmg2Uk80bTE3eUt3U0MxWEx2S2hwRlNKZWR1c0t6SDROSDBpVUFXM3VuelRMaGZSNXhxRXFPeXU4VVNJWHo0bjBFRDRqLXBSa1JSRmpVa0NoUndFQjgxVF9kanFaSkM4ZGgzNmdZWUY5SEs0UQ?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "merenda"
+   ]
   },
   {
    "manchete": "Supermercados preparam fim da 6x1, mas querem autorização para contratar por hora",
@@ -225,109 +394,40 @@
    ]
   },
   {
-   "manchete": "Gigantes do agro mantêm silêncio sobre fim da 6x1, e empresas de alimentos negociam",
+   "manchete": "Data centers podem gerar 37 mil empregos e movimentar R$ 25 bilhões no Brasil, aponta FGV",
    "secoes": [
-    "C-nacional"
+    "A",
+    "C-pesquisa"
    ],
    "veiculos": 2,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/gigantes-do-agro-mantem-silencio-sobre-fim-da-6x1-e-empresas-de-alimentos-negociam.shtml",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQTBhQk5YTWlFWDRGeE5LRnJlMTJlUlZpTEU5Si01b3N1MlBESDVnRTVpcTg0M1RzMUZYU29UTEdtWmhITkhOdTlGUUhrQ0R4Q0FwODc1bzhzNVFyaHE1SmdLMkJkeUgyOGwxbFFlUXNJeEJIV2I2MzRoMmhPOGJ5LW1GX19IZnM4NV84ZTJobnFEZ3Aw?oc=5",
    "editoria": "economia",
    "nota": 3,
    "esquentou": false,
-   "lente": [
-    "6x1"
-   ]
+   "lente": []
   },
   {
-   "manchete": "Igreja e DoorDash unem forças para combater a fome e beneficiar famílias em Framingham, Massachusetts",
+   "manchete": null,
    "secoes": [
-    "D-terra"
+    "A"
    ],
-   "veiculos": 1,
+   "veiculos": 0,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMy0tY0Z2RXk0Mmx0TGZSNTBEUkJ1NTBPOE1XTWloVkxyakdSWE95TGk5SGVyZGdjZ3ltUUxEakVMelZGeHdxM05yZFpyZkVXRVlnS0RLOHJucGhYXzdrU3IxaS1KNmdURU5JNlF1eUZDVVoxLVVTam5BYVhOQmJPTGtQYVdDMVZQd2xBOHpERGZHam03dlJYR2RZckkwUmRLcTJMX3E5d0UxYjB1UnFyUHdUS0VEdGsxS3ppQmc2WGNPLWJaelZZNFRWd0R4RjhvWGpmdA?oc=5",
-   "editoria": "roca",
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "america_latina",
    "nota": 3,
    "esquentou": false,
-   "lente": [
-    "fome"
-   ]
-  },
-  {
-   "manchete": "Cesta básica registra leve alta em Alegrete e preço médio chega a R$ 293,16, aponta Procon",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcU5OX1Z5Wlp2WGVLTlcycnEwdFRSYjJMZXZaTzRLRno4cFYtS0NzWVRFVkthNVVUXzdfdzJzdmhvUHJ5LWFPZTEtMm5HSGhVeVo5aVNTaWl0U0JSak9jMjZjczVzbHhIVGFlcmxMeXVlaWsydndBQjBUaFZGZnhULURCbVJVV0MtMlpqSFpmai1ObzFhZVVYY0s2TUY2RG5ycUFQQTVTQVJwSkl0T1l6ZTJsSzRfa0FmUUpvNA?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "cesta basica"
-   ]
-  },
-  {
-   "manchete": "Arquivo de PL 2.896/2022 | Eco Braziliense",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzBrZllpZHNsc3l6SlRBaVZaNkptZG55Q0h2X3cxMDNlbE5mbEFuTm9FWDJnc3E0Y1lnbEhVMFl4SDZGZFNBZmY4cGxrS0dlUjVLdk84aDMxdjFKOGZvTWFqQ0dlLThyVHd6dU9qS19MRHI1V1BpVDBzUEVFd0pBNVlB?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "pl"
-   ]
-  },
-  {
-   "manchete": "Tomate aumenta 51,1% e contribui para a alta da cesta básica em Ribeirão Preto",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOREdMRFhqdk9qTEt4VkNDa2tQVmJjekE4TEEwcEtLMllSMWs3U1NiOVp4TDB0UURUWjF3aFVJbk9jaWxQZ3NXc19VS3h3OEtocC1sQ2hzTEx3TTdVc1N3YVVST041Wkk5UGk3ZVB2UC1FY0ktSjVPbzBKbXNTcVhJVTM0TWN4TlVSaXRFQ1E3Snk2eUZyVHFaUmFpOVRCMkZ0WFc4TjBRRGxpNnJ6dk1XMTlRVjhBUXZ3b2tlZ3NIa2JMYjQySGZCQ01n?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "cesta basica"
-   ]
+   "lente": []
   }
  ],
  "rebaixados": [
   {
-   "manchete": "PF investiga denúncias de que diretor da Anvisa criou esquema para liberar insumos de canetas emagrecedoras",
-   "veiculos": 7,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Investigação sobre corrupção na Anvisa.",
-    "soma": 3
-   }
-  },
-  {
    "manchete": "Santa Cruz da Baixa Verde aponta inconsistência nos dados do Saeb e cobra revisão para acesso a recursos do Fundeb",
-   "veiculos": 2,
-   "veiculos_3h": 2,
+   "veiculos": 3,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-02T10:09:46Z",
    "esquentou": false,
    "ia": {
@@ -343,99 +443,99 @@
    }
   },
   {
-   "manchete": "PF formaliza acordo na Interpol para criar força-tarefa contra crime organizado na América do Sul",
-   "veiculos": 27,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-01T22:09:30Z",
-   "esquentou": true,
+   "manchete": "Governo Trump leva defesa do Natal à OEA e pressiona regimes de Cuba e Nicarágua",
+   "veiculos": 4,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "esquentou": false,
    "ia": {
     "editoria": "america_latina",
-    "I": 2,
-    "V": 1,
-    "P": 2,
+    "I": 1,
+    "V": 2,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Acordo regional contra o crime organizado na América do Sul.",
+    "motivo": "Governo Trump pressiona Cuba e Nicarágua na OEA.",
     "soma": 3
    }
   },
   {
-   "manchete": "2º Simpósio Transformação Digital no SUS acentua papel da saúde digital como política de estado e projeto ético para reduzir desigualdades",
-   "veiculos": 2,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Discussão sobre saúde digital e redução de desigualdades no SUS.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Nova idade mínima, alíquota, déficit bilionário: o que está em jogo na proposta de reforma da Previdência de Piracicaba",
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
+   "manchete": "Votação no Senado de nome para o STF neste ano ainda é possível, mas falta indicativo de Lula, diz presidente da CCJ",
+   "veiculos": 8,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-02T00:09:31Z",
    "esquentou": false,
    "ia": {
     "editoria": "politica",
     "I": 2,
     "V": 1,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Reforma da Previdência municipal afeta servidores de Piracicaba.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Comunidades quilombolas avançam na garantia de direitos no Espírito Santo",
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Avanço em direitos quilombolas no Espírito Santo.",
+    "motivo": "Votação para o STF em 2026.",
     "soma": 3
    }
   },
   {
-   "manchete": "Conab e MDS assinam acordo para ações contra fome e pobreza",
+   "manchete": "El Salvador começa a julgar 563 membros da gangue Barrio 18; promotoria quer prisão perpétua",
+   "veiculos": 5,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-01T22:09:30Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "El Salvador julga membros da gangue Barrio 18.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "China anuncia extensão da isenção de visto para Brasil e outros 48 países até fim de 2028",
+   "veiculos": 20,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-01T10:09:22Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
+    "I": 1,
+    "V": 2,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "China estende isenção de visto para brasileiros.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "André Mendonça mantém prisão de acusados no roubo a aposentados e pensionistas do INSS",
    "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
    "esquentou": false,
    "ia": {
-    "editoria": "roca",
+    "editoria": "politica",
     "I": 2,
     "V": 1,
-    "P": 1,
+    "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Acordo entre Conab e MDS contra a fome.",
+    "motivo": "Mendonça mantém prisão por roubo a aposentados.",
     "soma": 3
    }
   },
   {
    "manchete": "Articulação em Salvador garante participação dos produtos de Muniz Ferreira na 17ª Feira Baiana da Agricultura Familiar e Economia Solidária",
-   "veiculos": 11,
-   "veiculos_3h": 3,
+   "veiculos": 13,
+   "veiculos_3h": 6,
    "na_pauta_desde": "2026-12-01T16:09:45Z",
    "esquentou": true,
    "ia": {
@@ -451,102 +551,217 @@
    }
   },
   {
-   "manchete": "Orquídeas: el programa para impulsar científicas colombianas que atrasó sus desembolsos con el empalme entre Gobiernos",
+   "manchete": "Lia de Freitas cumpre agenda oficial do Ceará Sem Fome na Itália",
    "veiculos": 2,
-   "veiculos_3h": 2,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-02T10:09:46Z",
    "esquentou": false,
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "roca",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Atraso em programa científico na Colômbia.",
+    "motivo": "Agenda de combate à fome no Ceará.",
     "soma": 2
    }
   },
   {
-   "manchete": "Economistas solicitan a Delcy Rodríguez auditar deuda no financiera de Petróleos de Venezuela",
-   "veiculos": 14,
+   "manchete": "HU Brasil e Anvisa firmam parceria institucional durante a Jornada 2026",
+   "veiculos": 2,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-01T22:09:30Z",
+   "na_pauta_desde": "2026-12-02T10:09:46Z",
    "esquentou": false,
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "saude",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Auditoria da dívida da PDVSA na Venezuela.",
+    "motivo": "Parceria institucional entre HU Brasil e Anvisa.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Polícia Federal investiga compra de votos e cumpre mandados contra investigados, incluindo dois vereadores, em Várzea da Palma",
+   "veiculos": 6,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-01T22:09:30Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "eleicoes",
+    "I": 1,
+    "V": 1,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Compra de votos em Várzea da Palma.",
     "soma": 2
    }
   }
  ],
- "obrigatorios": [],
- "descartados_mais_quentes": [
+ "obrigatorios": [
   {
-   "manchete": "'Oráculo de Omaha', Warren Buffett morre aos 96 anos",
-   "veiculos": 42,
-   "veiculos_3h": 2,
-   "motivo": "fora: crime ou tragedia (morre)"
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "america_latina",
+   "nota": 3,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-02T10:00:06Z",
+    "legenda": "Os Estados Unidos, o México e a Bolívia perderam oficialmente o status de países livres do sarampo, juntando-se a nações como Reino Unido, Canadá e Espanha que ",
+    "link": "https://www.instagram.com/p/DgcSi5kDzfD/"
+   },
+   "triagem": "candidato"
   },
   {
-   "manchete": "Boulos sacramenta saída do PSOL para o PT a convite de Lula",
-   "veiculos": 30,
-   "veiculos_3h": 1,
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-02T09:30:05Z",
+    "legenda": "No estado de Kaduna, no norte da Nigéria — país que ocupa o terceiro lugar no mundo em número de casamentos infantis, onde 44% das meninas se casam antes dos 18",
+    "link": "https://www.instagram.com/p/DgcPHB0pRVX/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "america_latina",
+   "nota": 3,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-02T09:00:11Z",
+    "legenda": "Quase duas dezenas de líderes internacionais e especialistas em direitos humanos — entre elas as ex-presidentes Michelle Bachelet (Chile) e Mary Robinson (Irlan",
+    "link": "https://www.instagram.com/p/DgcLr-DEzXu/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Brasil e Venezuela assinam acordo em Brasília para retomar cooperação e discutir dívida com o BNDES",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 4,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQy1ORUQyQ2xBUk43MHZNRnFOQ3lCZTBsVnVPZkFacnNwNldNZWl5ZTg3OTF6MTlucDJWX3AtWE5PRExUSGUzZmRkZU1VYnBrRGx4aEtIVkNIS0dWV0h5WHhJQkpFYmg2REU2Z040S3hYd2U3V184SWJ2ZnZtTjlKMGxCSTFzMVZKb0x6NUlld1BwQ1RRZm9lVGtQejdQLXFpLWQxOHA5TzRtNFRmQXZjSU5jYnVCbFJFRWtnaEZxaUFnNUNoNUE?oc=5",
+   "editoria": "america_latina",
+   "nota": 4,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-02T10:30:03Z",
+    "legenda": "Os Ministérios das Mulheres e da Saúde assinam nesta quarta-feira (02/12), em Brasília (DF), um Acordo de Cooperação Técnica para expandir em escala nacional a ",
+    "link": "https://www.instagram.com/p/DgcV-SyFCU6/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Data centers podem gerar 37 mil empregos e movimentar R$ 25 bilhões no Brasil, aponta FGV",
+   "secoes": [
+    "A",
+    "C-pesquisa"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-02T10:09:46Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQTBhQk5YTWlFWDRGeE5LRnJlMTJlUlZpTEU5Si01b3N1MlBESDVnRTVpcTg0M1RzMUZYU29UTEdtWmhITkhOdTlGUUhrQ0R4Q0FwODc1bzhzNVFyaHE1SmdLMkJkeUgyOGwxbFFlUXNJeEJIV2I2MzRoMmhPOGJ5LW1GX19IZnM4NV84ZTJobnFEZ3Aw?oc=5",
+   "editoria": "economia",
+   "nota": 3,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-02T11:00:05Z",
+    "legenda": "A instalação de um data center com capacidade de 100 megawatts (MW) no Brasil tem potencial para movimentar R$ 25 bilhões e gerar 12,5 mil empregos diretos e in",
+    "link": "https://www.instagram.com/p/DgcZaOPD4-_/"
+   },
+   "triagem": "candidato"
+  }
+ ],
+ "descartados_mais_quentes": [
+  {
+   "manchete": "Boulos deve deixar PSOL para se filiar ao PT ainda neste ano",
+   "veiculos": 22,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Kim Jong-un faz 1ª visita de um líder norte-coreano à China em 40 anos; Xi fala em 'apoio inabalável' ao país",
+   "manchete": "Colonos israelenses incendeiam igrejas católicas na Cisjordânia; Israel condena e fala em 'profanação'",
    "veiculos": 20,
-   "veiculos_3h": 2,
+   "veiculos_3h": 8,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Ataque russo contra terminal rodoviário deixa seis mortos na Ucrânia",
-   "veiculos": 15,
+   "manchete": "Ataque russo a terminal de ônibus na Ucrânia deixa 6 mortos e ao menos 12 feridos, diz prefeito",
+   "veiculos": 17,
+   "veiculos_3h": 8,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça-feira",
+   "veiculos": 17,
    "veiculos_3h": 4,
-   "motivo": "fora: crime ou tragedia (mortos)"
+   "motivo": "fora: entretenimento (mega sena)"
   },
   {
-   "manchete": "Colonos israelenses atacam duas igrejas na Cisjordânia ocupada",
-   "veiculos": 15,
+   "manchete": "Flamengo x Chapecoense ao vivo: onde assistir, horário e escalações pela última rodada da Série A",
+   "veiculos": 14,
+   "veiculos_3h": 5,
+   "motivo": "fora: esporte (flamengo)"
+  },
+  {
+   "manchete": "Inmet emite alerta laranja de tempestade para Porto Alegre e Caxias do Sul nesta terça (1)",
+   "veiculos": 13,
+   "veiculos_3h": 8,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Dólar sobe e Ibovespa cai em dia de dados fortes de emprego nos EUA e falas de Trabuco",
+   "veiculos": 11,
+   "veiculos_3h": 3,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Há risco de guerra da Ucrânia se espalhar para outros países, dizem EUA: 'Muito preocupados'",
+   "veiculos": 9,
+   "veiculos_3h": 9,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Quem herda a fortuna de Warren Buffett?",
+   "veiculos": 9,
    "veiculos_3h": 2,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
+   "motivo": "sem editoria"
   },
   {
-   "manchete": "Santos x Botafogo ao vivo: onde assistir, horário e prováveis escalações pelo Brasileirão",
-   "veiculos": 10,
-   "veiculos_3h": 7,
-   "motivo": "fora: esporte (botafogo)"
-  },
-  {
-   "manchete": "CEO da Nvidia diz não ter fornecido informações sensíveis a amante, em depoimento ao Congresso dos EUA",
-   "veiculos": 10,
+   "manchete": "Racha no PSOL: Boulos e Erika Hilton preparam debandada para o PT",
+   "veiculos": 8,
    "veiculos_3h": 2,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Recados mayas, cocina china o el Cristo Negro de Esquipulas: el nuevo patrimonio inmaterial de la Unesco",
-   "veiculos": 7,
-   "veiculos_3h": 4,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "China testou arma espacial, diz agência; EUA também testam 'muitas coisas' no espaço, diz Trump",
-   "veiculos": 7,
-   "veiculos_3h": 1,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Athletico-PR x São Paulo ao vivo: onde assistir, horário e detalhes da última rodada",
-   "veiculos": 7,
-   "veiculos_3h": 1,
    "motivo": "sem editoria"
   }
  ]
