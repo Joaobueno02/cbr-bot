@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-03T12:09:44Z",
- "pauta_quando": "2026-12-03T12:09:42Z",
+ "quando": "2026-12-03T13:52:18Z",
+ "pauta_quando": "2026-12-03T13:52:17Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,22 +9,22 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 19,
-  "falhas_antes": null,
-  "pedidos_hoje": 5
+  "avaliados_agora": 20,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 7
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 151,
- "novos_3h": 9,
- "esquentaram": 0,
+ "total_assuntos": 142,
+ "novos_3h": 7,
+ "esquentaram": 2,
  "candidatos": [
   {
    "manchete": "PIB do Brasil cai 0,4% no 3º trimestre, no primeiro recuo desde 2021",
    "secoes": [
     "B"
    ],
-   "veiculos": 61,
-   "veiculos_3h": 8,
+   "veiculos": 31,
+   "veiculos_3h": 6,
    "na_pauta_desde": "2026-12-02T11:20:29Z",
    "link": "https://g1.globo.com/economia/noticia/2026/12/02/pib-3o-trimestre-2026.ghtml",
    "editoria": "economia",
@@ -44,45 +44,45 @@
    }
   },
   {
-   "manchete": "Alcolumbre intensifica pressão sobre Lula pela indicação de Salomão ao STF",
+   "manchete": "Novo ministro da Fazenda precisa resgatar o Brasil da beira do abismo",
    "secoes": [
     "B"
    ],
-   "veiculos": 33,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-03T02:10:28Z",
-   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-manda-avisar-alcolumbre-e-ministros-do-stf-que-deixara-indicacao-para-o-tribunal-para-2027.ghtml",
+   "veiculos": 30,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-02T16:10:56Z",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-ministro-da-fazenda-precisa-resgatar-o-brasil-da-beira-do-abismo.shtml",
    "editoria": "politica",
    "nota": 4,
    "esquentou": false,
    "lente": [],
    "ia": {
-    "editoria": "politica",
+    "editoria": "economia",
     "I": 3,
     "V": 3,
     "P": 3,
-    "formato": "carrossel",
+    "formato": "reels",
     "repetido": false,
     "risco": "",
-    "motivo": "Pressão do Senado sobre Lula por indicação ao STF escancara queda de braço.",
+    "motivo": "Crise fiscal e novo ministro da Fazenda impactam o bolso de toda a classe trabalhadora.",
     "soma": 6
    }
   },
   {
-   "manchete": "Filhos do presidente do STJ atuaram na defesa do Banco Master em processos no tribunal",
+   "manchete": "Dino manda PF prender dois investigados por desvio de emendas da saúde; vice do TCE-RS é alvo",
    "secoes": [
-    "B"
+    "B",
+    "D-america_latina"
    ],
-   "veiculos": 11,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-02T11:20:29Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMjR2ZmlHVDZPY2kwTUdpQzI3SW1oeTRialVJdkpNXzFfSzFxSlZhd2NqLW9nZFdUSUNxM1RBck9DSEFCa1IxUnhCVWZYSkwwT29aQVlkMHZJSXJfaUJsOXdlcVRmX2gtZmlmUTdNeExQaUlNNThWa0FDUHpTeE1BczBmS1I2VkNGUU5CSW56QXpOUQ?oc=5",
-   "editoria": "politica",
-   "nota": 5,
+   "veiculos": 31,
+   "veiculos_3h": 15,
+   "na_pauta_desde": "2026-12-02T20:08:20Z",
+   "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/03/pf-investiga-desvio-de-r-22-milhoes-da-caixa-economica-federal-na-paraiba.ghtml",
+   "editoria": "america_latina",
+   "nota": 6,
    "esquentou": false,
    "lente": [
-    "master",
-    "banco"
+    "investigad"
    ],
    "ia": {
     "editoria": "politica",
@@ -92,19 +92,71 @@
     "formato": "reels",
     "repetido": false,
     "risco": "",
-    "motivo": "Escândalo envolvendo filhos do presidente do STJ e Banco Master.",
+    "motivo": "Prisão por desvio de emendas atinge alto escalão e gera forte viralização.",
     "soma": 6
    }
   },
   {
-   "manchete": "Moretti apresenta hoje nova proposta de ajuste fiscal do governo | #NewsPrimeiraEdição",
+   "manchete": "Câmara aprova transporte público gratuito para isentos da taxa do Enem nos dias de prova",
    "secoes": [
     "B"
    ],
-   "veiculos": 13,
+   "veiculos": 22,
    "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-02T22:09:31Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/02/lula-se-reune-nesta-quarta-com-alcolumbre-motta-e-lideres-do-governo-para-tratar-de-novas-medidas-de-ajuste-fiscal.ghtml",
+   "na_pauta_desde": "2026-12-02T18:09:42Z",
+   "link": "https://www1.folha.uol.com.br/educacao/2026/12/camara-aprova-transporte-publico-gratuito-para-isentos-da-taxa-do-enem-nos-dias-de-prova.shtml",
+   "editoria": "politica",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "transporte publico"
+   ],
+   "ia": {
+    "editoria": "educacao",
+    "I": 3,
+    "V": 3,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Aprovação de transporte gratuito para o Enem beneficia diretamente estudantes.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Lula avisa a Alcolumbre que deixará indicação ao STF para 2027",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 39,
+   "veiculos_3h": 13,
+   "na_pauta_desde": "2026-12-03T02:10:28Z",
+   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-manda-avisar-alcolumbre-e-ministros-do-stf-que-deixara-indicacao-para-o-tribunal-para-2027.ghtml",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "politica",
+    "I": 3,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Indicação ao STF adiada para 2027 mexe com correlação de forças.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Dólar tem leve alta e fecha a R$ 5,58, com queda do PIB e reunião entre Lula, Trabuco e Durigan no radar; Ibovespa recua",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 28,
+   "veiculos_3h": 10,
+   "na_pauta_desde": "2026-12-02T11:20:29Z",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/02/dolar-ibovespa.ghtml",
    "editoria": "economia",
    "nota": 4,
    "esquentou": false,
@@ -114,10 +166,37 @@
     "I": 3,
     "V": 2,
     "P": 2,
-    "formato": "feed",
+    "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Ajuste fiscal do governo impacta serviços públicos e investimentos.",
+    "motivo": "Dólar, queda do PIB e reuniões econômicas afetam o bolso de quem trabalha.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Senado deve votar PL que acaba com quarentena para políticos em agências reguladoras",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 47,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2026-12-02T10:09:46Z",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/entenda-projeto-que-facilita-nomeacoes-politicas-em-agencias-em-votacao-no-senado.shtml",
+   "editoria": "politica",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "pl"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 3,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Fim de quarentena para políticos em agências reguladoras favorece aparelhamento.",
     "soma": 5
    }
   },
@@ -126,10 +205,10 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 10,
-   "veiculos_3h": 3,
+   "veiculos": 14,
+   "veiculos_3h": 6,
    "na_pauta_desde": "2026-12-02T13:59:25Z",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0NFTHU5ZV9GbHk0aDA0bFhmczBwcXU2clBmUXpUYzZOWW5nOFpRR0ZaeUxZYTJ6d1ZZR1hLTHVWUUoxS0pKSS1YamFZdTQxU2p2ZDlYejM2U09QVWl2QjVWbEI4UGtOTldVd1FmaVV2WXVWZDVOQ2RxcnNzeU5fMg?oc=5",
+   "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/03/conta-barata-teresina.ghtml",
    "editoria": "economia",
    "nota": 5,
    "esquentou": false,
@@ -149,111 +228,30 @@
    }
   },
   {
-   "manchete": "Líder do governo no Senado tenta adiar votação do projeto que acaba com quarentena em agências reguladoras",
+   "manchete": "Greve de rodoviários será votada nesta quinta-feira (3)",
    "secoes": [
     "B"
    ],
-   "veiculos": 34,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/entenda-projeto-que-facilita-nomeacoes-politicas-em-agencias-em-votacao-no-senado.shtml",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Articulação no Senado sobre quarentena em agências reguladoras.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Crise Lula-Milei trava Mercosul, diz pesquisadora às vésperas de cúpula do bloco",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 10,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-02T16:10:56Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbS1vanVvTzJJNUNSeUVsSTdTTzhmWk1fbFVpemNzT3VmVjVGUTQ2N2cyUkp5aXdQOEk5TXdtUGg4NlpiaTZHaWZTaEg0REdySlFIR1YwTGUwRkFsWGFhUkVtdzN6alQ0OGdqYnRHYndyU3lNQlVacVRHQ1VqRFNidk1MS3hia1JmckdsM3FkTkp1MHRKWVhPcWN4aXJtcXRHdHRLZTZYUQ?oc=5",
-   "editoria": "america_latina",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Crise diplomática entre Brasil e Argentina impacta acordos regionais.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "TSE vota a analisar ação de Flávio contra Lula por fala sobre justiça eleitoral nesta sexta",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 12,
-   "veiculos_3h": 5,
+   "veiculos": 7,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-03T12:09:42Z",
-   "link": "https://www.metropoles.com/colunas/grande-angular/acao-de-flavio-contra-post-de-ex-bolsonarista-e-enviado-a-justica-eleitoral",
-   "editoria": "eleicoes",
-   "nota": 6,
+   "link": "https://g1.globo.com/pa/para/noticia/2026/12/03/greve-de-onibus-em-belem-rodoviarios-de-duas-empresas-paralisam-atividades-nesta-quinta-3.ghtml",
+   "editoria": "economia",
+   "nota": 5,
    "esquentou": false,
    "lente": [
-    "flavio"
+    "greve"
    ],
    "ia": {
-    "editoria": "eleicoes",
-    "I": 2,
+    "editoria": "gerais",
+    "I": 3,
     "V": 2,
-    "P": 2,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Ação no TSE envolvendo Flávio e Lula mobiliza o cenário eleitoral.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Lula da Silva y Javier Milei otra vez cara a cara en la cumbre de Mercosur",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 6,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-03T12:09:42Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDVYNllhbk92Q01EZDFNTTJzemxaMy1uV2hITEFFQ0cweThxR3hIM2d0aWh4b2E0endSeDdmaklVUFAxa3hTTG02Y1BvcTQ3NXI0ZGJ2LUQtNWNXQTVTbUd2ZVFJVzhsdzRPUG1Nell6WU1CUE1SajM5TDNuM3RkYlpha3k0bUxfQlVlbVZsZGZ1bUlyc3VNT1ZRRVlJT1BBMXFZdE9uVnp4eG9xR2V1aGkyWnQ?oc=5",
-   "editoria": "america_latina",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Encontro entre Lula e Milei na cúpula do Mercosur rende debate regional.",
-    "soma": 4
+    "motivo": "Possível greve de rodoviários afeta transporte público e trabalhadores.",
+    "soma": 5
    }
   },
   {
@@ -261,7 +259,7 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 6,
+   "veiculos": 8,
    "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-03T02:10:28Z",
    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/modificado-no-senado-estatuto-do-aprendiz-volta-para-a-camara",
@@ -282,45 +280,50 @@
    }
   },
   {
-   "manchete": "SUS amplia vacina contra HPV para um novo público acima dos 45 anos; veja quem pode tomar",
+   "manchete": "Mercosur: Uruguay pasa el testigo a Argentina en una cumbre con Lula y Milei",
    "secoes": [
-    "B"
+    "B",
+    "D-america_latina"
    ],
-   "veiculos": 22,
-   "veiculos_3h": 9,
-   "na_pauta_desde": "2026-12-03T12:09:42Z",
-   "link": "https://revistaforum.com.br/blogs/veja-quem-vai-defender-o-brasil-na-libertadores-27/",
-   "editoria": "saude",
+   "veiculos": 32,
+   "veiculos_3h": 12,
+   "na_pauta_desde": "2026-12-02T18:09:42Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb2lTdDNrY09KUVI2T2haT1NuTEZPVVpYNUplS244SnA0a3JsRkE2Ni1SaFdPRXpQSUp0TUhnWTQ5RWt0SV95OTd1LTh5d1hNdl9ldXItQ2FpWUdOZEgxUkpSVEVtSDJ6WVpwbVN3UzBqUXotd3p0VWZvSXJMQnFfbWN1WHZMYWF5Z0s3YXZTWkJlRTdMTzhJcXdScmNDVkZEMW9EamFFb2s3MExodzNKWk5FVWJCbmp0VjRRdlBjMlVvRUpaTG9mbHV3?oc=5",
+   "editoria": "america_latina",
    "nota": 6,
-   "esquentou": false,
+   "esquentou": true,
    "lente": [
-    "sus"
+    "milei"
    ],
    "ia": {
-    "editoria": "saude",
+    "editoria": "america_latina",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Ampliação da vacinação no SUS afeta diretamente a saúde pública.",
+    "motivo": "Cúpula do Mercosul com Lula e Milei envolve tensões regionais.",
     "soma": 4
    }
   },
   {
-   "manchete": "Lula e Alckmin planejam ida à promulgação de PEC da Segurança no Congresso",
+   "manchete": "Fachin arquiva inquérito contra Bolsonaro sobre divulgação de notícias falsas na pandemia",
    "secoes": [
-    "B"
+    "B",
+    "C-nacional"
    ],
-   "veiculos": 18,
-   "veiculos_3h": 8,
-   "na_pauta_desde": "2026-12-03T10:10:37Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml",
+   "veiculos": 12,
+   "veiculos_3h": 12,
+   "na_pauta_desde": "2026-12-03T13:52:17Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/03/fachin-arquiva-inquerito-contra-bolsonaro-sobre-divulgacao-de-noticias-falsas-na-pandemia.ghtml",
    "editoria": "politica",
-   "nota": 5,
+   "nota": 6,
    "esquentou": false,
-   "lente": [],
+   "lente": [
+    "bolsonar",
+    "inquerito"
+   ],
    "ia": {
     "editoria": "politica",
     "I": 2,
@@ -329,7 +332,35 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Lula e Alckmin articulam promulgação de PEC da Segurança.",
+    "motivo": "Fachin arquiva inquérito contra Bolsonaro, gerando debate sobre impunidade.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Crise Lula-Milei trava Mercosul, diz pesquisadora às vésperas de cúpula do bloco",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 19,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2026-12-02T16:10:56Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-viaja-a-montevideu-para-cupula-do-mercosul-em-meio-a-crise-com-javier-milei.shtml",
+   "editoria": "america_latina",
+   "nota": 6,
+   "esquentou": true,
+   "lente": [
+    "milei"
+   ],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Crise diplomática no Mercosul entre governos de perfis opostos.",
     "soma": 4
    }
   },
@@ -338,8 +369,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 7,
-   "veiculos_3h": 3,
+   "veiculos": 11,
+   "veiculos_3h": 7,
    "na_pauta_desde": "2026-12-03T12:09:42Z",
    "link": "https://g1.globo.com/economia/noticia/2026/12/03/saque-aniversario-do-fgts-caixa-libera-calendario-de-2027-veja-datas.ghtml",
    "editoria": "economia",
@@ -359,130 +390,101 @@
    }
   },
   {
-   "manchete": "Câmara aprova passe livre no transporte público para candidatos do Enem",
+   "manchete": "Único diretor da Anvisa indicado por Bolsonaro é investigado pela PF por suspeita de esquema com canetas emagrecedoras",
    "secoes": [
     "B"
    ],
-   "veiculos": 15,
+   "veiculos": 21,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-03T00:09:04Z",
-   "link": "https://www.camara.leg.br/noticias/1325234-camara-aprova-transporte-gratuito-para-estudantes-de-baixa-renda-nos-dias-de-provas-do-enem",
-   "editoria": "eleicoes",
-   "nota": 6,
+   "na_pauta_desde": "2026-12-03T13:52:17Z",
+   "link": "https://jornalggn.com.br/politica/pf-e-anvisa-investigam-diretor-por-suposto-esquema-com-insumo-de-canetas-emagrecedoras/",
+   "editoria": "politica",
+   "nota": 7,
    "esquentou": false,
    "lente": [
-    "passe livre",
-    "transporte publico"
+    "bolsonar",
+    "investigad"
    ],
    "ia": {
-    "editoria": "educacao",
+    "editoria": "gerais",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Passe livre no Enem facilita acesso de estudantes pobres.",
+    "motivo": "Investigação de ex-diretor indicado por Bolsonaro em esquema de saúde.",
     "soma": 4
    }
   },
   {
-   "manchete": "Dourados injeta R$ 2,89 milhões na agricultura familiar e cria 1º PAA Indígena Municipal do Brasil",
+   "manchete": "Operação derruba 2.715 sites por pirataria digital em 14 estados e 8 países",
    "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-03T12:09:42Z",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOS3Y4VXRmOE5aZy15NU1LNHZydHdOUkltQkF1M1NTdmppeWhLeXNzMHhvQVhtRnJDM09Makk0YXdId1g0Mi0wQ2h6LTl4X0J5M2tndHJYRTFQX2pscUkzTVNReHJET3FmaVVNRVB3VFZmNzhYeUY5UUo5YVJhdFNNdmV5LVJZcnFYOXZJSXhuX1ZoWDJNM3dORk0yWGRLSVB3elZ6VGVfbUhzdmhialI4MmpVaVBPTUNua0c3TndJbmRuOUh5d21EUmZOOUgycUdsR1lGX3ZrYXpGZjZDcV9KZERxQ2t4bnN0?oc=5",
-   "editoria": "roca",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "indigena"
-   ],
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Investimento em agricultura familiar e criação de PAA Indígena.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Greve de rodoviários será votada nesta quinta-feira (3)",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 5,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-03T12:09:42Z",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/mudanca-na-quarentena-para-agencia-reguladora-sera-votada-nesta-quinta",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "greve"
-   ]
-  },
-  {
-   "manchete": "Fiocruz e Ipea lançam síntese de evidências sobre emendas parlamentares ao SUS",
-   "secoes": [
-    "C-pesquisa"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-03T12:09:42Z",
-   "link": "https://agencia.fiocruz.br/fiocruz-e-ipea-lancam-sintese-de-evidencias-sobre-emendas-parlamentares-ao-sus",
-   "editoria": "saude",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "sus"
-   ]
-  },
-  {
-   "manchete": "Fernanda Machiaveli leva agricultura familiar a Salvador",
-   "secoes": [
-    "D-terra"
+    "B",
+    "C-nacional"
    ],
    "veiculos": 10,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-03T02:10:28Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVThVVnhBSGRxNUdBbkZKd2VTSHVIS0Z1dHZGbTRXcXNNQUdUY0V0Z0laNWtwejQwVDBhb0VlcFhrY0FtUHNmMkplOXh0djVJQWtmU3JMRHA0N0d2eGtxbTFKbTdaY2lTYWJUNHUwRHAyYVloNXcwVDVON0g4UDM3U1VMTk9CTnpvTEV3?oc=5",
-   "editoria": "roca",
+   "veiculos_3h": 8,
+   "na_pauta_desde": "2026-12-03T13:52:17Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-justica-faz-operacao-contra-pirataria-digital-em-11-paises-e-bloqueia-mais-de-27-mil-sites.ghtml",
+   "editoria": "politica",
    "nota": 4,
    "esquentou": false,
    "lente": []
   },
   {
-   "manchete": "Agricultores de Chopinzinho recebem casas do Minha Casa, Minha Vida Rural",
+   "manchete": "Rui Costa disputa comando de Minas e Energia com atual ministro no novo governo Lula",
    "secoes": [
-    "D-terra"
+    "B"
+   ],
+   "veiculos": 31,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2026-12-02T13:09:27Z",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-escolhe-rui-costa-para-minas-e-energia-apos-pressao-do-pt-da-bahia.shtml",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Governo oferece dois ministérios a cada partido do Centrão em busca de apoio para Lula no Congresso",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 12,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-02T13:09:27Z",
+   "link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/02/governo-oferece-dois-ministerios-a-cada-partido-do-centrao-em-busca-de-apoio-para-lula-no-congresso.ghtml",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Janja muda protocolo da posse de Lula e transfere líderes estrangeiros do Planalto para o Itamaraty",
+   "secoes": [
+    "B",
+    "C-nacional"
    ],
    "veiculos": 5,
-   "veiculos_3h": 1,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-03T13:52:17Z",
+   "link": "https://www1.folha.uol.com.br/poder/2026/12/janja-muda-protocolo-da-posse-de-lula-e-transfere-lideres-estrangeiros-do-planalto-para-o-itamaraty.shtml",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Minha Casa, Minha Vida: Câmara de Natal aprova doação de imóveis para construção de moradias populares",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 9,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-03T12:09:42Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmhUdi1LQmZZYTJHa253Z3NFSEdnY0ZSYXdiR2F6YXhHUUR6OUlLWnJEckRvaGZGdmttWlRTVWNoWVJIdVJ6X2ROT0c1cFlhMmFsTVhFdThHaGdGaktKTi02STdfY0lFWFF3Y29VbXo3TnkzQzViVkJ2R25DaGV0Wk41cHlmcEJvTXJ6TzFoNTN6VXg3d0tv?oc=5",
-   "editoria": "roca",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Ministra da Agricultura Familiar anuncia novos apoios para o campo na Bahia",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 5,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-02T16:10:56Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYTBWSTUzRGJGMXlLeUFJMUNGUDlVazFfeXNnT1hmMmlEaWc1SmxFVzYtc3k0U2xXMXNQYW5tamtHNWZFamlWbTVucVZ4bWp4OXBHTmszdXRLaXRickR4SjNhZHBlMkRwX2t2ZUFQN1pIVjMxWmlSWnRmVDVCTmJQbzhBbElDT1VEWThUWi01ay1jS1N3dXhvZlF6OEpva2lRY0xzZm05a0toLXZhaG5mVHdTdmdfRm9pSk9XSk5R?oc=5",
-   "editoria": "roca",
+   "link": "https://www.camara.leg.br/noticias/1325414-camara-aprova-prioridade-maior-no-minha-casa-minha-vida-para-familias-de-criancas-com-cancer",
+   "editoria": "politica",
    "nota": 4,
    "esquentou": false,
    "lente": []
@@ -490,27 +492,63 @@
  ],
  "rebaixados": [
   {
-   "manchete": "Quem são os alvos da operação que investiga suposto desvio de recursos da saúde",
-   "veiculos": 7,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-03T12:09:42Z",
-   "esquentou": false,
+   "manchete": "Lula e Alckmin planejam ida à promulgação de PEC da Segurança no Congresso",
+   "veiculos": 20,
+   "veiculos_3h": 9,
+   "na_pauta_desde": "2026-12-03T10:10:37Z",
+   "esquentou": true,
    "ia": {
-    "editoria": "gerais",
+    "editoria": "politica",
     "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Investigação sobre desvio de recursos públicos da saúde.",
+    "motivo": "Articulação de PEC da Segurança Pública pelo governo.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "SUS tem vacina contra HPV para pessoas acima de 45 anos com HIV ou que usam PrEP",
+   "veiculos": 13,
+   "veiculos_3h": 8,
+   "na_pauta_desde": "2026-12-03T12:09:42Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "saude",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Ampliação de vacina no SUS é serviço público relevante.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Lula vai ao Uruguai para cúpula do Mercosul em meio a crises na Argentina e Paraguai",
+   "veiculos": 9,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2026-12-02T16:10:56Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Viagem de Lula para cúpula em meio a instabilidade regional.",
     "soma": 3
    }
   },
   {
    "manchete": "Eleições validaram prova de vida de 22 milhões de segurados do INSS",
-   "veiculos": 10,
-   "veiculos_3h": 2,
+   "veiculos": 9,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-02T18:09:42Z",
    "esquentou": false,
    "ia": {
@@ -526,93 +564,75 @@
    }
   },
   {
-   "manchete": "TCE vê falta de transparência e falhas na gestão das filas do SUS em SP",
-   "veiculos": 3,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-03T10:10:37Z",
+   "manchete": "17ª Feira Baiana da Agricultura Familiar e Economia Solidária começa nesta quarta-feira (2), em Salvador",
+   "veiculos": 11,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-03T02:10:28Z",
    "esquentou": false,
    "ia": {
-    "editoria": "saude",
+    "editoria": "roca",
     "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Falhas na gestão das filas do SUS em São Paulo.",
+    "motivo": "Feira da agricultura familiar destaca produção e economia solidária.",
     "soma": 3
    }
   },
   {
-   "manchete": "INSS reduz em 80% queixas por demora após pico em fevereiro; veja principais reclamações",
-   "veiculos": 3,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-03T10:10:37Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Redução de queixas por demora no atendimento do INSS.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Mercosur: Uruguay pasa el testigo a Argentina en una cumbre con Lula y Milei",
-   "veiculos": 20,
-   "veiculos_3h": 7,
-   "na_pauta_desde": "2026-12-02T18:09:42Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Passagem de comando no Mercosul envolve Lula e Milei.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "PF faz operação em 6 cidades contra lavagem de dinheiro e fraude tributária; Justiça bloqueou R$ 11,29 milhões",
-   "veiculos": 5,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-03T12:09:42Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "politica",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Operação da PF contra lavagem de dinheiro e fraude tributária.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Polícia Federal investiga fraude na obtenção de diplomas de Medicina no exterior em SC",
-   "veiculos": 22,
+   "manchete": "TSE retoma julgamento de ação de Flávio contra Lula por declaração sobre eleições",
+   "veiculos": 11,
    "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-03T12:09:42Z",
    "esquentou": false,
    "ia": {
-    "editoria": "gerais",
-    "I": 1,
+    "editoria": "eleicoes",
+    "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Investigação da PF sobre fraude em diplomas de Medicina.",
-    "soma": 2
+    "motivo": "Julgamento no TSE envolvendo figuras da disputa eleitoral.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Ibama multa fazendas em R$ 2,9 milhões por uso irregular de agrotóxicos em Rondônia e Mato Grosso",
+   "veiculos": 7,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-03T13:52:17Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "roca",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Multas do Ibama por uso irregular de agrotóxicos no campo.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Mega-Sena acumula e pode pagar R$ 96 milhões nesta quinta-feira (3)",
+   "veiculos": 4,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-03T12:09:42Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Projeto sobre regulação de grandes plataformas digitais.",
+    "soma": 3
    }
   },
   {
@@ -634,54 +654,36 @@
    }
   },
   {
-   "manchete": "Aliados de 'Pablo Escobar de Goiás' foram presos na Bolívia ao montar operação para resgatá-lo do hospital em que está internado, diz PF",
-   "veiculos": 3,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-03T12:09:42Z",
+   "manchete": "Após pedido de Janja, Celina muda decretão e anuncia tarifa zero nas posses",
+   "veiculos": 17,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-02T18:09:42Z",
    "esquentou": false,
    "ia": {
-    "editoria": "gerais",
+    "editoria": "politica",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Prisão de aliados de criminoso em operação internacional.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Havan de Luciano Hang vai investir R$ 1,3 bilhão para abrir até 8 megalojas no Paraguai",
-   "veiculos": 9,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-02T20:08:20Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "economia",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Investimento da Havan no Paraguai.",
+    "motivo": "Mudança em regras de posse gera debate secundário.",
     "soma": 2
    }
   }
  ],
  "obrigatorios": [
   {
-   "manchete": "Padre Júlio Lancellotti é atingido por spray de pimenta durante ação da GCM em São Paulo",
+   "manchete": "Padre Júlio Lancellotti é atingido por spray de pimenta no rosto durante ação da GCM em SP",
    "secoes": [
     "A"
    ],
-   "veiculos": 15,
-   "veiculos_3h": 0,
+   "veiculos": 9,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-02T13:59:25Z",
    "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/padre-julio-lancellotti-e-atingido-por-spray-de-pimenta-no-rosto-durante-acao-da-gcm-em-sp.shtml",
    "editoria": "gerais",
-   "nota": 5,
+   "nota": 4,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-03T11:40:49Z",
@@ -710,17 +712,17 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "Premier League hoje: onde assistir aos jogos desta quarta-feira (02) e o que vale cada confronto",
+   "manchete": "Mega-Sena acumula e pode pagar R$ 96 milhões nesta quinta-feira (3)",
    "secoes": [
     "A",
     "A"
    ],
-   "veiculos": 6,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-02T10:09:46Z",
-   "link": "https://tvtnews.com.br/brasileirao-onde-assistir-jogos-da-ultima-rodada/",
+   "veiculos": 4,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-03T12:09:42Z",
+   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/03/mega-sena-pode-pagar-r-96-milhoes-nesta-quinta-feira-g1-transmite-ao-vivo.ghtml",
    "editoria": "politica",
-   "nota": 6,
+   "nota": 5,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-03T11:05:04Z",
@@ -768,14 +770,14 @@
    "triagem": "candidato"
   },
   {
-   "manchete": null,
+   "manchete": "Programa alcança R$ 200 bilhões em empréstimos para trabalhadores",
    "secoes": [
     "A"
    ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-03T13:52:17Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMGo1bVNQN3Y4RW03ZFFPR2pxNTdOdFRWWWs3SWlsZXBPU0M0UF9MSVFrV3lhbkNOVm1HLVI5eU1jcW1RYzRLSHhpZkwySGM3cHdTU2N4Z0FBSXAzRXFGbmFiNjNMM1JSNW5WYmVjbnBTOVR3MzNzMU9ZUUZwbjhJT1FVSWhnZDJQY05xaDNncEQ?oc=5",
    "editoria": "economia",
    "nota": 4,
    "parceiro": {
@@ -865,64 +867,64 @@
  ],
  "descartados_mais_quentes": [
   {
-   "manchete": "Rui Costa e Silveira disputam o Ministério de Minas e Energia do governo Lula 4",
-   "veiculos": 30,
-   "veiculos_3h": 4,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Ataques russos com drones matam 8 pessoas no centro de Kiev, diz Zelensky",
-   "veiculos": 22,
-   "veiculos_3h": 5,
+   "manchete": "Bad Bunny vuelve a reinar en Spotify en el mundo y Quevedo conquista España en 2026",
+   "veiculos": 10,
+   "veiculos_3h": 3,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Morre Palhinha, ex-Cruzeiro e ídolo do São Paulo, em acidente de carro",
-   "veiculos": 20,
-   "veiculos_3h": 2,
-   "motivo": "fora: crime ou tragedia (morre)"
-  },
-  {
-   "manchete": "Real Sociedad x Real Madrid: onde assistir ao vivo e horário",
-   "veiculos": 19,
-   "veiculos_3h": 4,
-   "motivo": "fora: esporte (real madrid)"
-  },
-  {
-   "manchete": "Papa Leão XIV condena ataques 'racistas' de colonos israelenses a igrejas católicas na Cisjordânia",
-   "veiculos": 18,
-   "veiculos_3h": 2,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Lula consegue penhora de R$ 1,5 milhão da venda do tríplex do Guarujá",
-   "veiculos": 17,
-   "veiculos_3h": 2,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Padre Júlio Lancellotti é atingido por spray de pimenta durante ação da GCM em São Paulo",
-   "veiculos": 15,
-   "veiculos_3h": 0,
+   "manchete": "Padre Júlio Lancellotti é atingido por spray de pimenta no rosto durante ação da GCM em SP",
+   "veiculos": 9,
+   "veiculos_3h": 1,
    "motivo": "repetido (20261202-2030-lancellotti-gcm-spray)"
   },
   {
-   "manchete": "Ex-general que liderou tentativa de golpe em 2024 é condenado na Bolívia",
-   "veiculos": 10,
-   "veiculos_3h": 4,
-   "motivo": "repetido (20261203-0730-bolivia-zuniga-15-anos)"
+   "manchete": "Espanha: PP e Vox iniciam negociações para formação de novo Governo",
+   "veiculos": 9,
+   "veiculos_3h": 9,
+   "motivo": "sem editoria"
   },
   {
-   "manchete": "CEO da Nvidia admitiu desvio de chips para a China, diz congressista dos EUA",
-   "veiculos": 10,
-   "veiculos_3h": 2,
+   "manchete": "Comissão do Desenrola 3.0 adia votação após impasse sobre multas a combustíveis | Finanças",
+   "veiculos": 7,
+   "veiculos_3h": 3,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Facções criminosas chegam a mais da metade dos municípios da Amazônia Legal pela 1ª vez",
+   "veiculos": 6,
+   "veiculos_3h": 6,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Torcedor do Santos morre em confronto com botafoguenses na Rodovia Imigrantes",
+   "veiculos": 6,
+   "veiculos_3h": 5,
+   "motivo": "fora: crime ou tragedia (morre)"
+  },
+  {
+   "manchete": "Ipasgo anuncia reajuste no valor do plano para 1° de janeiro de 2027",
+   "veiculos": 6,
+   "veiculos_3h": 3,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Taxa de estupros na fronteira da Amazônia Legal é o dobro da média nacional; feminicídios superam média do país na região",
+   "veiculos": 5,
+   "veiculos_3h": 5,
+   "motivo": "fora: crime ou tragedia (estupr)"
+  },
+  {
+   "manchete": "Veja fenômeno natural que deixa mar vermelho no Irã",
+   "veiculos": 5,
+   "veiculos_3h": 3,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Relator altera PL das big techs para ampliar apoio ao texto",
-   "veiculos": 9,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
+   "manchete": "Brazilian club Botafogo relegated in season after beating PSG at Club World Cup",
+   "veiculos": 5,
+   "veiculos_3h": 1,
+   "motivo": "fora: esporte (botafogo)"
   }
  ]
 }
