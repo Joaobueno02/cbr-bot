@@ -1,5 +1,5 @@
 {
-  "status": "renderizar",
+  "status": "erro_render",
   "formato": "unico",
   "reels": true,
   "editoria": "america_latina",
@@ -73,5 +73,12 @@
   "bombastica": false,
   "musica_busca": null,
   "corrige": null,
-  "comentario": "Se um presidente posta um vídeo batendo em jornalista, isso deveria ter consequência?"
+  "comentario": "Se um presidente posta um vídeo batendo em jornalista, isso deveria ter consequência?",
+  "render": {
+    "quando": "2026-12-03T20:20:31Z",
+    "artes": [],
+    "avisos": [],
+    "erro": "HTTPError: 429 Client Error: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Javier_Milei_%2854360988725%29.jpg/3840px-Javier_Milei_%2854360988725%29.jpg",
+    "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/cbr-bot/cbr-bot/bot/render.py\", line 280, in processar\n    meta = baixar_foto(post[\"foto_url\"], pasta / \"foto.jpg\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/cbr-bot/cbr-bot/bot/render.py\", line 46, in baixar_foto\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1026, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 429 Client Error: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Javier_Milei_%2854360988725%29.jpg/3840px-Javier_Milei_%2854360988725%29.jpg\n"
+  }
 }
