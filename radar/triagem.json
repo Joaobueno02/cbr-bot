@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-06T12:09:09Z",
- "pauta_quando": "2026-12-06T12:09:08Z",
+ "quando": "2026-12-06T14:07:23Z",
+ "pauta_quando": "2026-12-06T14:07:22Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,37 +9,69 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 18,
-  "falhas_antes": null,
-  "pedidos_hoje": 10
+  "avaliados_agora": 19,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 12
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 142,
- "novos_3h": 11,
- "esquentaram": 3,
+ "total_assuntos": 141,
+ "novos_3h": 8,
+ "esquentaram": 5,
  "candidatos": [
   {
-   "manchete": "Com voto de Nunes Marques, STF tem 5 a 0 pela Lei da Dosimetria",
+   "manchete": "Telegramas revelam que Trump condicionava apoio a Flávio Bolsonaro à contestação das urnas",
    "secoes": [
-    "B"
+    "B",
+    "C-internacional"
    ],
-   "veiculos": 51,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-06T02:07:15Z",
-   "link": "https://www.congressoemfoco.com.br/noticia/132209/com-voto-de-nunes-marques-stf-tem-5-a-0-pela-lei-da-dosimetria",
-   "editoria": "politica",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
+   "veiculos": 6,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2026-12-06T12:09:08Z",
+   "link": "https://revistaforum.com.br/politica/trump-apoiaria-flavio-resultado-urnas-embaixada/",
+   "editoria": "eleicoes",
+   "nota": 8,
+   "esquentou": true,
+   "lente": [
+    "bolsonar",
+    "flavio",
+    "trump"
+   ],
    "ia": {
-    "editoria": "politica",
+    "editoria": "eleicoes",
     "I": 3,
     "V": 3,
-    "P": 2,
+    "P": 3,
     "formato": "reels",
     "repetido": false,
     "risco": "",
-    "motivo": "STF avança em lei que pode reduzir penas de políticos.",
+    "motivo": "Interferência externa de Trump na democracia brasileira e golpismo.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Fim da escala 6x1: governo define regras para sete categorias; entenda os impactos no agronegócio",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 13,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-05T22:07:27Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQldSREd2RWplUTl3UThHbUFnckkxVmdwSHppeVFaSXlQOFhVejZNQ0szRExVX1NaVlkxdmlMY1hCbWZRNERMdXdDSEhGTGZpcG9RWE5ZU2lFeDNxcFlabnhKOVoxT0pPUHJlU1hxc0poRGhXdDRlWkVSeVZjZG4wOEFydEIzV2pPN0wzVWJfUTZSRnJ2LWlaZGNNeDhJOHdwVXZGYjctTmNMUHY1WGpfLXMzYTgyRkVzMkswc1pKcTR6S0pxWHRzVVF4NVNrQQ?oc=5",
+   "editoria": "roca",
+   "nota": 5,
+   "esquentou": true,
+   "lente": [
+    "6x1"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 3,
+    "P": 3,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Regras do fim da escala 6x1 e impactos setoriais.",
     "soma": 6
    }
   },
@@ -48,8 +80,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 27,
-   "veiculos_3h": 4,
+   "veiculos": 39,
+   "veiculos_3h": 14,
    "na_pauta_desde": "2026-12-05T22:07:27Z",
    "link": "https://www.jornada.com.mx/2026/12/06/mundo/018n5mun?partner=rss",
    "editoria": "saude",
@@ -69,45 +101,21 @@
    }
   },
   {
-   "manchete": "Fim da escala 6x1: governo define regras para sete categorias; entenda os impactos no agronegócio",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 6,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-05T22:07:27Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQldSREd2RWplUTl3UThHbUFnckkxVmdwSHppeVFaSXlQOFhVejZNQ0szRExVX1NaVlkxdmlMY1hCbWZRNERMdXdDSEhGTGZpcG9RWE5ZU2lFeDNxcFlabnhKOVoxT0pPUHJlU1hxc0poRGhXdDRlWkVSeVZjZG4wOEFydEIzV2pPN0wzVWJfUTZSRnJ2LWlaZGNNeDhJOHdwVXZGYjctTmNMUHY1WGpfLXMzYTgyRkVzMkswc1pKcTR6S0pxWHRzVVF4NVNrQQ?oc=5",
-   "editoria": "roca",
-   "nota": 5,
-   "esquentou": true,
-   "lente": [
-    "6x1"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Fim da escala 6x1 e impactos diretos no trabalho.",
-    "soma": 6
-   }
-  },
-  {
-   "manchete": "Lula bate o martelo sobre PEC com foco em gatilhos de contenção de despesas associados à alta da dívida pública",
+   "manchete": "STJ limita a dez anos prazo para pedido de revisão de aposentadorias do INSS",
    "secoes": [
     "B"
    ],
-   "veiculos": 5,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-05T09:48:29Z",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa04wY01NLVJJMVBJa3BKQ2VmY3dzT0UxUmxNSUtkQVVhaTFkZDFiaFl5TXptR2xmLVRxZEpsYms2V3hENkprUGpkaXFkeG1jMVhzckdybFB1Q2hWcmFIT0haZmI1dDVoaTJDbDhQNUNXb0F3dzdxbFlfa1pQeHZGamNBaDcyR0wwdE5DZXlVdlYtRkxZR1RYd1cwMzBfbm11b2VnWGxDWlZPVk1LTVFrUVpVM2I1SkhScnVueVZjUkl0ZEgyVjBOOWV3VzTSAdsBQVVfeXFMUFd4VWVodFVhTUU5c0hhXzZETEZnNlFlQzRPQjE2NWxmQ3FjekhNOUhwUUxTN0QzejVGa0dFVVhfR1BJWHV1dXktcDBFSzAzM0k5bTFBWmxGMFlvV01Za0dxYWFWczlCOVhOWVNlMWFhTll5anJ3c0lUdU1XcUVhb2JMTkJDWWUtZnJOcVVQTWRMdjVtU25iaG4wSjlPbXQya2hIVVJsSTFxODNhVUo4WndPbjcxZ3lZa1g4bXc3aXQ0Sm90bE5PckFGUUJDNWF0dG1ENXk4N0wtX2VF?oc=5",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": true,
-   "lente": [],
+   "veiculos": 8,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-05T20:07:09Z",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUhCekx2bnJ4aVBfZjNRWVFYb1ZPU0ZLM0RJbW5hVFVXeUJIQkpXUmRNU3E4REpKX2RYaWFqUEtkNTJBanliVnhYTzMzSFpKeThGQ2ptVzhZZ3R0ejJleV90QWxuaGszdUJKbWxIMXgwbG1oTnR0eGhyUjA5b2ZLWGVRdTNaSFd4MDdiZGQ0ZE12SjJENFNVblNTOWFaOGpGYmZTNjY5U1BSYWdhLXgybGlreldzclJNT0lfUUdYUUFxNHVqbFQtbXdMRHJlZndQbkFFdE1xc0hTcGZrN09kams2UQ?oc=5",
+   "editoria": "economia",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "aposentad",
+    "inss"
+   ],
    "ia": {
     "editoria": "economia",
     "I": 3,
@@ -116,25 +124,50 @@
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Discussão de PEC com gatilhos de corte de gastos públicos.",
+    "motivo": "Decisão do STJ restringe direitos de aposentados do INSS.",
     "soma": 5
    }
   },
   {
-   "manchete": "As semelhanças entre o caso Master e o escândalo do mensalão para o STF",
+   "manchete": "Gilmar propõe a Fachin regra que pode tirar caso Master da Segunda Turma",
    "secoes": [
     "B"
    ],
-   "veiculos": 8,
-   "veiculos_3h": 4,
+   "veiculos": 13,
+   "veiculos_3h": 10,
    "na_pauta_desde": "2026-12-06T12:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdURtcG5XYVNVMlE1RXFTNUZfTEttRHZnOHdCUHlxelM5dXVJRU5LczBsY2dhRkxwSWpqZjcxSUxteFg0QUh4alFhLXUzbjJFTUZRcE5OVko2bDB1R1huZEx3X0pyZ3A5Y29MOXM1clN2c0h1VWxjR1FiM3NFdks1VnZRTnRPUWtPc1dBVXg1U0FHOW1HS3JVNzZkVHpEdjl2Q2Q2aHp0anNhYzQ?oc=5",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml",
    "editoria": "politica",
-   "nota": 6,
+   "nota": 5,
    "esquentou": false,
    "lente": [
     "master"
    ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Manobras no STF sobre relatoria de caso sensível.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Amazonas vai ao STF contra acusação de omissão por fumaça em Manaus",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 17,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-05T13:07:38Z",
+   "link": "https://jornalggn.com.br/meio-ambiente/amazonas-vai-ao-stf-contra-acusacao-de-omissao-por-fumaca-em-manaus/",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
    "ia": {
     "editoria": "gerais",
     "I": 2,
@@ -143,131 +176,22 @@
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Compara escândalos políticos do STF, mobilizando o debate institucional.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Lula anuncia que Brasil poderá negociar acordos comerciais individualmente fora do Mercosul",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 8,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-06T07:50:54Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2pmUVdNTk9jZU1DYmhBQ2FfRWZMRkw3ZDB1TXBJazJxOEtodTZSRHpjYXlsTlNkZmxWZ0wwLTlfcmJ5R0dDUDNBLXc3ZUhqd3dhTkticXQzdGU0T2xSYjVGS0dLSzRZZUFJUUk0U1duQjBiaDBwLXExNEJjeFBISE50cG16b0FReUcxaGZ3elBYaU5lY2E3Q2x1MWtaU3ZzUlFYakxpM2ZuQm05N01ZVlpNeDZnZms4RUE?oc=5",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Mudança relevante na política comercial externa do país.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Cotado para Portos e Aeroportos foi alvo de operação da PF ligada ao INSS",
-   "secoes": [
-    "B",
-    "C-nacional"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-06T10:07:21Z",
-   "link": "https://www.metropoles.com/colunas/milena-teixeira/cotado-para-portos-e-aeroportos-foi-alvo-de-operacao-da-pf-ligada-ao-inss",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "inss"
-   ],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "Acusação de investigação policial sem condenação judicial transitada em julgado.",
-    "motivo": "Investigação da PF sobre fraudes no INSS atinge cotado para assumir ministério em Brasília.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Telegramas revelam que Trump condicionava apoio a Flávio Bolsonaro à contestação das urnas",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-06T12:09:08Z",
-   "link": "https://revistaforum.com.br/politica/trump-apoiaria-flavio-resultado-urnas-embaixada/",
-   "editoria": "eleicoes",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "bolsonar",
-    "flavio",
-    "trump"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Interferência externa de Trump em tentativa de golpe atrai atenção.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Pedro Lacour: “En el gobierno ajustador de Milei, sí hay plata para los espías”",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-06T10:07:21Z",
-   "link": "https://elpais.com/argentina/2026-12-06/pedro-lacour-en-el-gobierno-ajustador-de-milei-si-hay-plata-para-los-espias.html",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Denúncia revela contradição de Milei: arrocho aos trabalhadores e verba milionária para espionagem.",
+    "motivo": "Amazonas aciona STF por crise ambiental e fumaça.",
     "soma": 4
    }
   },
   {
    "manchete": "Alvo de operação sobre grilagem em reserva, Gilmar Oliveira de Souza pede exoneração da Sedam e da Casa Civil",
    "secoes": [
+    "B",
     "D-terra"
    ],
-   "veiculos": 10,
-   "veiculos_3h": 1,
+   "veiculos": 12,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-05T18:11:00Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/secretario-de-rondonia-e-alvo-de-operacao-contra-grilagem-em-reserva-ambiental.shtml",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/secretario-de-rondonia-e-alvo-de-operacao-contra-grilagem-em-reserva-ambiental.shtml",
    "editoria": "roca",
-   "nota": 4,
+   "nota": 5,
    "esquentou": false,
    "lente": [],
    "ia": {
@@ -283,16 +207,71 @@
    }
   },
   {
+   "manchete": "Milei assume a presidência do Mercosul em meio a impasse com Lula sobre acordos",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 11,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-06T07:50:54Z",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHB3R3pERjBIQ01KT2tJVmd5WVF1cGlldWlHUDdaallsTk53d2hNb1oyUVRxU3NFbDVxZ1BkX3dfcm5xWWJUejV4akd0NFJqTUFxRFJuUktTLXoxRGptb0NKbHRSaVVpenZRUW02cWZKTmszc251Zk1mcVc1Ml9sLWlrWHJncHBLZ211VXdJTmJuVFR4cEMtQmZ1TVZlUnZEakhycU5BQWpTQjFzSC1kSmt2VUhJNVhtbm9GMmNuYVPSAcYBQVVfeXFMUFd0SkxJcG1XdzhVanNWZFh5V1B0ZW9SUVhMLS12U0hjRkFkUy1nbUd4aV9OOGRGald4ZzY2S0lfYmNpOVBmbEZaTnAxLTY0R3E2RmY5U1RaTlhiQ1loUzlBV1pHT3Nqb2ktbU9JNmsxTk9xbS1fWkFMaVN4MzdGcGxESnRLWXpPUDNKdGVDZ1BGbGxTZEczWC1sRHdBMHg4bVlhcU5BQTNUX1hFeU5sT2JnWm9JYVFRZ1ZzNFNUNDZ0OWhSQl9B?oc=5",
+   "editoria": "america_latina",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "milei"
+   ],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Milei no Mercosul gera tensão regional e impasse diplomático.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Cotado para Portos e Aeroportos foi alvo de operação da PF ligada ao INSS",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-06T10:07:21Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNVNCb3ltQi1CeHlFU3kwOXZmTnFDT0lDNno2b0I0OUpsQkxKRnlIRUN5dm52dHN0bkJWQmpUYktRNFN6b1Y5bHpiaDUycjdRdmVRRWZWcUJuMC1iYWkteEpyQ0MwQ0JHSm9zVk9IME5ZNzVXVlgwSWtMVmk2a0lZMWZXRlREQ0Q1SVMtT2tIOFZ1YkF3QWdNSkRkV2pseW90TWVRM2IzREJOODVDa25Nc0plQUF3RHBfQ0RfZmNkU1VUQQ?oc=5",
+   "editoria": "politica",
+   "nota": 6,
+   "esquentou": true,
+   "lente": [
+    "inss"
+   ],
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Cotado para ministério investigado em esquema do INSS.",
+    "soma": 4
+   }
+  },
+  {
    "manchete": "Bolsonaro recibe el alta tras dos semanas hospitalizado y vuelve a prisión domiciliaria",
    "secoes": [
     "B"
    ],
-   "veiculos": 7,
-   "veiculos_3h": 2,
+   "veiculos": 8,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-06T00:35:13Z",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOXzF3ZDhGSDR3OHlWTlFzWm1CZjdtU3N3UmtoQ3RDY004RVVzbFBCb2tfTG5zSHkzYXpRTllBTTh2eGFqQ0ctcnkyRUI4d043eEpJUUV6MGhYUU82Y3BsVnN6X1JHRkpYR2lfYzNTNld0UUpQVDJ0Y2NGcEYtb0RYck4taWg0bEM0TEJRVVlndkpwbExncjN3dlJ3RlRQMlRhRE1sMzF0RU0yanVjQ3hKTWJYSnlkbF9PMDFjSVhtTU9ibllleHhEOVhNR000bHBDWlk4TnNZTdIB8gFBVV95cUxOZDFwT1FlbURlVVpsZXRXWlNfdG0xc2dyWUcyUmlhbEszT3ZwbmVkcXZMdHBlZDNqNDNIUVBZLVRvQUlJb3k4cHVvc2xzZ1I4S2tTSkhsSVlpUHVLV1NWSW9vOUp6SUt5Y2JsZzZHaGJFZHdUS0lqTmdTdTlJbUtzNmFyZUlQTWRsWnVpdENoUTJlYTVSS2ZEY21XOTZ4TVFvR010WHkyd3NUSk9pUHBSd3kxLWc3cVI1d1FDeEF3SkZGMW0wVGhtNl9oVW13a3Y5MzFWU3hiRi1FY0xCS3Y2VjZXeEluLXFYallTeExhcDVGUQ?oc=5",
+   "link": "https://www.telesurtv.net/jair-bolsonaro-recibe-el-alta-medica-y-vuelve-a-prision-domiciliaria-en-brasil/",
    "editoria": "saude",
-   "nota": 4,
+   "nota": 5,
    "esquentou": true,
    "lente": [
     "bolsonar"
@@ -310,70 +289,46 @@
    }
   },
   {
-   "manchete": "Nunes diz que fim da escala 6x1 aumentará custos de passagem, mas não sabe se haverá reajuste",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-06T12:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVI2V0JSR2lvMEdWYVh3V3JMcDA3NE81bFByV2ZOMExQVVFRWUtIa0RhRnNVR2lQWUJKdjNUVVVoNVdlRFJnbEt0c3RJWW04LXFkLTVDd1pCOGw1bkV4RW1lcGF4QkkzY1hFdFRvYzFaMkxlU3kzR1RUNDFiQ0htQXh2NDlXekZtdVhydl9LLTJ2djJuckhncjhVOEdVSFRTQUVPRWV2VWVFd3lkMDFiakNsS1ZjVW8wclJsV2VyNzlXR0FDXy1aSNIBzgFBVV95cUxPdjZkekwzaTE5Q3RqRWFPb1VYaUd0aTRZSFlKNmJralhvMmViYk8zdUc5NWxlbkZ1N0IzWHNWQ1JrZzZTLTdLTjIyZDNXclMxMTREcUowVXptbWdzczBwR3E4SVFpQTJWRkhvNTRxeGVzb2RDNWhuYVlUODFRMk1scUxLbEUwX18xNlRvazFTd0l5WnZzMjdYTzJ6UEhXaDZ5WXY3S0ZhZl9ZV2lzT0ZXOC1uT2V1ZkIwR3NHZjlvYlVkY1U2TjdVLTU3NjQydw?oc=5",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "6x1",
-    "reajuste"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Prefeito comenta custos e impactos do fim da escala 6x1.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Tras el cruce en la Cumbre del Mercosur, Javier Milei volvió a apuntar contra Lula: \"Tiembla la peronería y sus siniestros socios\"",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 24,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-05T18:11:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY2liazU2cERJRlpaRFRQMjlleTQ3V3gzbDNla3p5em1ka0dXcTExbTkxWFBReUJxbzEzRFN6VWhoaklkNG5neE02R1dsd2hxRHhJcWYyZ0tnR2ZVR1BIWHpEajBUbVYzM01yQ3lpMUk3cXhsSndaQVY1bDZKU3VDbjhXZmR4aGVoaDU5Nk1keEhqaERHMEt4bWE3RWViR0hidGhyenlXbnkybjFjLVI2X2FwRFd3RmU1enhFaklPbnNubU1fT2FLN1ZEX1pUcm55NTVvTXpMOA?oc=5",
-   "editoria": "america_latina",
-   "nota": 7,
-   "esquentou": false,
-   "lente": [
-    "sus",
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ataque de Milei a Lula gera atrito regional.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Culpa da conta de luz alta é do sistema que privilegia energia cara, diz relator de PL do leilăo das baterias",
+   "manchete": "PF faz operação contra esquema de garimpo ilegal e lavagem de dinheiro no Amazonas",
    "secoes": [
     "C-nacional"
    ],
    "veiculos": 2,
-   "veiculos_3h": 1,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-06T14:07:22Z",
+   "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/06/pf-faz-operacao-contra-esquema-de-garimpo-ilegal-e-lavagem-de-dinheiro-no-amazonas.ghtml",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "lavagem"
+   ]
+  },
+  {
+   "manchete": "PIB acende alerta de recessão no Brasil — e BC pode ter pouco espaço para cortar juros em 2027",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-06T14:07:22Z",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUndlaHY2eGkyMjl0Qm95MnRtZi16LUlVUG1ydW5VLUhnYzlvemdIVDhvY2ZUMVdlZVVVbzg4bTZPLVF2Ty1ha0FkMTNVdXZBeHhZdklDLXVyQkNFakhUa3g1RElQdnB1ZzViWGwwVVdyNHRVYXkzSjhQSUhoMVNxYTFVczNoTjQ5Z1FxVUFoZW9zMjNuOWR4c21PQmJ6a2lQVi02QmR1TnZhRWJ5anBueS1kdnc4dUwzVWNJNkhRMlc?oc=5",
+   "editoria": "economia",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "juros"
+   ]
+  },
+  {
+   "manchete": "Culpa da conta de luz alta é do sistema que privilegia energia cara, diz relator de PL do leilão das baterias",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-06T12:09:08Z",
-   "link": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/culpa-da-conta-de-luz-alta-e-do-sistema-que-privilegia-energia-cara-diz-relator-de-pl-do-leilao-das-baterias.shtml",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/culpa-da-conta-de-luz-alta-e-do-sistema-que-privilegia-energia-cara-diz-relator-de-pl-do-leilao-das-baterias.shtml",
    "editoria": "economia",
    "nota": 4,
    "esquentou": false,
@@ -383,26 +338,100 @@
    ]
   },
   {
-   "manchete": "Cuiabá registra estabilidade no preço da cesta básica pela segunda semana consecutiva",
+   "manchete": "Delcy Rodríguez pide el cese del odio, la confrontación y la violencia política",
    "secoes": [
-    "C-nacional",
+    "D-america_latina"
+   ],
+   "veiculos": 9,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-06T07:50:54Z",
+   "link": "https://www.telesurtv.net/delcy-venezuela-no-politizar-religion-respeto/",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": true,
+   "lente": []
+  },
+  {
+   "manchete": "Lula anuncia negociações comerciais individuais fora do Mercosul",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 7,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-06T07:50:54Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVXdla3RWcl9XLUptcXV0M2E0bDdBTFZtVTE0WjNsNHBiZnB4SzVHdG9RMXN3YW1JRGMxaTk5Tkozai1wM2FkZVRrN3UxZk1CSEhKLUpYVTZoRmcyT1ZvNldGWkFJQVNCbHRIbXZhckhqZThrNW5tMXlwMkZCbVBlVUgxZmtmRjJrdEhuUXFlQzE0UGlYcTRIY21qMnhYR1JBRFkyVlEtYm1IQQ?oc=5",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Milei volvió a apuntar contra Lula tras el Mercosur: “Tiembla la peronería\"",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 4,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-05T18:11:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQek9WNU1jOEhKU1RUcE4tWHJVTGpmLVpWWVMwTFJhQmlyYlgzNjg3WGo4UUxRSy1tNHJNYjJuYlpzZGJyMTRfUXl4eUhfTXhBRmxZdDVhcjdpcmJ2Tkd0OHhXN1doWmtUaDZJWUl4NWlOVXZtUk81c2NlbkVmNWlDWGkzMUkzbmhVVzFYeF9uem1YSWhzenZici10MzFyWUR0UzlnWDN5TnFsazlnVjJJOG5CRmE3dDR4TnBWcWdyN2NZeWJRQUVsbDdHODI0YkFDS3ZzQ0Z4aHrSAdgBQVVfeXFMUHpPVjVNYzhISlNUVHBOLVhyVUxqZi1aVllTMExSYUJpcmJYMzY4N1hqOFFMUUstbTRyTWIybmJac2RicjE0X1F5eHlIX014QUZsWXQ1YXI3aXJidk5HdDh4VzdXaFprVGg2SVlJeDVpTlV2bVJPNXNjZW5FZjVpQ1hpMzFJM25oVVcxWHhfbnptWEloc3p2YnItdDMxcllEdFM5Z1gzeU5xbGs5Z1YySThuQkZhN3Q0eE5wVnFncjdjWXliUUFFbGw3RzgyNGJBQ0t2c0NGeGh6?oc=5",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "milei"
+   ]
+  },
+  {
+   "manchete": "Ibama flagra plantação de soja transgênica em terra indígena e aplica multa de R$ 1,17 milhão",
+   "secoes": [
     "D-terra"
    ],
-   "veiculos": 2,
+   "veiculos": 3,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-06T10:07:21Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOG4yX1ZBSmNObGU1Q21zZ0t5YUVtRlBMZm9lNXV1LVdOdllpOXFfWmY1WDFvU3QtWlFSOGZCTFNPQ0llR3VTX0lSLXJfeUF0Mk5fRjNtUzBGTDFSd3Y3THdJZjEtMzR2eXpIUVg4OVFOWGh3eWZjMFBDUm5NRkNpaGwyal9vUkdNT2lxNTlHamlmaC1NbkNNalgtUElXRHVjV0dwb3JrQTg0TUdzOXZMRUZB?oc=5",
+   "na_pauta_desde": "2026-12-05T16:07:34Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlh1cERhRUdhNnF1OGI1aHJpVURwY1YxNUpJN1U5US1JbzcxNENtNTU0NGRib1ZxMHlwRTl6Z2QtNldtWnNKNjAtQ0FIa25pVUI2X1pzMjlEZVVRNUs4cGJFN1F6NTFvRzNmME1aekxiVlBiUU1ZR0tDSHZ1aHhIbVVlR2dDNXA5b2VWdEdyZU9vTklNZTY5U1J1YmJiX2luT0dSRTJZeVNuQlhSTWpOSml0cVQwWWRCaTh1MVRQeUxhcFp6?oc=5",
    "editoria": "roca",
    "nota": 4,
    "esquentou": false,
    "lente": [
-    "cesta basica"
+    "indigena"
+   ]
+  },
+  {
+   "manchete": "O recado de Lula a Orsi contra o assédio de Trump",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-06T14:07:22Z",
+   "link": "https://revistaforum.com.br/blogs/o-cafezinho/recado-de-lula-a-orsi-contra-o-assedio-de-trump/",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "trump"
+   ]
+  },
+  {
+   "manchete": "CV e PCC usam mesma rede de lavagem de dinheiro no interior de SP e em Mato Grosso do Sul, diz investigação",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-06T14:07:22Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/cv-e-pcc-usam-mesma-rede-de-lavagem-de-dinheiro-no-interior-de-sp-e-em-mato-grosso-do-sul-diz-investigacao.shtml",
+   "editoria": "politica",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "lavagem"
    ]
   },
   {
    "manchete": "INSS encerra pagamentos de novembro para três grupos",
    "secoes": [
-    "B",
     "C-nacional"
    ],
    "veiculos": 2,
@@ -415,62 +444,13 @@
    "lente": [
     "inss"
    ]
-  },
-  {
-   "manchete": "Escala 5x2: o que muda para empresas e trabalhadores a partir de 16/12",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-06T12:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQi1PVXpSTjZieThEUlpFQzJIc0Z1aElUbFhYdXpKMzZkWEc0U2U5ZExDUkhJYV9XVXlwSktpR1ZxSEtzRGl1Y2JBNEYyUzFUZHhRTVB2eFZLYkVaQmpEX0RDQWx6WTNGVUlSNExvOXN0eHhSMXN2Mjh4cVk1anJmRGV2WE5OVXF2NDJqUHNhd1AwQnpfQWYySDkzSmk2TWQ1NGpUSlZjTGljSHgxT1l1eWdyZmM0M241QWo4Z1dIdVVwdG9HOGZjY3l4bjhRczdCYzAxUjhzY1ItUmxxVDlxU0M2NnhqcnRXdWVCUlE5YWpOZjFJRWxF?oc=5",
-   "editoria": "economia",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "trabalhador"
-   ]
-  },
-  {
-   "manchete": "A jornada de João: do interior de São Paulo à Faculdade de Direito da USP",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-06T12:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNREZDeTNwY3dqS1FodEVQNWZfaDJXWXRkWDI4bTVxWEVObkRNV2dqTWM4cG4wNGpkU0QzU005TFJxM0YzdlhiY3lsYjFvZHdnR3JfZ3JTZmc2YlBuZzBiWjBQNHI2ZnBkeHRmaFVkbXdPdlVpX2owMDRrVURvUXVtOXNHMnp0Z05PWmN2RmJWbGtyRHlVaDdtMmJDTzJGZFBWWEtQZXUtSXJmMVpMdDR1UU5CMXVtWGdkR1cybHZqdmN4YWtHbjVzSjNESTFzVjgyQlNqY0R5aGtiQzdEZGJfczBhVWVFOXM?oc=5",
-   "editoria": "economia",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "direito",
-    "jornada"
-   ]
-  },
-  {
-   "manchete": "Iowa: por qué algunos agricultores apuestan al centeno para mejorar los ingresos de sus campos",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-06T12:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaWF3YVlYOW1hcnp4WklDcW82UVktWmFsQlZQZThlbVF4bzBfdTZKRVd3TjBLUWNQT284eFl4UWJXTi1TUW0tSjZmODU5V1kxaWszVnNfVFoxM1VaRkM5SU9KalRyWXUtb1czMVktVFowa0VjejVycnNpeWJyQV9mN0ZMTVBjMHluQnBmSDRyNUdJcUZUUXJYUUZHVlE0ekttSC16ZDFUTWticmFzYjExVTljM0TSAboBQVVfeXFMT0tBYlJaYlNUd1B0OEN5bjJ6YjItak45LTBqcTlBb2QtM0Q3R2NlZVQxWV91M2xMMWFYY2ZUVnA0SDZxTzloVTB3OWNmVVRLdHVubExjVEQ2cjlzOEdrWnVVdWVtSTlwWWdUSHNFRklUcUhIZEhHbDBBc3d6U0c4YTZhbVlEYWd5SWxQX3RqSURLemRncjFtWWZFNWdwYm5GOUNIRzJ2b1h1cjk3V1ZiQ1EzdEIyN0JBMHVR?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "sus"
-   ]
   }
  ],
  "rebaixados": [
   {
    "manchete": "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos",
-   "veiculos": 25,
-   "veiculos_3h": 3,
+   "veiculos": 28,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-05T18:07:39Z",
    "esquentou": false,
    "ia": {
@@ -486,45 +466,81 @@
    }
   },
   {
-   "manchete": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
-   "veiculos": 19,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-05T13:07:38Z",
-   "esquentou": false,
+   "manchete": "Comboio da líder da oposição venezuelana María Corina Machado é alvo de pedradas e garrafadas",
+   "veiculos": 34,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-05T16:07:34Z",
+   "esquentou": true,
    "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 1,
-    "P": 2,
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 2,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Projeto de infraestrutura logística voltado para escoamento de commodities para o mercado asiático.",
+    "motivo": "Violência contra opositora venezuelana em ato político.",
     "soma": 3
    }
   },
   {
-   "manchete": "Amazonas contesta acusações de omissão ao combate à fumaça no STF e volta a apontar incêndios no Pará",
-   "veiculos": 20,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-05T13:07:38Z",
+   "manchete": "Congresso prioriza pauta econômica e redução da maioridade antes de recesso",
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-06T07:50:54Z",
    "esquentou": true,
    "ia": {
-    "editoria": "gerais",
+    "editoria": "politica",
     "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Disputa entre estados sobre omissão no combate às queimadas.",
+    "motivo": "Congresso acelera pautas econômicas antes do recesso.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Ferrovia entre Brasil e Peru pode reduzir viagem à Ásia em 12 dias",
+   "veiculos": 12,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-05T13:07:38Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Projeto de ferrovia entre Brasil e Peru.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "\"Compromisso é continuar apoiando esses trabalhadores”, afirma Jerônimo Rodrigues durante visita à 17ª Feira da Agricultura Familiar, em Salvador",
+   "veiculos": 7,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-05T13:07:38Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "roca",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Apoio à agricultura familiar na Bahia.",
     "soma": 3
    }
   },
   {
    "manchete": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
-   "veiculos": 3,
-   "veiculos_3h": 3,
+   "veiculos": 5,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-06T12:09:08Z",
    "esquentou": false,
    "ia": {
@@ -540,27 +556,63 @@
    }
   },
   {
-   "manchete": "Cachaça Abaíra marca presença na 17ª Feira da Agricultura Familiar da Bahia, em Salvador",
-   "veiculos": 8,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-05T13:07:38Z",
+   "manchete": "TSE fará novas eleições para prefeito em sete cidades neste domingo; veja onde elas acontecem",
+   "veiculos": 13,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-05T22:07:27Z",
    "esquentou": false,
    "ia": {
-    "editoria": "roca",
+    "editoria": "eleicoes",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Feira da agricultura familiar destaca produção local.",
+    "motivo": "Eleições suplementares para prefeito em sete municípios.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "No Peru, Porto de Chancay conecta a região com mercado asiático",
+   "veiculos": 4,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-06T14:07:22Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "economia",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Porto no Peru conecta América do Sul à Ásia.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita",
+   "veiculos": 11,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-06T00:07:22Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Lula discursa no Uruguai contra a extrema-direita.",
     "soma": 2
    }
   },
   {
    "manchete": "La juventud karinista tendrá su primer acto con Javier Milei y busca ganar poder rumbo a las elecciones del 2027",
-   "veiculos": 6,
-   "veiculos_3h": 2,
+   "veiculos": 7,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-06T00:07:22Z",
    "esquentou": false,
    "ia": {
@@ -574,141 +626,69 @@
     "motivo": "Movimentação da base juvenil de Milei para eleições futuras.",
     "soma": 2
    }
-  },
-  {
-   "manchete": "Avião lança panfletos sobre Cuba pedindo 'eleições transparentes'",
-   "veiculos": 9,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-06T12:09:08Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ação de propaganda externa contra o governo cubano.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Cleitinho promete endurecer combate ao crime em Minas e diz que será “pior que Bukele”",
-   "veiculos": 8,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-05T14:09:57Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "eleicoes",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Declarações de político com foco eleitoral futuro.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Salário mínimo pode subir mais de R$ 120 e chegar a R$ 1.744 em 2027",
-   "veiculos": 9,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-05T11:07:41Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": true,
-    "risco": "",
-    "motivo": "Projeção do salário mínimo afeta o bolso de milhões.",
-    "soma": 6
-   }
-  },
-  {
-   "manchete": "PGR denuncia ex-chefe do INSS, deputado e ex-ministro por fraude em aposentadorias",
-   "veiculos": 4,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-06T12:09:08Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "politica",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": true,
-    "risco": "",
-    "motivo": "Denúncia da PGR por fraude em aposentadorias do INSS.",
-    "soma": 5
-   }
   }
  ],
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
-   "manchete": "Michelle diz que levará Jair Bolsonaro para casa neste sábado (5): 'Meu amor está bem' - aRede",
-   "veiculos": 82,
-   "veiculos_3h": 18,
+   "manchete": "Bolsonaro se recupera, terá alta neste sábado e voltará para prisão domiciliar",
+   "veiculos": 104,
+   "veiculos_3h": 26,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
-   "veiculos": 58,
-   "veiculos_3h": 12,
+   "veiculos": 55,
+   "veiculos_3h": 15,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Israel mata chefe militar do Hamas em Gaza",
-   "veiculos": 37,
-   "veiculos_3h": 24,
+   "manchete": "Ataque israelense mata chefe militar do Hamas em Gaza",
+   "veiculos": 53,
+   "veiculos_3h": 33,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Caravana de Corina Machado atacada por grupos chavistas durante peregrinação",
-   "veiculos": 30,
-   "veiculos_3h": 7,
-   "motivo": "fora: crime ou tragedia (atacada)"
-  },
-  {
-   "manchete": "USWNT vs. Mexico, 2026 Concacaf W Championship 3rd place match: Time, TV schedule, streaming and match thread",
-   "veiculos": 25,
-   "veiculos_3h": 3,
-   "motivo": "fora: entretenimento (streaming)"
-  },
-  {
-   "manchete": "Nikolas vira alvo de ataques após parar de seguir filhos de Bolsonaro",
-   "veiculos": 25,
-   "veiculos_3h": 2,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "María Corina Machado, líder da oposiçăo na Venezuela, tem comboio atacado com pedras e garrafas",
+   "manchete": "Com milhares de torcedores em Londrina, Palmeiras e Grêmio decidem a Copa do Brasil",
    "veiculos": 16,
    "veiculos_3h": 2,
-   "motivo": "fora: crime ou tragedia (atacado)"
-  },
-  {
-   "manchete": "O recorde histórico da Copa do Brasil que pode ser igualado na final entre Palmeiras e Grêmio",
-   "veiculos": 14,
-   "veiculos_3h": 3,
    "motivo": "fora: esporte (palmeiras)"
   },
   {
-   "manchete": "Com 1,2 mil vagas, UEM aplica Vestibular de Verão neste domingo (6)",
+   "manchete": "Manchester United x Coventry City: onde assistir, horário e escalações",
    "veiculos": 13,
-   "veiculos_3h": 3,
+   "veiculos_3h": 5,
+   "motivo": "fora: esporte (manchester)"
+  },
+  {
+   "manchete": "Flávio Bolsonaro fala em 'traíras' e critica direita que nega vínculo com bolsonarismo",
+   "veiculos": 12,
+   "veiculos_3h": 11,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Manchester United x Coventry City: onde assistir, horário e escalações",
+   "manchete": "Roman Kopylov vence Israel Adesanya na luta principal do UFC Arábia Saudita",
+   "veiculos": 12,
+   "veiculos_3h": 2,
+   "motivo": "fora: esporte (ufc)"
+  },
+  {
+   "manchete": "Drone russo atinge pessoas perto de árvore de Natal na Ucrânia e deixa cinco feridos",
    "veiculos": 11,
-   "veiculos_3h": 8,
-   "motivo": "fora: esporte (manchester)"
+   "veiculos_3h": 6,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Vavá, ídolo do Atlético-MG e último campeão do Gelo, morre aos 97 anos",
+   "veiculos": 9,
+   "veiculos_3h": 3,
+   "motivo": "fora: crime ou tragedia (morre)"
+  },
+  {
+   "manchete": "Confira a partir das 11h deste domingo (6) o resultado do concurso 3095 da Mega-Sena",
+   "veiculos": 8,
+   "veiculos_3h": 6,
+   "motivo": "fora: entretenimento (mega sena)"
   }
  ]
 }
