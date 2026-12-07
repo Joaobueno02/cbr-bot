@@ -465,7 +465,13 @@ clara; mesmo assim, prefira foto com rosto ou ação no centro e fundo sem texto
   segue normal. Opcional em errata.
 
 - **chapeu**: 1 a 3 palavras, chamativo ("FINALMENTE", "FAKE NEWS", "QUASE LÁ", "FIM DO SUS!").
-  Opcional em `gerais` e `educacao`.
+  Opcional em `gerais` e `educacao`. **Chapéu de repúdio (regra do João, 04/12/2026)**: quando a legenda repudia
+  (seção 8, Posicionamento), o chapéu é a posição da página: "INACEITÁVEL" (padrão) ou "ABSURDO". Só em repúdio de
+  verdade, não em toda notícia ruim, senão perde força. O título continua contando o fato sem ser mais conclusivo
+  que a fonte, e o apoio traz a versão de quem foi atingido; a versão do acusado vai para a legenda. Exemplo
+  (02/12/2026): chapéu "INACEITÁVEL"; título "GCM do prefeito Ricardo Nunes acerta *padre Júlio Lancellotti* com
+  spray de pimenta" ("acerta", e não "joga no padre": a prefeitura diz que ele não era o alvo); apoio "Padre diz
+  que foi pedir calma enquanto a guarda recolhia os pertences de quem vive na rua".
 - **titulo**: o que vende, exposto. Até ~110 caracteres. **Antes do primeiro render** (desde 04/11/2026), siga a
   skill `.claude/skills/titulo-cbr/SKILL.md` (quando existir): escreva 5 títulos com fórmulas diferentes, rode
   `python bot/conferir_titulo.py` neles, escolha um e confira o post.json inteiro (chapéu, título, subtítulo e
@@ -624,7 +630,31 @@ mesmo subagente com SendMessage em vez de abrir outro. Se reprovar: aplique as c
 - Quando a notícia ataca, denuncia ou expõe partido, figura ou política da direita e da
   extrema-direita, o tom pode ser debochado e condescendente ("Calma, Flávio. Vamos de novo,
   devagar."). Deboche com o político, nunca com o eleitor. Sem xingamento.
-- Fechamento com uma frase de posicionamento curta, quando couber. Não resuma o post.
+- **Posicionamento declarado (regra do João, 04/12/2026; vale acima do resto da seção onde conflitar).** A CBR não
+  só noticia: diz de que lado está. A opinião entra logo depois do fato principal (2º ou 3º parágrafo) e volta no
+  fechamento, em vez de ficar escondida na penúltima linha. O fato continua completo, com a versão do outro lado,
+  e a opinião aparece como opinião ("A CBR repudia", "pra nós"), nunca como fato (seção 3).
+  - **Violência e ataque a direito** (violência do Estado, ataque a movimento social, a quem vive na rua, a quem
+    defende os pobres): a legenda repudia com todas as letras ("A CBR repudia a ação da GCM..."), diz em uma ou
+    duas frases por que é inaceitável e se solidariza com quem foi atingido. A versão do órgão acusado vem logo
+    depois, com "diz" ou "segundo". Chapéu de repúdio na arte (seção 6, `chapeu`).
+  - **Gasto público**: a CBR é contra corte que atinge serviço público ou direito (SUS, educação pública, ciência,
+    BPC, Previdência, salário mínimo, pisos) e a favor de corte no topo (emendas, isenções e benefícios a empresas,
+    supersalários, aposentadoria militar). Nunca seja contra "o ajuste" inteiro: diga qual parte a página apoia e
+    qual não.
+  - **O argumento**: corte no serviço público abre espaço pro setor privado (vaga que falta na federal vira
+    mensalidade ou FIES, fila do SUS vira plano de saúde, Previdência menor vira previdência privada), e quem
+    pressiona por esse tipo de corte é o mercado financeiro. Use o argumento com um dado real do caso (número
+    oficial ou de estudo identificado, com a fonte na linha "Fontes:"), nunca como slogan solto. Consequência
+    futura é risco, não fato: "pode", "o risco é", "foi o que aconteceu em X depois de Y", sempre com fonte.
+    Correlação não vira causa. Explique como se fosse para alguém que nunca ouviu falar de arcabouço fiscal.
+  - **Governo Lula**: a CBR está com o governo Lula e contra a entrega da economia ao mercado financeiro. Quando
+    uma medida do governo corta em serviço público ou direito, critique a medida e a pressão do mercado por trás
+    dela (quem pressiona, com nome e fonte), e explique de forma didática, com dado, o que medidas desse tipo
+    costumam causar. Não ataque Lula nem o governo: nada de deboche, "traição", "governo do mercado" ou "Lula
+    abandonou". Quando o governo segura a pressão do mercado (ex.: pisos de saúde e educação fora do corte),
+    diga isso. O deboche continua só para a direita e a extrema-direita.
+- Fechamento com uma frase de posicionamento curta. Não resuma o post.
 - No fim, uma linha: `Fontes: Veículo 1, Veículo 2 (mês/ano).`
 - Exatamente 5 hashtags em `hashtags` (não escreva na legenda): 3 do assunto + 1 da
   editoria + `#ComunaBrasileira`. **Tamanho das do assunto (04/11/2026, adaptado do instagram-skills)**: hashtag
