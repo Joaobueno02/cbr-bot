@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-08T08:37:19Z",
- "pauta_quando": "2026-12-08T08:37:18Z",
+ "quando": "2026-12-08T10:09:07Z",
+ "pauta_quando": "2026-12-08T10:09:06Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,14 +8,14 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 21,
-  "falhas_antes": null,
-  "pedidos_hoje": 3
+  "modelo": "gemini-3.5-flash",
+  "avaliados_agora": 11,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 8
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 128,
- "novos_3h": 5,
+ "total_assuntos": 131,
+ "novos_3h": 6,
  "esquentaram": 3,
  "candidatos": [
   {
@@ -23,8 +23,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 142,
-   "veiculos_3h": 23,
+   "veiculos": 175,
+   "veiculos_3h": 53,
    "na_pauta_desde": "2026-12-07T09:57:19Z",
    "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml",
    "editoria": "economia",
@@ -44,81 +44,57 @@
    }
   },
   {
-   "manchete": "Podcast explica as medidas da segunda fase do ajuste fiscal do governo Lula 4",
-   "secoes": [
-    "B",
-    "D-terra"
-   ],
-   "veiculos": 15,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-07T13:09:15Z",
-   "link": "https://www1.folha.uol.com.br/podcasts/2026/12/podcast-explica-as-medidas-da-segunda-fase-do-ajuste-fiscal-do-governo-lula-4.shtml",
-   "editoria": "roca",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 2,
-    "P": 3,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Explica medidas fiscais do governo de impacto direto na economia.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Médicos de UPAs estaduais mantêm paralisação após reunião; e profissionais de saúde do município ameaçam greve por atrasos nos salários",
+   "manchete": "C&A antecipa fim da escala 6x1 e adota dois dias de folga em todas as lojas",
    "secoes": [
     "B"
    ],
-   "veiculos": 4,
+   "veiculos": 5,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-08T08:37:18Z",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/08/saude-publica-do-rj-tem-greve-em-upas-atrasos-salariais-e-denuncias-de-falta-de-profissionais.ghtml",
+   "na_pauta_desde": "2026-12-08T10:09:06Z",
+   "link": "https://tvtnews.com.br/faltam-8-dias-para-o-fim-da-escala-6x1/",
    "editoria": "economia",
-   "nota": 5,
+   "nota": 4,
    "esquentou": false,
    "lente": [
-    "salario",
-    "greve"
+    "6x1"
    ],
    "ia": {
-    "editoria": "saude",
+    "editoria": "economia",
     "I": 3,
-    "V": 2,
+    "V": 3,
     "P": 2,
-    "formato": "carrossel",
+    "formato": "reels",
     "repetido": false,
     "risco": "",
-    "motivo": "Greve e paralisação na saúde afetam serviços essenciais e salários.",
-    "soma": 5
+    "motivo": "Grande vitória dos trabalhadores do varejo que fortalece a luta pelo fim da 6x1.",
+    "soma": 6
    }
   },
   {
-   "manchete": "Governo acelera compra de alimentos para estoques por risco de alta de preços com El Niño",
+   "manchete": "Decisão do STF de limitar penduricalhos elevou salário de metade dos juízes federais",
    "secoes": [
-    "D-america_latina"
+    "B",
+    "C-nacional"
    ],
-   "veiculos": 17,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-07T08:59:22Z",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-acelera-compra-de-alimentos-para-estoques-por-risco-de-alta-de-precos-com-el-nino.shtml",
-   "editoria": "america_latina",
+   "veiculos": 5,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-08T08:37:18Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/decisao-do-stf-de-limitar-penduricalhos-elevou-salario-de-metade-dos-juizes-federais.shtml",
+   "editoria": "politica",
    "nota": 5,
    "esquentou": false,
-   "lente": [],
+   "lente": [
+    "salario"
+   ],
    "ia": {
-    "editoria": "roca",
-    "I": 3,
-    "V": 2,
+    "editoria": "politica",
+    "I": 2,
+    "V": 3,
     "P": 2,
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Governo compra alimentos para estoques devido a risco de alta de preços.",
+    "motivo": "Denúncia forte de privilégios e distorções salariais na elite do Judiciário.",
     "soma": 5
    }
   },
@@ -127,9 +103,9 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 15,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-06T22:07:08Z",
+   "veiculos": 16,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-08T10:09:06Z",
    "link": "https://www.cartacapital.com.br/politica/senado-vota-nesta-terca-feira-projeto-que-pune-discriminacao-contra-politicos/",
    "editoria": "politica",
    "nota": 4,
@@ -148,39 +124,11 @@
    }
   },
   {
-   "manchete": "Decisão do STF de limitar penduricalhos elevou salário de metade dos juízes federais",
-   "secoes": [
-    "B",
-    "C-nacional"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-08T08:37:18Z",
-   "link": "https://www1.folha.uol.com.br/poder/2026/12/decisao-do-stf-de-limitar-penduricalhos-elevou-salario-de-metade-dos-juizes-federais.shtml",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "salario"
-   ],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Privilégios e penduricalhos no STF elevam salários de juízes.",
-    "soma": 4
-   }
-  },
-  {
    "manchete": "Comissão ouve ministro da Justiça sobre mudanças na PF e investigação do Banco Master",
    "secoes": [
     "B"
    ],
-   "veiculos": 12,
+   "veiculos": 13,
    "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-07T21:08:04Z",
    "link": "https://www.camara.leg.br/noticias/1326683-comissao-ouve-ministro-da-justica-sobre-mudancas-na-pf-e-investigacao-do-banco-master",
@@ -204,55 +152,111 @@
    }
   },
   {
-   "manchete": "Milei volvió a atacar a Lula y profundizó la tensión con Brasil en el Mercosur",
+   "manchete": "Audiência termina sem acordo e greve dos rodoviários deve continuar na Grande Vitória; Justiça mantém multa diária de R$ 100 mil",
    "secoes": [
-    "B",
-    "D-america_latina"
+    "B"
    ],
-   "veiculos": 9,
+   "veiculos": 6,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-07T00:24:27Z",
-   "link": "https://ladiaria.com.uy/politica/articulo/2026/12/csukasi-ninguna-de-las-preocupaciones-manifestadas-por-brasil-durante-la-cumbre-del-mercosur-es-real/",
-   "editoria": "america_latina",
-   "nota": 5,
+   "na_pauta_desde": "2026-12-07T19:07:45Z",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUlgteUYzQ2JzSFhqX2FpaV85SkdqMllNZ0FUYm1LanRFU2YteGlrUmdHcVA5NDJzU2VWbFlHcWJXT1FJOGwtWTE2Q2lRdHdySDNPWGx2SEZwcTdkeS0xY3J4ZWtFeTI3aVl1YlFGVzRUNUpaNkVnYTNOZWpkeHptTjNfQ0RuY2pVa3QydC13VDFrdi1aQUdDeHVmRnBXTHNGeXNNb2FHQUZBUkR0Ny14UFZCWUs5Vy0xZmFKelNHUW44UVBKczlFS0QwellMa3A2WlVyT3JWWkJOWUt6bzNYQkhGRDlBWEJ2b01R0gH6AUFVX3lxTE91Tlk4RGRNdC1RVk1kdnpsSXdxOXY0NlUyQy03em51SUZScHdld0pTa3JHemdCN3UyTUI2bEx1TGhmbFdWRWgyNklBVmVqdTFnV2JFdG5IdzJ0cDVsYThUSllpVHc3Q2UySHFjYWFDYUVtNGIwdE1OOFQ5NVBVZDY2WGRILUdJMFRTLTN6ck1sbEp5cU5vVU43U2lUVndFLXlKRFdXcF93TExxQ1NnNzNGNTcwb0F6OWY4OEhSTlYtNm5wQTYydXFtbjY3VldMY015REl3OFZXWldUNDViM01RUVpCaTNSN0g0OVlSaDd1VzZPVFBNSHJiTUE?oc=5",
+   "editoria": "economia",
+   "nota": 4,
    "esquentou": false,
    "lente": [
-    "milei"
+    "greve"
    ],
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "economia",
     "I": 2,
     "V": 2,
     "P": 2,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Tensão entre Milei e governo brasileiro escala no Mercosul.",
+    "motivo": "Fato novo sobre o impasse e a pressão judicial contra a greve dos rodoviários.",
     "soma": 4
    }
   },
   {
-   "manchete": "Mais de 30 criminosos armados invadem hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás'; vídeo",
+   "manchete": "Ufes suspende aulas em Vitória por causa da greve dos rodoviários",
    "secoes": [
-    "D-america_latina"
+    "B"
    ],
-   "veiculos": 32,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-07T13:09:15Z",
-   "link": "https://g1.globo.com/go/goias/noticia/2026/12/07/criminosos-invadem-hospital-na-bolivia-para-tentar-resgatar-pablo-escobar-de-goias.ghtml",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": true,
-   "lente": [],
+   "veiculos": 7,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-08T01:07:06Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZkRWRmJ5N2psWmdJdVgxTWxUbl9Jc1JQSWpuandPR2pQZzRwejdxbjllcmk1anNRallkRFFWcU10b2N2dWVyX2szX2RpclRyaFBOWG5Qam5sNTlIQTB6NWoxZnhVbmhXUVVWT0hOejRRcWlSM2ROdkdZaDVDaC1VakMzWDktN3d4M29fSE55NUlVSVlKbTc2NUtqeExiMlAxbFJz?oc=5",
+   "editoria": "economia",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "greve"
+   ],
    "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
+    "editoria": "gerais",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Invasão armada a hospital na Bolívia repercute fortemente.",
+    "motivo": "Impacto direto da greve de rodoviários nas aulas universitárias.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Greve dos rodoviários: oficiais de Justiça vão às garagens para liberar ônibus",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-08T10:09:06Z",
+   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/08/2o-dia-de-greve-dos-rodoviarios-comeca-com-terminais-vazios-e-policiais-em-garagens-de-onibus-na-grande-vitoria.ghtml",
+   "editoria": "economia",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "greve"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Ação da Justiça para furar a greve e pressionar trabalhadores rodoviários.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Força Nacional do SUS chega ao PA para atendimento em áreas afetadas por incêndios",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 17,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-07T21:08:04Z",
+   "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/forca-nacional-do-sus-reforca-atendimento-atingidos-por-incendios",
+   "editoria": "roca",
+   "nota": 7,
+   "esquentou": true,
+   "lente": [
+    "sus",
+    "incendio"
+   ],
+   "ia": {
+    "editoria": "saude",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Ação emergencial do SUS no PA afeta saúde pública e atrai forte interesse.",
     "soma": 4
    }
   },
@@ -283,22 +287,6 @@
     "motivo": "Apoio à greve de limpeza urbana valoriza luta operária.",
     "soma": 4
    }
-  },
-  {
-   "manchete": "Longe das novelas, Rafael Cardoso cuida de uma fazenda com agrofloresta e alimentos sem agrotóxico em Cachoeiras de Macacu, que já entregou cestas a comunidades",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-08T08:37:18Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWltUVI3cnlsd0JfaXF3elZVdEp1ajNPa1ZtczdKRUxhQVNKNGFQN3ktRFpMUlh4UDJtR3Jwc2Uxa0R3TVpYREZQSS1YcHZhSndLNU5QOWJuYVQzZ3M3M0RHV2tfQXdCcU1Pa045X1ZVRnZZeXI3ZTdKdXFTd0NFUGNBb2Jqd2dhSEY1YlZET3Jfa2NSWEdDOVVEekFURjhqR0Q4?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "agrotoxic"
-   ]
   },
   {
    "manchete": "Preço Comparado Nordeste: Maceió tem a maior inflação da cesta básica em novembro",
@@ -338,8 +326,8 @@
   },
   {
    "manchete": "Delcy diz que captura de Maduro foi o princípio da transformação",
-   "veiculos": 13,
-   "veiculos_3h": 1,
+   "veiculos": 15,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-07T21:08:04Z",
    "esquentou": true,
    "ia": {
@@ -351,6 +339,24 @@
     "repetido": false,
     "risco": "",
     "motivo": "Declaração sobre captura de Maduro na Venezuela.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Mais de 30 criminosos armados invadem hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás'; vídeo",
+   "veiculos": 40,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-07T13:09:15Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "violência armada",
+    "motivo": "Ação de resgate impressionante na América Latina, mas sem centralidade política imediata.",
     "soma": 3
    }
   },
@@ -391,82 +397,28 @@
    }
   },
   {
-   "manchete": "Comissão aprova incentivo a feiras livres para agricultores familiares e pequenos produtores rurais",
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-08T08:37:18Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Incentivo a feiras livres para agricultura familiar.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Em 6 dias, Pará tem quase um terço das queimadas registradas em dezembro de 2025",
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-08T08:37:18Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Alerta sobre avanço de queimadas no Pará.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "STF aponta que seis das dez terras indígenas mais afetadas por queimadas ficam em Mato Grosso",
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-08T08:37:18Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Queimadas em terras indígenas no Mato Grosso.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Resultado Vestibular Unesp 2027 é divulgado hoje",
-   "veiculos": 43,
-   "veiculos_3h": 2,
+   "manchete": "Uespi abre inscrições para 80 bolsas de auxílio-moradia",
+   "veiculos": 13,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-07T21:08:04Z",
    "esquentou": false,
    "ia": {
     "editoria": "educacao",
-    "I": 2,
+    "I": 1,
     "V": 1,
-    "P": 0,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Resultado de vestibular de grande universidade estadual.",
-    "soma": 3
+    "motivo": "Notícia de interesse regional com impacto e alcance limitados para o público geral.",
+    "soma": 2
    }
   },
   {
    "manchete": "Anvisa aprova duas novas canetas à base de semaglutida",
-   "veiculos": 50,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-06T22:07:08Z",
+   "veiculos": 44,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-08T10:09:06Z",
    "esquentou": false,
    "ia": {
     "editoria": "saude",
@@ -481,20 +433,56 @@
    }
   },
   {
-   "manchete": "Mexico hikes minimum wage for 2027 despite inflation concerns",
-   "veiculos": 6,
+   "manchete": "Canadá está interessado em acordo comercial com Brasil ou com Mercosul, diz primeiro-ministro",
+   "veiculos": 5,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-07T15:07:36Z",
+   "na_pauta_desde": "2026-12-07T23:53:33Z",
    "esquentou": false,
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "economia",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Aumento do salário mínimo no México.",
+    "motivo": "Notícia sobre comércio internacional sem apelo popular ou impacto imediato.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "VÍDEO: Professores usam IA para mostrar profissões dos sonhos a alunos de comunidade quilombola no PI",
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-08T08:37:18Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "educacao",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Uso de IA por professores em comunidade quilombola.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Longe das novelas, Rafael Cardoso cuida de uma fazenda com agrofloresta e alimentos sem agrotóxico em Cachoeiras de Macacu, que já entregou cestas a comunidades",
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-08T08:37:18Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "roca",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Iniciativa de agroecologia envolvendo celebridade, porém de apelo político limitado.",
     "soma": 2
    }
   }
@@ -502,62 +490,62 @@
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
-   "manchete": "Nikolas avalia expor Eduardo Bolsonaro após novas indiretas; entenda",
-   "veiculos": 66,
-   "veiculos_3h": 3,
+   "manchete": "Nikolas Ferreira avalia expor Eduardo Bolsonaro após ofensiva dos filhos do ex-presidente",
+   "veiculos": 68,
+   "veiculos_3h": 7,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Valdemar vai aos EUA para se reunir com Eduardo Bolsonaro em meio a divergências internas no PL",
    "veiculos": 37,
-   "veiculos_3h": 1,
+   "veiculos_3h": 3,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Trump ameaça retirar tropas da Europa e da Ásia se governo parar",
+   "veiculos": 31,
+   "veiculos_3h": 5,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Novo pacote de ajuste do governo inclui cobrança de IOF sobre títulos como LCA e LCI",
+   "veiculos": 29,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Após Eisenkot anunciar coalizão, Netanyahu acusa opositor de se unir a 'inimigos de Israel que apoiam o terrorismo'",
-   "veiculos": 25,
-   "veiculos_3h": 2,
+   "veiculos": 28,
+   "veiculos_3h": 3,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
    "manchete": "Dosimetria: STF faz maioria para validar lei que pode reduzir pena de Bolsonaro",
-   "veiculos": 19,
-   "veiculos_3h": 2,
+   "veiculos": 21,
+   "veiculos_3h": 3,
    "motivo": "repetido (20261206-1330-stf-maioria-dosimetria)"
   },
   {
-   "manchete": "Cientistas mapeiam maior floresta marinha tropical do mundo no Brasil",
+   "manchete": "Cientistas do Brasil descobrem a maior floresta marinha tropical do mundo",
+   "veiculos": 20,
+   "veiculos_3h": 3,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "72% das mulheres consideram acertada proibição das bets, aponta pesquisa",
    "veiculos": 18,
    "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Trump ameaça retirar tropas do exterior e suspender ajuda à Ucrânia em caso de paralisação do governo",
-   "veiculos": 17,
-   "veiculos_3h": 2,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "72% das mulheres consideram acertada proibição das bets, aponta pesquisa",
-   "veiculos": 16,
-   "veiculos_3h": 3,
+   "manchete": "Brazil scientists map world’s largest tropical marine forest off its coast",
+   "veiculos": 12,
+   "veiculos_3h": 4,
    "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Novo salário mínimo deve ter aumento de R$ 123 em 2027",
-   "veiculos": 15,
-   "veiculos_3h": 0,
-   "motivo": "repetido (20261207-1330-mexico-minimo-105)"
   },
   {
    "manchete": "Tesla e SpaceX não chegam a acordo sobre fusão e encerram negociações",
-   "veiculos": 11,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Brazil scientists map world’s largest tropical marine forest off its coast",
-   "veiculos": 9,
+   "veiculos": 10,
    "veiculos_3h": 2,
    "motivo": "sem editoria"
   }
