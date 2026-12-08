@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-08T10:09:07Z",
- "pauta_quando": "2026-12-08T10:09:06Z",
+ "quando": "2026-12-08T11:01:54Z",
+ "pauta_quando": "2026-12-08T11:01:54Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,28 +8,28 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.5-flash",
-  "avaliados_agora": 11,
-  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in",
-  "pedidos_hoje": 8
+  "modelo": "gemini-3.5-flash-lite",
+  "avaliados_agora": 12,
+  "falhas_antes": null,
+  "pedidos_hoje": 9
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 131,
- "novos_3h": 6,
- "esquentaram": 3,
+ "total_assuntos": 122,
+ "novos_3h": 10,
+ "esquentaram": 0,
  "candidatos": [
   {
-   "manchete": "Governo confirma apresentação de plano fiscal na tarde desta segunda (7)",
+   "manchete": "Governo anuncia nesta segunda nova etapa do pacote fiscal para equilibrar contas públicas",
    "secoes": [
     "B"
    ],
-   "veiculos": 175,
-   "veiculos_3h": 53,
+   "veiculos": 179,
+   "veiculos_3h": 56,
    "na_pauta_desde": "2026-12-07T09:57:19Z",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-anuncia-nesta-segunda-nova-etapa-do-pacote-fiscal-para-equilibrar-contas-publicas.ghtml",
    "editoria": "economia",
    "nota": 4,
-   "esquentou": true,
+   "esquentou": false,
    "lente": [],
    "ia": {
     "editoria": "economia",
@@ -39,7 +39,35 @@
     "formato": "reels",
     "repetido": false,
     "risco": "",
-    "motivo": "Plano fiscal do governo atrai enorme cobertura e debate nacional.",
+    "motivo": "Novo pacote fiscal do governo afeta diretamente contas públicas e economia.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Comissão ouve ministro da Justiça sobre mudanças na PF e investigação do Banco Master",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 15,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-07T21:08:04Z",
+   "link": "https://www.camara.leg.br/noticias/1326683-comissao-ouve-ministro-da-justica-sobre-mudancas-na-pf-e-investigacao-do-banco-master",
+   "editoria": "politica",
+   "nota": 7,
+   "esquentou": false,
+   "lente": [
+    "master",
+    "banco"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 3,
+    "V": 3,
+    "P": 3,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Ministro na comissão e caso Master geram alta repercussão política.",
     "soma": 6
    }
   },
@@ -77,11 +105,11 @@
     "C-nacional"
    ],
    "veiculos": 5,
-   "veiculos_3h": 5,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-08T08:37:18Z",
    "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/decisao-do-stf-de-limitar-penduricalhos-elevou-salario-de-metade-dos-juizes-federais.shtml",
    "editoria": "politica",
-   "nota": 5,
+   "nota": 4,
    "esquentou": false,
    "lente": [
     "salario"
@@ -99,12 +127,65 @@
    }
   },
   {
+   "manchete": "Comissão debate impactos da inteligência artificial no trabalho",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-08T10:09:06Z",
+   "link": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Impacto da inteligência artificial nas relações e postos de trabalho.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Justiça determina que BRB forneça dados de tratativas da compra do Master",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-08T11:01:54Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/justica-determina-que-brb-forneca-dados-de-tratativas-da-compra-do-master.shtml",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "master"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Dados do BRB sobre o caso Master envolvem figuras públicas e corrupção.",
+    "soma": 4
+   }
+  },
+  {
    "manchete": "Senado vota na terça-feira (8) projeto que prevê prisão para quem negar conta ou crédito a políticos; entenda",
    "secoes": [
     "B"
    ],
    "veiculos": 16,
-   "veiculos_3h": 4,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-08T10:09:06Z",
    "link": "https://www.cartacapital.com.br/politica/senado-vota-nesta-terca-feira-projeto-que-pune-discriminacao-contra-politicos/",
    "editoria": "politica",
@@ -124,30 +205,28 @@
    }
   },
   {
-   "manchete": "Comissão ouve ministro da Justiça sobre mudanças na PF e investigação do Banco Master",
+   "manchete": "Con rehenes como escudos humanos, un grupo comando intentó liberar al narco \"Pablo Escobar de Goias\" en una clínica de Bolivia",
    "secoes": [
-    "B"
+    "B",
+    "D-america_latina"
    ],
-   "veiculos": 13,
+   "veiculos": 9,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-07T21:08:04Z",
-   "link": "https://www.camara.leg.br/noticias/1326683-comissao-ouve-ministro-da-justica-sobre-mudancas-na-pf-e-investigacao-do-banco-master",
-   "editoria": "politica",
-   "nota": 6,
-   "esquentou": true,
-   "lente": [
-    "master",
-    "banco"
-   ],
+   "na_pauta_desde": "2026-12-07T15:07:36Z",
+   "link": "https://elpais.com/america/2026-12-08/una-treintena-de-hombres-armados-asaltan-un-hospital-en-bolivia-para-rescatar-a-un-lider-del-narco-brasileno.html",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
    "ia": {
-    "editoria": "politica",
+    "editoria": "america_latina",
     "I": 2,
     "V": 2,
     "P": 2,
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Investigações sobre PF e Banco Master geram tensão institucional.",
+    "motivo": "Ação cinematográfica de resgate de narcotraficante na Bolívia.",
     "soma": 4
    }
   },
@@ -156,7 +235,7 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 6,
+   "veiculos": 5,
    "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-07T19:07:45Z",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUlgteUYzQ2JzSFhqX2FpaV85SkdqMllNZ0FUYm1LanRFU2YteGlrUmdHcVA5NDJzU2VWbFlHcWJXT1FJOGwtWTE2Q2lRdHdySDNPWGx2SEZwcTdkeS0xY3J4ZWtFeTI3aVl1YlFGVzRUNUpaNkVnYTNOZWpkeHptTjNfQ0RuY2pVa3QydC13VDFrdi1aQUdDeHVmRnBXTHNGeXNNb2FHQUZBUkR0Ny14UFZCWUs5Vy0xZmFKelNHUW44UVBKczlFS0QwellMa3A2WlVyT3JWWkJOWUt6bzNYQkhGRDlBWEJ2b01R0gH6AUFVX3lxTE91Tlk4RGRNdC1RVk1kdnpsSXdxOXY0NlUyQy03em51SUZScHdld0pTa3JHemdCN3UyTUI2bEx1TGhmbFdWRWgyNklBVmVqdTFnV2JFdG5IdzJ0cDVsYThUSllpVHc3Q2UySHFjYWFDYUVtNGIwdE1OOFQ5NVBVZDY2WGRILUdJMFRTLTN6ck1sbEp5cU5vVU43U2lUVndFLXlKRFdXcF93TExxQ1NnNzNGNTcwb0F6OWY4OEhSTlYtNm5wQTYydXFtbjY3VldMY015REl3OFZXWldUNDViM01RUVpCaTNSN0g0OVlSaDd1VzZPVFBNSHJiTUE?oc=5",
@@ -179,16 +258,43 @@
    }
   },
   {
-   "manchete": "Ufes suspende aulas em Vitória por causa da greve dos rodoviários",
+   "manchete": "Lula y un ultimátum para Milei que pone en riesgo la producción y el comercio con Argentina",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 9,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-08T11:01:54Z",
+   "link": "https://www.jornada.com.mx/2026/12/08/economia/020n4eco?partner=rss",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "milei"
+   ],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Relação tensa entre Brasil e Argentina impacta economia e comércio regional.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Ufes suspende atividades da manhã em Vitória durante greve do Transcol",
    "secoes": [
     "B"
    ],
-   "veiculos": 7,
-   "veiculos_3h": 2,
+   "veiculos": 9,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-08T01:07:06Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZkRWRmJ5N2psWmdJdVgxTWxUbl9Jc1JQSWpuandPR2pQZzRwejdxbjllcmk1anNRallkRFFWcU10b2N2dWVyX2szX2RpclRyaFBOWG5Qam5sNTlIQTB6NWoxZnhVbmhXUVVWT0hOejRRcWlSM2ROdkdZaDVDaC1VakMzWDktN3d4M29fSE55NUlVSVlKbTc2NUtqeExiMlAxbFJz?oc=5",
+   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/08/2o-dia-de-greve-dos-rodoviarios-comeca-com-terminais-vazios-e-policiais-em-garagens-de-onibus-na-grande-vitoria.ghtml",
    "editoria": "economia",
-   "nota": 4,
+   "nota": 5,
    "esquentou": false,
    "lente": [
     "greve"
@@ -201,62 +307,7 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Impacto direto da greve de rodoviários nas aulas universitárias.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Greve dos rodoviários: oficiais de Justiça vão às garagens para liberar ônibus",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-08T10:09:06Z",
-   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/08/2o-dia-de-greve-dos-rodoviarios-comeca-com-terminais-vazios-e-policiais-em-garagens-de-onibus-na-grande-vitoria.ghtml",
-   "editoria": "economia",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "greve"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ação da Justiça para furar a greve e pressionar trabalhadores rodoviários.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Força Nacional do SUS chega ao PA para atendimento em áreas afetadas por incêndios",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 17,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-07T21:08:04Z",
-   "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/forca-nacional-do-sus-reforca-atendimento-atingidos-por-incendios",
-   "editoria": "roca",
-   "nota": 7,
-   "esquentou": true,
-   "lente": [
-    "sus",
-    "incendio"
-   ],
-   "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ação emergencial do SUS no PA afeta saúde pública e atrai forte interesse.",
+    "motivo": "Impacto da greve do transporte na rotina de estudantes universitários.",
     "soma": 4
    }
   },
@@ -289,27 +340,59 @@
    }
   },
   {
-   "manchete": "Preço Comparado Nordeste: Maceió tem a maior inflação da cesta básica em novembro",
+   "manchete": "Aumenta el consumo de bolsas de nicotina oral entre adolescentes",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-08T11:01:54Z",
+   "link": "https://www.jornada.com.mx/2026/12/08/politica/013n2pol?partner=rss",
+   "editoria": "educacao",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "bolsas"
+   ]
+  },
+  {
+   "manchete": "Entre imóveis, veículos e barcos, PF bloqueia R$ 20,2 milhões em bens de grupo suspeito de contrabandear agrotóxicos em MS",
    "secoes": [
     "D-terra"
    ],
    "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-08T08:37:18Z",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSTMzbFJwam5OZHFPYVhGcEVvYmJWNXFybFJYWDVKTVF3eU5ReUlLZFZuOVg4V3VxUnVGVUV6b3oybWhWekxwVm9KOGlEaWV6cDJnVzV4Um5sUVdyb1djTVExdTdIeFRzbHkyYXBORDlQNjlSdWVhNzROQk5pbGx1U0MxaDRxZGFvMmJ2NmE4cklYX2xqT3VEZ3ZhbEQzSDVzQjJTcVoxdmhGR1VJdjE2OFF0WTZJRW9hcl9LODU0NDhlaWdQbXRWWEJNQ1FKUERZRi0wVVc4UQ?oc=5",
-   "editoria": "economia",
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-08T11:01:54Z",
+   "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/08/entre-imoveis-veiculos-e-barcos-pf-bloqueia-r-202-milhoes-em-bens-de-grupo-suspeito-de-contrabandear-agrotoxicos-em-ms.ghtml",
+   "editoria": "roca",
    "nota": 3,
    "esquentou": false,
    "lente": [
-    "cesta basica"
+    "agrotoxic"
+   ]
+  },
+  {
+   "manchete": "En Chiapas exigen a la Corte resolver histórica disputa agraria con Oaxaca",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-08T11:01:54Z",
+   "link": "https://www.jornada.com.mx/2026/12/08/estados/027n1est?partner=rss",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "corte"
    ]
   }
  ],
  "rebaixados": [
   {
    "manchete": "Apagamos o incêndio e alguém acende o fogo novamente: a rotina dos brigadistas no Pará",
-   "veiculos": 4,
-   "veiculos_3h": 3,
+   "veiculos": 3,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-08T08:37:18Z",
    "esquentou": false,
    "ia": {
@@ -326,7 +409,7 @@
   },
   {
    "manchete": "Delcy diz que captura de Maduro foi o princípio da transformação",
-   "veiculos": 15,
+   "veiculos": 16,
    "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-07T21:08:04Z",
    "esquentou": true,
@@ -343,27 +426,9 @@
    }
   },
   {
-   "manchete": "Mais de 30 criminosos armados invadem hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás'; vídeo",
-   "veiculos": 40,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-07T13:09:15Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "violência armada",
-    "motivo": "Ação de resgate impressionante na América Latina, mas sem centralidade política imediata.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "No Maranhão, Governo Federal realiza agenda na Terra Indígena Arariboia para acompanhar ações de proteção aos indígenas isolados",
-   "veiculos": 3,
-   "veiculos_3h": 0,
+   "manchete": "Em 6 dias, Pará tem quase um terço das queimadas registradas em dezembro de 2025",
+   "veiculos": 4,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-08T08:37:18Z",
    "esquentou": false,
    "ia": {
@@ -374,7 +439,43 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Proteção a povos indígenas isolados no Maranhão.",
+    "motivo": "Alerta sobre avanço rápido de queimadas no Pará.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Falsos agentes do SUS são presos por aplicar golpe do recadastramento em idosos no Rio",
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-08T11:01:54Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "saude",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Golpe contra idosos se passando por agentes do SUS.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Queimadas no Pará: equipes de saúde atenderão indígenas afetados",
+   "veiculos": 15,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-07T21:08:04Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Atendimento a indígenas afetados por queimadas no Pará.",
     "soma": 3
    }
   },
@@ -397,27 +498,27 @@
    }
   },
   {
-   "manchete": "Uespi abre inscrições para 80 bolsas de auxílio-moradia",
-   "veiculos": 13,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-07T21:08:04Z",
+   "manchete": "Local de prova da reaplicação do Enem 2026 é divulgado; saiba como consultar",
+   "veiculos": 10,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-07T23:07:53Z",
    "esquentou": false,
    "ia": {
     "editoria": "educacao",
-    "I": 1,
+    "I": 2,
     "V": 1,
-    "P": 1,
+    "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Notícia de interesse regional com impacto e alcance limitados para o público geral.",
-    "soma": 2
+    "motivo": "Divulgação de local de prova do Enem atinge estudantes.",
+    "soma": 3
    }
   },
   {
    "manchete": "Anvisa aprova duas novas canetas à base de semaglutida",
-   "veiculos": 44,
-   "veiculos_3h": 3,
+   "veiculos": 50,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-08T10:09:06Z",
    "esquentou": false,
    "ia": {
@@ -451,38 +552,20 @@
    }
   },
   {
-   "manchete": "VÍDEO: Professores usam IA para mostrar profissões dos sonhos a alunos de comunidade quilombola no PI",
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-08T08:37:18Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "educacao",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Uso de IA por professores em comunidade quilombola.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Longe das novelas, Rafael Cardoso cuida de uma fazenda com agrofloresta e alimentos sem agrotóxico em Cachoeiras de Macacu, que já entregou cestas a comunidades",
+   "manchete": "Casal transforma 1º aniversário do filho em campanha por parque infantil em terra indígena",
    "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-08T08:37:18Z",
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-08T10:09:06Z",
    "esquentou": false,
    "ia": {
-    "editoria": "roca",
+    "editoria": "gerais",
     "I": 1,
     "V": 1,
-    "P": 1,
+    "P": 0,
     "formato": "feed",
     "repetido": false,
-    "risco": "",
-    "motivo": "Iniciativa de agroecologia envolvendo celebridade, porém de apelo político limitado.",
+    "risco": "envolve menor de idade",
+    "motivo": "Ação comunitária positiva em terra indígena, mas com impacto restrito.",
     "soma": 2
    }
   }
@@ -490,45 +573,21 @@
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
-   "manchete": "Nikolas Ferreira avalia expor Eduardo Bolsonaro após ofensiva dos filhos do ex-presidente",
-   "veiculos": 68,
-   "veiculos_3h": 7,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Valdemar vai aos EUA para se reunir com Eduardo Bolsonaro em meio a divergências internas no PL",
-   "veiculos": 37,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Trump ameaça retirar tropas da Europa e da Ásia se governo parar",
-   "veiculos": 31,
-   "veiculos_3h": 5,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
    "manchete": "Novo pacote de ajuste do governo inclui cobrança de IOF sobre títulos como LCA e LCI",
-   "veiculos": 29,
+   "veiculos": 25,
    "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Após Eisenkot anunciar coalizão, Netanyahu acusa opositor de se unir a 'inimigos de Israel que apoiam o terrorismo'",
-   "veiculos": 28,
-   "veiculos_3h": 3,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
+   "manchete": "Nikolas Ferreira ameaça expor 'podres' de Eduardo Bolsonaro",
+   "veiculos": 23,
+   "veiculos_3h": 4,
+   "motivo": "sem editoria"
   },
   {
-   "manchete": "Dosimetria: STF faz maioria para validar lei que pode reduzir pena de Bolsonaro",
-   "veiculos": 21,
-   "veiculos_3h": 3,
-   "motivo": "repetido (20261206-1330-stf-maioria-dosimetria)"
-  },
-  {
-   "manchete": "Cientistas do Brasil descobrem a maior floresta marinha tropical do mundo",
-   "veiculos": 20,
-   "veiculos_3h": 3,
+   "manchete": "Valdemar viaja aos EUA para encontrar Eduardo Bolsonaro e tentar apaziguar crise no PL",
+   "veiculos": 22,
+   "veiculos_3h": 4,
    "motivo": "sem editoria"
   },
   {
@@ -538,14 +597,38 @@
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Brazil scientists map world’s largest tropical marine forest off its coast",
-   "veiculos": 12,
-   "veiculos_3h": 4,
+   "manchete": "Piloto que sobrevoou Cuba com panfletos desaparece após acidente, diz imprensa dos EUA",
+   "veiculos": 17,
+   "veiculos_3h": 1,
+   "motivo": "fora: crime ou tragedia (acidente)"
+  },
+  {
+   "manchete": "Eduardo ataca Nikolas e questiona liderança de Tarcísio: 'Tempos de guerra'",
+   "veiculos": 16,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Tesla e SpaceX não chegam a acordo sobre fusão e encerram negociações",
-   "veiculos": 10,
+   "manchete": "Menores de 16 años no podrán acceder en Reino Unido a redes sociales desde mayo de 2027",
+   "veiculos": 11,
+   "veiculos_3h": 2,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Unimar abre processo seletivo para mestrado e doutorado em Direito com 28 vagas",
+   "veiculos": 9,
+   "veiculos_3h": 5,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Brazil proposes tax on big tech companies",
+   "veiculos": 7,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Após terceira maior extensão, buraco na camada de ozônio fecha na Antártida",
+   "veiculos": 4,
    "veiculos_3h": 2,
    "motivo": "sem editoria"
   }
