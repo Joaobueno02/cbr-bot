@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-10T14:08:13Z",
- "pauta_quando": "2026-12-10T14:08:11Z",
+ "quando": "2026-12-10T14:36:44Z",
+ "pauta_quando": "2026-12-10T14:36:43Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,23 +9,48 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 15,
-  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
-  "pedidos_hoje": 8
+  "avaliados_agora": 11,
+  "falhas_antes": null,
+  "pedidos_hoje": 9
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 140,
- "novos_3h": 8,
- "esquentaram": 4,
+ "total_assuntos": 137,
+ "novos_3h": 10,
+ "esquentaram": 1,
  "candidatos": [
+  {
+   "manchete": "Comissão do Senado aprova CBS de 10,5% em 2027, abaixo dos 11,3% propostos pelo TCU",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 114,
+   "veiculos_3h": 76,
+   "na_pauta_desde": "2026-12-09T16:09:29Z",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/relator-propoe-cbs-de-105-em-2027-abaixo-dos-113-propostos-pelo-tcu.shtml",
+   "editoria": "politica",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Reforma tributária e alíquotas afetam impostos, preços e o custo de vida.",
+    "soma": 6
+   }
+  },
   {
    "manchete": "Salário mínimo de 2027 deve ser de R$ 1.741; veja valores até 2030",
    "secoes": [
     "B"
    ],
-   "veiculos": 28,
-   "veiculos_3h": 8,
-   "na_pauta_desde": "2026-12-09T06:11:28Z",
+   "veiculos": 30,
+   "veiculos_3h": 12,
+   "na_pauta_desde": "2026-12-10T14:36:43Z",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-de-2027-deve-ser-de-r-1741-veja-valores-ate-2030.shtml",
    "editoria": "economia",
    "nota": 6,
@@ -46,21 +71,19 @@
    }
   },
   {
-   "manchete": "Tomate dispara quase 200% em um ano e puxa alta da cesta básica na Capital",
+   "manchete": "PL do ajuste: relator inclui \"imposto do pecado\" e tira tributação do agro",
    "secoes": [
-    "B",
-    "D-terra"
+    "B"
    ],
-   "veiculos": 10,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-09T16:09:29Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOV9iY2NoTVVzdG5Ld1pLckh3VkcyRUJRUXI2MkJGWXdEb3czM2pHMjB6Tnp0bjljTk1tSkFSMHhTUTZSdzRaSHVOTWRwODliR05wRnAydmN4UVlRZkFlYWhkVEZWZDJPM3lEUWJYMFBLZWVhS2RwcDVCQ1JncFZLYzRrcmxUS1lfempEUWJydFg3bGU2OU9hMk5zY3poRWpINFhZZTNCWUM0ZWIxWFVVRGx3T0V3SWsx?oc=5",
-   "editoria": "roca",
-   "nota": 7,
-   "esquentou": true,
+   "veiculos": 42,
+   "veiculos_3h": 9,
+   "na_pauta_desde": "2026-12-09T22:08:40Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-atende-ao-governo-e-inclui-mp-do-imposto-do-pecado-em-projeto-sobre-big-techs.ghtml",
+   "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
    "lente": [
-    "cesta basica",
-    "dispara"
+    "pl"
    ],
    "ia": {
     "editoria": "economia",
@@ -70,7 +93,7 @@
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Alta absurda do tomate afeta diretamente o bolso dos trabalhadores.",
+    "motivo": "Isenção do agro e novos impostos mostram quem paga a conta.",
     "soma": 6
    }
   },
@@ -80,8 +103,8 @@
     "B",
     "C-nacional"
    ],
-   "veiculos": 7,
-   "veiculos_3h": 7,
+   "veiculos": 8,
+   "veiculos_3h": 8,
    "na_pauta_desde": "2026-12-10T14:08:11Z",
    "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/caixa-enfrenta-instabilidade-no-app-em-dia-de-bolsa-familia-unificado-e-gas-do-povo.shtml",
    "editoria": "economia",
@@ -103,40 +126,11 @@
    }
   },
   {
-   "manchete": "Lula envia convites a Trump, Putin e Xi para posse e exclui Milei",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 25,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-09T20:09:05Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNzc1UWR6YnU0UjhfNFVwdmRlaEVVclRQRk1YSVhCd0Q2dXBxcFAyelVtV0dnOXY5YnBtSnMtWUFwc05PSkFpVXBPemdxc2k4WlFHRjA5RGVibTFweEQxUDBrLWVmdVVOV2VQNFB1WDVrVUd1bk9CSkZGc0lIY01IbE9VME51QWlFYTE5emlGZWptcktuZk5vZWI4OWYwNDc1WHBJbEZIaGlWdHg4RFM2THQxQQ?oc=5",
-   "editoria": "america_latina",
-   "nota": 7,
-   "esquentou": true,
-   "lente": [
-    "trump",
-    "milei"
-   ],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Exclusão de Milei e convites a líderes geram atrito internacional.",
-    "soma": 5
-   }
-  },
-  {
    "manchete": "Senado e Câmara devem votar ajuste fiscal de Lula nesta quarta-feira",
    "secoes": [
     "A"
    ],
-   "veiculos": 8,
+   "veiculos": 10,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-10T12:08:45Z",
    "link": "https://www.gazetadopovo.com.br/republica/senado-camara-devem-votar-ajuste-fiscal-lula-nesta-quarta-feira/",
@@ -157,29 +151,58 @@
    }
   },
   {
-   "manchete": "INSS divulga calendário de pagamentos para 2027",
+   "manchete": "Lula envia convites a Trump, Putin e Xi para posse e exclui Milei",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 34,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2026-12-09T20:09:05Z",
+   "link": "https://www.bbc.com/portuguese/articles/cv62ywnkw6xyo?at_medium=RSS&at_campaign=rss",
+   "editoria": "america_latina",
+   "nota": 7,
+   "esquentou": false,
+   "lente": [
+    "trump",
+    "milei"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 3,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Conflito diplomático com Milei e líderes globais atrai alto engajamento.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Torre de energia cai sobre trabalhadores no Norte de Minas",
    "secoes": [
     "B"
    ],
-   "veiculos": 19,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-09T06:11:28Z",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+   "veiculos": 10,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-09T20:09:05Z",
+   "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/queda-de-torre-de-energia-mata-seis-trabalhadores-no-norte-de-minas-gerais.shtml",
    "editoria": "economia",
    "nota": 5,
-   "esquentou": false,
+   "esquentou": true,
    "lente": [
-    "inss"
+    "trabalhador"
    ],
    "ia": {
-    "editoria": "economia",
+    "editoria": "gerais",
     "I": 3,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
-    "risco": "",
-    "motivo": "Calendário do INSS afeta aposentados e pensionistas de baixa renda.",
+    "risco": "Acidente com vítimas",
+    "motivo": "Queda de torre de energia atinge trabalhadores no Norte de Minas.",
     "soma": 5
    }
   },
@@ -188,8 +211,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 37,
-   "veiculos_3h": 7,
+   "veiculos": 42,
+   "veiculos_3h": 8,
    "na_pauta_desde": "2026-12-09T20:09:05Z",
    "link": "https://www.gazetadopovo.com.br/sem-rodeios/um-ano-de-caso-master-por-que-moraes-nao-foi-investigado/",
    "editoria": "politica",
@@ -217,8 +240,8 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 8,
-   "veiculos_3h": 4,
+   "veiculos": 9,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-10T00:07:47Z",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-arranca-letreiro-do-banco-central-argentino-e-promulga-reforma-no-orgao.shtml",
    "editoria": "america_latina",
@@ -246,8 +269,8 @@
     "B",
     "C-nacional"
    ],
-   "veiculos": 8,
-   "veiculos_3h": 5,
+   "veiculos": 25,
+   "veiculos_3h": 14,
    "na_pauta_desde": "2026-12-10T12:08:45Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/10/pf-faz-operacao-contra-suspeita-de-corrupcao-e-lavagem-de-dinheiro.ghtml",
    "editoria": "politica",
@@ -270,13 +293,66 @@
    }
   },
   {
+   "manchete": "Gleisi vai assumir ministério do Bolsa Família, dizem aliados",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 19,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-09T22:08:40Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputado-do-pt-de-mg-deve-comandar-secom-no-governo-lula-4.shtml",
+   "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "bolsa familia"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Mudança ministerial em pasta social importante gera debate político.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "USP restringe escolha de cursos pelo Enem e aumenta taxa de inscrição",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-10T14:08:11Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/usp-restringe-escolha-de-cursos-pelo-enem-e-aumenta-taxa-de-inscricao.shtml",
+   "editoria": "educacao",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "educacao",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Restrições no acesso à universidade pública ferem direitos educacionais.",
+    "soma": 4
+   }
+  },
+  {
    "manchete": "Presidente colombiano, Abelardo de la Espriella, denuncia que foi alvo de um atentado terrorista",
    "secoes": [
     "B",
     "D-america_latina"
    ],
-   "veiculos": 20,
-   "veiculos_3h": 4,
+   "veiculos": 21,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-09T22:08:40Z",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/09/quem-e-abelardo-de-la-espriella-presidente-da-colombia-que-diz-ter-sido-alvo-de-atentado.ghtml",
    "editoria": "america_latina",
@@ -296,75 +372,74 @@
    }
   },
   {
-   "manchete": "Fachin arquiva inquérito sobre divulgação por Bolsonaro de investigação sigilosa da PF com intuito de atacar urnas",
+   "manchete": "ALMG já pode votar passe livre e tarifa zero no transporte público metropolitano",
    "secoes": [
     "B"
    ],
-   "veiculos": 27,
+   "veiculos": 6,
    "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-09T22:08:40Z",
-   "link": "https://www.gazetadopovo.com.br/republica/fachin-arquiva-inquerito-bolsonaro-suposto-vazamento-investigacao/",
-   "editoria": "politica",
+   "na_pauta_desde": "2026-12-10T14:36:43Z",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZF9IRGVISV9ibW16bk5jQmF4RnBLLVk1TGloSFFGTERMSDR1UkNFMXVZRkNqS1FyRk5Gc3Y5QkdHZ1lyMUZYaGhlX3Jra25DNUg2eWs1dTB0ZW1FYko2R0g2SXFoQzA2eXRYYzktQllYT1V1dTMzaDBDLTVtYldnZE1VcHkweEdudE44VVZTa3VMSGU3QjdRcWlRU0x6T3JMSlFYSFE0ZHdadWVpX0NpQkFCelBfMTVJWW5GOVFOTWQtTXdCbUZydEV6SzJfZmRH?oc=5",
+   "editoria": "economia",
    "nota": 7,
-   "esquentou": true,
+   "esquentou": false,
    "lente": [
-    "bolsonar",
-    "inquerito"
+    "tarifa zero",
+    "passe livre",
+    "transporte publico"
    ],
    "ia": {
-    "editoria": "eleicoes",
+    "editoria": "gerais",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Fachin arquiva inquérito contra Bolsonaro por ataque às urnas.",
+    "motivo": "Tarifa zero no transporte atende diretamente às demandas da classe trabalhadora.",
     "soma": 4
    }
   },
   {
-   "manchete": "Entre os maiores avanços, cesta básica de Campo Grande sobe R$ 80 em novembro",
+   "manchete": "Milei nega rompimento do Mercosul, e chanceler argentino sugere vantagem de Brasil no bloco",
    "secoes": [
-    "B",
-    "D-terra"
+    "D-america_latina"
    ],
-   "veiculos": 17,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-09T16:09:29Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuQXRPaHk5bDhtVGJCVFIzR3g2NGJUYndpQzY0b19JVVV4dzU0MlJfYlJrYWZ2dGxISWVmRUhWb0pqcXVNbGoydlMwdHVIbHEtaEI4ajlYWmhucWhIbVZ4MkxzalJTM0tNSGh5MGY3bUs5ZmpqUDMyRnJIai0tbU1NRUtDN3k4SGRiWmd6cG5FY00zejlITndfZUpPNzVMZ3FwYk1sOXIwcHNpWWc?oc=5",
-   "editoria": "roca",
-   "nota": 6,
-   "esquentou": true,
+   "veiculos": 8,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-09T14:08:57Z",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-nega-rompimento-do-mercosul-e-chanceler-argentino-sugere-vantagem-de-brasil-no-bloco.shtml",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
    "lente": [
-    "cesta basica"
+    "milei"
    ],
    "ia": {
-    "editoria": "roca",
+    "editoria": "america_latina",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Alta da cesta básica atinge diretamente o custo de vida.",
+    "motivo": "Relações no Mercosul e atritos com Milei repercutem na região.",
     "soma": 4
    }
   },
   {
    "manchete": "Polícia Federal mira esquema de agrotóxicos ilegais na fronteira entre Brasil e Paraguai",
    "secoes": [
-    "B",
     "C-nacional",
     "D-america_latina",
     "D-terra"
    ],
    "veiculos": 4,
-   "veiculos_3h": 3,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-10T12:08:45Z",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb3c0SjFJOXp5c29EUktKOVdqRGZURTJScDhtemd2cndfanhSNUVwUDVSSHBqYXd4ODhnZ1NIelB3Q0xjajdYaDQzZXNvUnl2ZEw5ZnR6ZU03Vi1ESU5nVnpLNTRwb1d2aVZhbTliTnVtNUExUjNLYm85OVBtaF9ob2loQ0V4ZEZLdTM2WFVTV3R5VDNCVVVXRzZnUGl3ZlQ4c2dxVDhMUUtvWHNwQTJaWlVrM0tKaFZDZFoyOEc5M2UxaEk?oc=5",
    "editoria": "roca",
-   "nota": 5,
+   "nota": 4,
    "esquentou": false,
    "lente": [
     "agrotoxic"
@@ -382,75 +457,62 @@
    }
   },
   {
-   "manchete": "Relator propõe reduzir para 10,5% alíquota do novo imposto sobre consumo do governo; comissão do Senado deve votar nesta quarta",
+   "manchete": "INSS divulga calendário de pagamentos de benefícios de 2027; confira datas",
    "secoes": [
     "B"
    ],
-   "veiculos": 119,
-   "veiculos_3h": 73,
-   "na_pauta_desde": "2026-12-09T16:09:29Z",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/relator-propoe-reduzir-para-105percent-aliquota-do-novo-imposto-sobre-consumo-do-governo-comissao-do-senado-deve-votar-nesta-quarta.ghtml",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Lula cancela participação em evento, e Planalto fala em preservar voz do presidente",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 32,
-   "veiculos_3h": 15,
-   "na_pauta_desde": "2026-12-09T14:08:57Z",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-cancela-participacao-em-evento-e-planalto-fala-em-preservar-voz-do-presidente.shtml",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Camilo recua e retira jabuti da PEC do ajuste fiscal que alterou regra sobre remuneração da escala 5x2",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 16,
-   "veiculos_3h": 11,
-   "na_pauta_desde": "2026-12-10T10:08:58Z",
-   "link": "https://www.congressoemfoco.com.br/noticia/132347/camilo-recua-e-retira-mudancas-na-escala-6x1-da-pec-do-ajuste-fiscal",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Relator atende ao governo e inclui MP do 'imposto do pecado' em projeto sobre big techs",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 31,
-   "veiculos_3h": 7,
-   "na_pauta_desde": "2026-12-10T12:08:45Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-atende-ao-governo-e-inclui-mp-do-imposto-do-pecado-em-projeto-sobre-big-techs.ghtml",
+   "veiculos": 17,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-10T14:36:43Z",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
    "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "inss"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Calendário do INSS afeta milhões de aposentados e pensionistas.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Lula cancela agendas e poupa a voz para diplomação no TSE na quinta-feira (10/12)",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 23,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2026-12-09T14:08:57Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/10/tse-diploma-lula-e-alckmin-pela-reeleicao-nesta-quinta-feira-documento-permite-posse.ghtml",
+   "editoria": "eleicoes",
    "nota": 4,
    "esquentou": false,
    "lente": []
   },
   {
-   "manchete": "Fux retira pedido para levar julgamento da escala 5x2 ao plenário físico do STF",
+   "manchete": "Taxa de desemprego na OCDE fica estável em 5% em outubro, mas recua entre jovens",
    "secoes": [
     "B",
     "C-nacional"
    ],
-   "veiculos": 9,
-   "veiculos_3h": 7,
+   "veiculos": 4,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-10T12:08:45Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/10/fux-retira-pedido-para-levar-julgamento-da-escala-5x2-ao-plenario-fisico-do-stf.ghtml",
-   "editoria": "politica",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWU5fM212M2NQYTY3bjNZVmdDbTdrTW1Fc2o1LWJ6VVc2TFJFTmlHMVo1eFpKRUJ4TTFzanlWZGVDTkhlaUVDa0F1cy13OUx3ZVFPZk1iNElPZ0JnX19sMEJzOHFKMGJSTURqRGVFc2c3NU9XTS1HZHVYVjBJTV9MR1VYS1l5NFVuWFM3a1hCX2NVVjk4SUJqY3FKWEZHSlVXamV3WGRXQ0VFMm5OdmJHN3FNcWlJTDlDcEQ4YkxFNzhkVWs1T0tiWG4xaUo3ZV9LMXlR?oc=5",
+   "editoria": "economia",
    "nota": 4,
    "esquentou": false,
-   "lente": []
+   "lente": [
+    "desemprego"
+   ]
   },
   {
    "manchete": "Voo que saiu do Brasil tem todos os 268 passageiros fiscalizados em operação antidrogas na França",
@@ -458,24 +520,9 @@
     "B"
    ],
    "veiculos": 5,
-   "veiculos_3h": 4,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-10T14:08:11Z",
    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/voo-que-saiu-do-brasil-tem-todos-os-268-passageiros-fiscalizados-em-operacao-antidrogas-na-franca.ghtml",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "MP faz operação contra auditores fiscais suspeitos de beneficiar a Refit e empresas do grupo de Ricardo Magro",
-   "secoes": [
-    "B",
-    "C-nacional"
-   ],
-   "veiculos": 5,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-10T12:08:45Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/mp-investiga-auditores-fiscais-do-rio-suspeitos-de-favorecer-grupo-refit.shtml",
    "editoria": "politica",
    "nota": 4,
    "esquentou": false,
@@ -484,56 +531,20 @@
  ],
  "rebaixados": [
   {
-   "manchete": "A Polícia Federal deflagrou nesta quarta (9) a Operação Rebote contra o tráfico interestadual de drogas entre RO, AC e AM. Um homem apontado como chefe do grupo “Tropa de Manaus” foi preso. Segundo a PF, ele exibia dinheiro e armas nas redes e com",
-   "veiculos": 11,
-   "veiculos_3h": 7,
-   "na_pauta_desde": "2026-12-09T07:45:10Z",
+   "manchete": "Por que o Fed eleva os juros e quais os riscos para emergentes?",
+   "veiculos": 50,
+   "veiculos_3h": 9,
+   "na_pauta_desde": "2026-12-09T14:08:57Z",
    "esquentou": false,
    "ia": {
-    "editoria": "gerais",
-    "I": 1,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Operação policial contra tráfico, sem impacto direto em direitos trabalhistas.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "USP oferece 1.500 vagas pelo Enem; inscrições vão até 8 de janeiro",
-   "veiculos": 7,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-09T07:45:10Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "educacao",
+    "editoria": "economia",
     "I": 2,
     "V": 1,
-    "P": 1,
+    "P": 2,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Vagas na USP via Enem interessam estudantes da rede pública.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Natal Sem Fome entrega cestas às entidades nesta sexta-feira, 11",
-   "veiculos": 6,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-10T00:07:47Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ações contra a fome mostram solidariedade diante da crise social.",
+    "motivo": "Juros do Fed impactam países emergentes, mas tema é abstrato.",
     "soma": 3
    }
   },
@@ -552,6 +563,114 @@
     "repetido": false,
     "risco": "",
     "motivo": "Acesso a remédio de alto custo fora do SUS evidencia falhas.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "USP oferece 1.500 vagas pelo Enem; inscrições vão até 8 de janeiro",
+   "veiculos": 7,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-10T14:36:43Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "educacao",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Vagas na USP via Enem interessam estudantes da rede pública.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Natal Sem Fome entrega cestas às entidades nesta sexta-feira, 11",
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-10T00:07:47Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "roca",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Ações contra a fome mostram solidariedade diante da crise social.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "A Polícia Federal deflagrou nesta quarta (9) a Operação Rebote contra o tráfico interestadual de drogas entre RO, AC e AM. Um homem apontado como chefe do grupo “Tropa de Manaus” foi preso. Segundo a PF, ele exibia dinheiro e armas nas redes e com",
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-10T14:36:43Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
+    "I": 1,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Operação policial contra tráfico, sem impacto direto em direitos trabalhistas.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Cesta básica em Aracaju sobe 10,37% em novembro, mas segue com menor custo entre capitais",
+   "veiculos": 9,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-09T16:09:29Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Alta na cesta básica afeta o custo de vida local.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Cesta básica sobe 2,04% em Dourados, e preço da erva-mate varia até 344% entre mercados",
+   "veiculos": 28,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2026-12-09T16:09:29Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 1,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Preço da cesta básica e inflação local afetam diretamente o bolso.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Governo prorroga isenção de tributos federais sobre a gasolina até o fim do ano",
+   "veiculos": 4,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-10T12:08:45Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 1,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Prorrogação de isenção de combustível afeta preços e contas públicas.",
     "soma": 3
    }
   },
@@ -575,8 +694,8 @@
   },
   {
    "manchete": "PF deflagra operação contra furto de equipamentos eletrônicos na UFPB",
-   "veiculos": 7,
-   "veiculos_3h": 4,
+   "veiculos": 8,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-10T12:08:45Z",
    "esquentou": false,
    "ia": {
@@ -589,78 +708,6 @@
     "risco": "",
     "motivo": "Furto em universidade federal tem baixo impacto geral.",
     "soma": 2
-   }
-  },
-  {
-   "manchete": "Natal sem Fome: jogo beneficente reúne amigos e arrecada alimentos em Jundiaí",
-   "veiculos": 8,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-09T22:08:40Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "roca",
-    "I": 1,
-    "V": 1,
-    "P": 0,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ação beneficente local contra a fome.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Javier Milei contra Lula da Silva en redes: lo acusó de hacer \"campaña negativa\" e infiltrar militancia",
-   "veiculos": 4,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-10T14:08:11Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 0,
-    "formato": "feed",
-    "repetido": true,
-    "risco": "",
-    "motivo": "Fato repetido sobre ataques de Milei a Lula.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "PF apura furto de eletrônicos na Universidade Federal da Paraíba — Polícia Federal",
-   "veiculos": 7,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-10T12:08:45Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "educacao",
-    "I": 1,
-    "V": 1,
-    "P": 0,
-    "formato": "feed",
-    "repetido": true,
-    "risco": "",
-    "motivo": "Assunto repetido sobre furto na UFPB.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Jensen Huang, CEO da Nvidia, terá salário de apenas US$ 1 por ano até 2028",
-   "veiculos": 14,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-10T00:07:47Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "fora",
-    "I": 0,
-    "V": 1,
-    "P": 0,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Curiosidade sobre bilionário da tecnologia sem impacto direto no Brasil.",
-    "soma": 1
    }
   }
  ],
@@ -727,7 +774,7 @@
    "secoes": [
     "A"
    ],
-   "veiculos": 8,
+   "veiculos": 10,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-10T12:08:45Z",
    "link": "https://www.gazetadopovo.com.br/republica/senado-camara-devem-votar-ajuste-fiscal-lula-nesta-quarta-feira/",
@@ -744,63 +791,63 @@
  ],
  "descartados_mais_quentes": [
   {
-   "manchete": "Trump pressiona Fed por juros menores e diz que EUA deveriam ter a menor taxa do mundo",
-   "veiculos": 51,
-   "veiculos_3h": 3,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
    "manchete": "Valdemar diz que vai aos EUA para convencer Flávio a voltar ao Brasil",
-   "veiculos": 33,
+   "veiculos": 34,
    "veiculos_3h": 8,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Dólar fecha em queda, a R$ 5,68, apesar de alta de juros nos EUA e à espera do Copom; Bolsa avança",
-   "veiculos": 32,
-   "veiculos_3h": 13,
+   "veiculos": 22,
+   "veiculos_3h": 7,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Leo Suricate anuncia saída do PSOL e deve acompanhar grupo de Boulos rumo ao PT",
-   "veiculos": 20,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Tempestade deixa mortos no Paraguai e capital sofre com grandes apagões",
-   "veiculos": 20,
-   "veiculos_3h": 2,
+   "manchete": "Temporal deixa 11 mortos e estragos no Paraguai",
+   "veiculos": 22,
+   "veiculos_3h": 1,
    "motivo": "fora: crime ou tragedia (mortos)"
   },
   {
+   "manchete": "Israel vota nesta quinta coalizão que pode empossar Gadi Eisenkot e tirar Netanyahu",
+   "veiculos": 20,
+   "veiculos_3h": 7,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
    "manchete": "Senado aprova regulamentação de streaming",
-   "veiculos": 17,
+   "veiculos": 18,
    "veiculos_3h": 3,
    "motivo": "fora: entretenimento (streaming)"
   },
   {
-   "manchete": "Israel vota nesta quinta coalizão que pode empossar Gadi Eisenkot e tirar Netanyahu",
-   "veiculos": 16,
-   "veiculos_3h": 6,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
    "manchete": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
    "veiculos": 15,
-   "veiculos_3h": 8,
+   "veiculos_3h": 7,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Nikolas Ferreira rebate ataques de Eduardo Bolsonaro, diz que não será “escravo” e garante permanência no PL",
+   "manchete": "Flávio Bolsonaro tenta acordo com PGR para evitar condenação por calúnia contra Lula",
    "veiculos": 15,
-   "veiculos_3h": 7,
+   "veiculos_3h": 3,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Lula convida Benedita da Silva para chefiar futuro Ministério dos Idosos, afirmam aliados",
+   "manchete": "Colombia’s president says drone attack targeting his helicopter killed one",
    "veiculos": 13,
    "veiculos_3h": 3,
+   "motivo": "fora: crime ou tragedia (killed)"
+  },
+  {
+   "manchete": "CLDF aprova, em 1º turno, projeto que mantém BRB como banco do Tesouro",
+   "veiculos": 12,
+   "veiculos_3h": 4,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Nikolas Ferreira rebate ataques de Eduardo Bolsonaro, diz que não será “escravo” e garante permanência no PL",
+   "veiculos": 12,
+   "veiculos_3h": 4,
    "motivo": "sem editoria"
   }
  ]
