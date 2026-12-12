@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-12T12:08:54Z",
- "pauta_quando": "2026-12-12T12:08:53Z",
+ "quando": "2026-12-12T14:07:08Z",
+ "pauta_quando": "2026-12-12T14:07:07Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,53 +8,79 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 21,
-  "falhas_antes": null,
-  "pedidos_hoje": 5
+  "modelo": "gemini-3.8-flash",
+  "avaliados_agora": 17,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 8
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 138,
- "novos_3h": 6,
- "esquentaram": 3,
+ "total_assuntos": 150,
+ "novos_3h": 8,
+ "esquentaram": 5,
  "candidatos": [
   {
-   "manchete": "Centrão articula retirar limite a doações de empresas para campanhas eleitorais em PEC do ajuste",
+   "manchete": "Fachin marca julgamento sobre fim da escala 6x1 para segunda-feira",
    "secoes": [
     "B"
    ],
-   "veiculos": 81,
-   "veiculos_3h": 11,
-   "na_pauta_desde": "2026-12-11T12:08:58Z",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/centrao-articula-retirar-limite-a-doacoes-de-empresas-para-campanhas-eleitorais-em-pec-do-ajuste.shtml",
-   "editoria": "eleicoes",
+   "veiculos": 22,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-11T21:07:40Z",
+   "link": "https://www.congressoemfoco.com.br/noticia/132391/fachin-marca-julgamento-sobre-fim-da-escala-6x1-para-segunda-feira",
+   "editoria": "economia",
    "nota": 5,
    "esquentou": false,
-   "lente": [],
+   "lente": [
+    "6x1"
+   ],
    "ia": {
-    "editoria": "politica",
+    "editoria": "economia",
     "I": 3,
     "V": 3,
-    "P": 3,
+    "P": 2,
     "formato": "reels",
     "repetido": false,
     "risco": "",
-    "motivo": "Centrão articula retorno de doações empresariais em campanhas.",
+    "motivo": "Pauta histórica da redução de jornada ganha data decisiva no STF.",
     "soma": 6
    }
   },
   {
-   "manchete": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos",
+   "manchete": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
    "secoes": [
-    "B",
     "D-terra"
    ],
-   "veiculos": 67,
-   "veiculos_3h": 3,
+   "veiculos": 9,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-12T12:08:53Z",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/11/ipca-inflacao-novembro.ghtml",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml",
    "editoria": "roca",
-   "nota": 5,
+   "nota": 4,
+   "esquentou": true,
+   "lente": [],
+   "ia": {
+    "editoria": "roca",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Alta no preço dos alimentos impacta o povo.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Hugo Motta espera concluir votação da PEC do ajuste fiscal nesta sexta",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 132,
+   "veiculos_3h": 44,
+   "na_pauta_desde": "2026-12-11T12:08:58Z",
+   "link": "https://www.camara.leg.br/noticias/1328622-hugo-motta-espera-concluir-votacao-da-pec-do-ajuste-fiscal-nesta-sexta",
+   "editoria": "politica",
+   "nota": 4,
    "esquentou": false,
    "lente": [],
    "ia": {
@@ -65,7 +91,7 @@
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "IPCA acelera em novembro pressionado por alimentos.",
+    "motivo": "Reta final do pacote fiscal com forte impacto nas contas e serviços.",
     "soma": 5
    }
   },
@@ -74,12 +100,12 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 14,
-   "veiculos_3h": 2,
+   "veiculos": 18,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-11T18:08:12Z",
    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
    "editoria": "economia",
-   "nota": 4,
+   "nota": 5,
    "esquentou": true,
    "lente": [
     "6x1"
@@ -97,58 +123,130 @@
    }
   },
   {
-   "manchete": "Fiscais flagram trabalhadores em condições análogas à escravidão",
+   "manchete": "Primeira fábrica de tratores da agricultura familiar ficará em Maricá",
    "secoes": [
     "B",
-    "C-nacional"
+    "C-nacional",
+    "D-terra"
    ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-12T12:08:53Z",
-   "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/operacao-trabalhadores-condicoes-analogas-escravidao-rn.ghtml",
-   "editoria": "economia",
-   "nota": 3,
+   "veiculos": 16,
+   "veiculos_3h": 15,
+   "na_pauta_desde": "2026-12-12T14:07:07Z",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
+   "editoria": "roca",
+   "nota": 5,
    "esquentou": false,
-   "lente": [
-    "trabalhador"
-   ],
+   "lente": [],
    "ia": {
     "editoria": "roca",
-    "I": 3,
+    "I": 2,
     "V": 2,
-    "P": 1,
+    "P": 2,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Fiscalização resgata trabalhadores em condições análogas à escravidão.",
-    "soma": 5
+    "motivo": "Incentivo à mecanização da agricultura familiar que abastece a mesa do trabalhador.",
+    "soma": 4
    }
   },
   {
-   "manchete": "Fachin devolve caso Master a Mendonça, que recebeu Vorcaro no instituto Iter, que PGR quer investigar",
+   "manchete": "Acordo prevê destinação de mais de 5 mil hectares à reforma agrária no Paraná",
+   "secoes": [
+    "B",
+    "D-terra"
+   ],
+   "veiculos": 10,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-11T21:07:40Z",
+   "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/12/acordo-poe-fim-a-um-dos-conflitos-fundiarios-mais-longos-do-parana.ghtml",
+   "editoria": "roca",
+   "nota": 5,
+   "esquentou": true,
+   "lente": [],
+   "ia": {
+    "editoria": "roca",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Conquista concreta de terras para assentamento e produção de alimentos saudáveis.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Brasil crea un nuevo impuesto a las grandes tecnológicas: el Congreso aprueba plan de Lula para el ajuste fiscal",
    "secoes": [
     "B"
    ],
-   "veiculos": 64,
-   "veiculos_3h": 11,
-   "na_pauta_desde": "2026-12-11T10:08:58Z",
-   "link": "https://www.gazetadopovo.com.br/sem-rodeios/mendonca-retoma-caso-master/",
-   "editoria": "politica",
-   "nota": 7,
+   "veiculos": 21,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-12T01:08:06Z",
+   "link": "https://outraspalavras.net/mercadovsdemocracia/mulheres-as-grandes-vitimas-do-ajuste-fiscal/",
+   "editoria": "economia",
+   "nota": 4,
    "esquentou": false,
-   "lente": [
-    "vorcaro",
-    "master"
-   ],
+   "lente": [],
    "ia": {
-    "editoria": "gerais",
+    "editoria": "economia",
     "I": 2,
     "V": 2,
-    "P": 3,
-    "formato": "carrossel",
+    "P": 2,
+    "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Fachin devolve caso Master a Mendonça após conexões com investigados.",
+    "motivo": "Tributação sobre grandes empresas de tecnologia avança na discussão de justiça fiscal.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Aneel aprova tarifa de energia elétrica com preços diferentes por horário",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 15,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-11T23:08:56Z",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
+   "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Tarifa de energia com preços variáveis por horário.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Inflação de novembro fica em 0,36%, pressionada por tomate e carne",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 24,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-11T14:08:34Z",
+   "link": "https://vermelho.org.br/2026/12/11/tomate-e-carne-pesam-no-bolso-e-inflacao-fecha-novembro-em-036/?utm_source=rss&utm_medium=rss&utm_campaign=tomate-e-carne-pesam-no-bolso-e-inflacao-fecha-novembro-em-036",
+   "editoria": "roca",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Aumento no preço de alimentos essenciais atinge em cheio o orçamento popular.",
     "soma": 4
    }
   },
@@ -158,9 +256,9 @@
     "C-nacional"
    ],
    "veiculos": 3,
-   "veiculos_3h": 0,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-12T12:08:53Z",
-   "link": "https://www.metropoles.com/colunas/ramiro-brites/defensora-da-tarifa-zero-prefeita-do-pt-aumenta-60-da-passagem-de-onibus",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzhHMGlOQVB0SzdEWU1JcVdYWUdGUHR6ZDBKd2Y0ZWlHanBBR3ZCZ0h0S3FlTVBOZXR4dE5xbkhKRXIxbmJ1MWEyMnVOc0djZlZFc0tnenFocDQwQXVXVWpMYjMtbWhBTXV1M1FRc21XakxOcEVPYkJ1UXQ0TV9lS1Jmb0RHTGhwZnJheDlmODhDLXgxR05VWklCLV9DREFXSjNMR3hVaGNPZ3h5MXZxODBOREp6WTRSV2NJOXJB?oc=5",
    "editoria": "economia",
    "nota": 3,
    "esquentou": false,
@@ -185,8 +283,8 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 25,
-   "veiculos_3h": 2,
+   "veiculos": 27,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-11T16:07:56Z",
    "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-pressiona-lideres-de-cuba-a-aceitar-exilio-na-turquia-sob-ameaca-de-intervencao-militar.shtml",
    "editoria": "america_latina",
@@ -208,66 +306,11 @@
    }
   },
   {
-   "manchete": "FLÁVIO REBATE DISCURSO DE MICHELLE E LEMBRA QUE ROGÉRIO MARINHO É O CANDIDATO DE JAIR BOLSONARO",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-11T23:08:56Z",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVHhFZ2stcENrakNvNUVGOGhqNkJBMk9pWDBYQmFWMW5GUE13N3VMQlRscE1DSjdDNFFiYnpVaWZPMWNTYmpUdGRwWUJnbWJ5bzNGN2RWRlhDSXJkcnptWmluMVdyU2Z4ZEtEZVI3Sm85alRTU0lsa3FVbWtIUjRRRUk2ZENDdGFBc1FOMGtnVnpLR1QyQkloXzZiMkhfeXNsVENycnRwQ3E2UHQ0U1Q1U3ctbk5qYjJDNXY0aEtyRmh3cjdUdzJpc01FTXE?oc=5",
-   "editoria": "eleicoes",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "bolsonar",
-    "flavio"
-   ],
-   "ia": {
-    "editoria": "eleicoes",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Atrito na direita com disputa entre Flávio e aliados.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "La Iglesia católica se planta frente a Milei en la guerra por los datos de pobreza",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-12T12:08:53Z",
-   "link": "https://elpais.com/argentina/2026-12-12/la-iglesia-catolica-se-planta-frente-a-milei-en-la-guerra-por-los-datos-de-pobreza.html",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Igreja católica confronta Milei sobre dados de pobreza.",
-    "soma": 4
-   }
-  },
-  {
    "manchete": "Operação militar dos EUA contra Cuba pode ocorrer antes do Ano Novo, diz revista",
    "secoes": [
     "D-america_latina"
    ],
-   "veiculos": 6,
+   "veiculos": 7,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-12T01:08:06Z",
    "link": "https://www.gazetadopovo.com.br/mundo/operacao-militar-dos-eua-contra-cuba-pode-ocorrer-antes-do-ano-novo-diz-revista/",
@@ -288,44 +331,135 @@
    }
   },
   {
-   "manchete": "Greve de ônibus prejudica cerca de 80 mil passageiros em Belo Horizonte | #SBTBrasil",
+   "manchete": "Tiroteo contra un centro islámico en Milwaukee: habría \"múltiples\" heridos",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 7,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-11T23:08:56Z",
+   "link": "https://www.telesurtv.net/tiroteo-muertos-centro-islamico-milwaukee/",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Novo Hamburgo recebe Selo Petronilha do MEC por políticas de educação antirracista",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 7,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-11T21:07:40Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRzNFSHVhbmstLUNIOEREbUkxOFVNM09faFh2Tmlja2t1bHMwZXVDNFdFaU44ZERkNFM4V21DU1A4cXJQd0czdXdJd0R1VjZ4VjdBOUpZQkxmc0NIZ2VrRVdyY2VaXzVQOE9LY3Bod1FDSlFmUkhEQW53Ym9fSzdUNk83Wjc5Y05qSlo4MVR0Ym91VzdsemotWXgtbDVJZXBQM2MxcjRNRXRrcFRYeHF2Znh0OUpCQQ?oc=5",
+   "editoria": "roca",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Comissão debate abertura plena da Ponte Internacional da Integração Brasil-Paraguai; participe",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-11T23:08:56Z",
+   "link": "https://www.camara.leg.br/noticias/1328247-comissao-debate-abertura-plena-da-ponte-internacional-da-integracao-brasil-paraguai-participe",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Após encenação na eleição, Flávio Bolsonaro ataca Michelle, que reage e é chamada de \"retardada\"",
    "secoes": [
     "C-nacional"
    ],
    "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-12T12:08:53Z",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pZHFvdnY1Y3lqbVhMaHJnbmtSQmIwU0NHVWJvWXYtWS0wZms2T3VrZ19KZjJ1d2JiQ2pobHh3T2RQR1VKcTlNNERiQnNKR2h5eGdSYzU0bno?oc=5",
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-12T14:07:07Z",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSFVHU21DcWRqLVE2VU9NMDdpUk9zMWpYRkZ3d08xZnBLVjM4VG05VmcxNWU5Y09hekFtdW5VdDhtUDF6MkJ1TkRtQlYzTDJvRmpFeV95Zy1tOEtMY1kxVGRCV1VNOXBFUDlJTGhTeHNqYUlyWWtLcUNuQmtBUWotQTM3WDVoQQ?oc=5",
+   "editoria": "eleicoes",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "bolsonar",
+    "flavio"
+   ]
+  },
+  {
+   "manchete": "Feira oferece mais de 500 vagas de emprego no setor de transporte em Aracaju; veja como participar",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-12T14:07:07Z",
+   "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/12/feira-oferece-mais-de-500-vagas-de-emprego-no-setor-de-transporte-em-aracaju-veja-como-participar.ghtml",
    "editoria": "economia",
    "nota": 3,
    "esquentou": false,
    "lente": [
-    "greve"
+    "vagas"
    ]
   },
   {
-   "manchete": "Fome e desigualdade atingem famílias de mulheres no Rio",
+   "manchete": "MPF recomenda que universidade de Rondônia assegure direitos de pessoas com deficiência em processos seletivos",
+   "secoes": [
+    "C-universidades"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-12T14:07:07Z",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUHZDdWZPRndONWdIaVduVnhEY0JtTldVa1A0V0lrY29OdC1Od042RVpQSnJ0R2lQZHNza0RycTBlRnBFSWt4MThwSExwWklhUU5yQjhHQWpGclVzNjJOSWl0TXFhSFUyWUJ2MG5WcWFqVmFMY2h0R3RCdkowd0xYa1pELTJuMWlmbG1YeUZVcnB4NHQ1LXVMS2t5bWMtQVpvbGJWUFRZWHY3dVoxR0dob215S2xpaEVEcldnMldudEx5bHdsOENDUV9sOFQ2ZDMwbzZOWThkcDFwdm9acWJLeXVTSXR6MFZwMTdwaEJHT1Uta2pf?oc=5",
+   "editoria": "educacao",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "direito"
+   ]
+  },
+  {
+   "manchete": "Foram 36 horas de frio, fome, sede e angústia",
    "secoes": [
     "D-terra"
    ],
    "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-12T12:08:53Z",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kSHZVa21rX1ZjMjJwaTBHNmNpSmpQeVl1ZEFsVWZJRXlwNllQRGNjTUlLQ2diNHZ2UE1oYy1ZMy1FbFhrLW12RWxnR2dwS29HQ2wyckxFMWlKRVJsbzFHRjBVMmJXOE85WHI5b280WkhCLXhYNDg1aW9Bcw?oc=5",
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-12T14:07:07Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFZnVmRhSlR5RnFNdGRvNVdxSkktTGljWkh3SEd4YUdCeFZzSkN3bFV6XzE1SFhXaFNlNWN6MDdvbzhFWmR4SVR5eFpXcUJCZnJYV29Zc0IzSlI2ZGlOSHJjS1o4eEVfUXlCTFNCSExEUEhJay1RSXZYTzlEQml0Tl80QmRjb2piSXAwQmxn?oc=5",
    "editoria": "roca",
    "nota": 3,
    "esquentou": false,
    "lente": [
     "fome"
    ]
+  },
+  {
+   "manchete": "Lula publica vídeo com cantor paraibano Flávio José: ‘Boa música e gente querida’",
+   "secoes": [
+    "D-famosos"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-12T14:07:07Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUGpSLUt1SDhBSDY2UmtMeWd2cU9CN21nMlE1cEgxeFN6aXlTT19qTFV3NGlqdDNqS1JIYWRTeS1JZlo1NmNhekV3Q0lhbF9FT3JIdHdlQW9UY09sbnJ0dHBKQ1hDNHBNN3dLMFhWWTdrZ0JIVy0yUjhXNUY3akwzRUxIWm9PbWhKOFpzR1V4OXRjWTU1UFlOeVhhRC1kRUhCOUR3cHZsVU9tNkhFbTNFdm1VZjlBd2dfdU9aVldQV2NIQQ?oc=5",
+   "editoria": "eleicoes",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "flavio"
+   ]
   }
  ],
  "rebaixados": [
   {
-   "manchete": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
-   "veiculos": 21,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-12T01:08:06Z",
+   "manchete": "Covid-19: MS e Fiocruz mantêm alerta para aumento de casos, reforçam medidas de prevenção e importância da vacinação dos grupos recomendados",
+   "veiculos": 17,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-11T18:08:12Z",
    "esquentou": false,
    "ia": {
     "editoria": "saude",
@@ -335,32 +469,14 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Ministério da Saúde recebe doses de vacina contra mpox.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Covid-19: MS e Fiocruz mantêm alerta para aumento de casos, reforçam medidas de prevenção e importância da vacinação dos grupos recomendados",
-   "veiculos": 23,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-11T18:08:12Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ministério da Saúde e Fiocruz mantêm alerta para Covid-19.",
+    "motivo": "Alerta epidemiológico reforça a importância da vacinação pública e do SUS.",
     "soma": 3
    }
   },
   {
    "manchete": "INSS anuncia mutirão com 7.707 vagas para liberar pagamentos; veja datas",
-   "veiculos": 9,
-   "veiculos_3h": 3,
+   "veiculos": 7,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-12T12:08:53Z",
    "esquentou": false,
    "ia": {
@@ -376,45 +492,9 @@
    }
   },
   {
-   "manchete": "Homem é condenado por desmatar 7,7 hectares em terra indígena no Paraná que abriga a maior reserva de araucárias do país",
-   "veiculos": 5,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-11T19:08:33Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Condenação por desmatamento em terra indígena no PR.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Suspeito de incendiar central de medicamentos no Paraná e causar prejuízo de R$ 30 milhões é preso e nega autoria",
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-12T12:08:53Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Prisão de suspeito por incêndio em central no PR.",
-    "soma": 3
-   }
-  },
-  {
    "manchete": "Crocodilos usados para ocultar corpos são encontrados em centro de tortura no Equador",
-   "veiculos": 5,
-   "veiculos_3h": 1,
+   "veiculos": 6,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-11T18:08:12Z",
    "esquentou": true,
    "ia": {
@@ -430,64 +510,118 @@
    }
   },
   {
-   "manchete": "STF aponta que seis das dez terras indígenas mais afetadas por queimadas ficam em Mato Grosso",
-   "veiculos": 1,
-   "veiculos_3h": 0,
+   "manchete": "US calls Mexico’s manufacturing practices unreasonable and actionable under trade practices act",
+   "veiculos": 6,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-12T12:08:53Z",
    "esquentou": false,
    "ia": {
-    "editoria": "gerais",
+    "editoria": "america_latina",
     "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Terras indígenas mais afetadas por queimadas em MT.",
+    "motivo": "Demonstra a pressão e ofensiva comercial imperialista dos EUA contra vizinhos latino-americanos.",
     "soma": 3
    }
   },
   {
-   "manchete": "Aliados de Nikolas Ferreira defendem deputado diante de críticas de filhos de Bolsonaro",
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-12T12:08:53Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "eleicoes",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Racha entre aliados de Nikolas e clã Bolsonaro.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Estudantes do Sertão paraibano conquistam primeiro lugar em competição de Direito no STF e superam equipe da Universidade Federal do Paraná",
-   "veiculos": 1,
+   "manchete": "Justiça condena indígena por desmatamento de 7,7 hectares no Paraná",
+   "veiculos": 6,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-12T12:08:53Z",
+   "na_pauta_desde": "2026-12-11T19:08:33Z",
    "esquentou": false,
    "ia": {
-    "editoria": "educacao",
+    "editoria": "gerais",
+    "I": 1,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Contraste evidente entre punição a indígena e impunidade do grande agronegócio.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Aliado de Trump, Milei vai ao G20 em Miami atrás do dinheiro de Xi Jinping",
+   "veiculos": 4,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-11T18:08:12Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Evidencia a contradição ideológica do discurso ultraliberal e anticomunista de Milei.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+   "veiculos": 21,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2026-12-12T01:08:06Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "saude",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Estudantes do Nordeste vencem competição jurídica nacional.",
+    "motivo": "Lote reduzido de vacinas com impacto direto apenas em grupos específicos.",
     "soma": 2
    }
   },
   {
-   "manchete": "Festa após diplomação tem Lula em sala reservada, conversas sobre a Esplanada e reúne cotados para o governo e o ‘Rei do Xote’",
-   "veiculos": 11,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-11T23:08:56Z",
+   "manchete": "Pesquisadora defende trabalho permanente contra incêndios na Amazônia",
+   "veiculos": 4,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-12T12:08:53Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Declaração técnica sobre preservação ambiental sem desdobramento prático imediato.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Covid-19 em Sergipe: casos graves voltam a crescer, diz Fiocruz",
+   "veiculos": 13,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-11T18:08:12Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "saude",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Alerta de saúde pública relevante, mas com abrangência restrita a Sergipe.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "TSE marca julgamento de recurso que pode impedir Marina Candia de assumir vaga no Senado",
+   "veiculos": 6,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-12T14:07:07Z",
    "esquentou": false,
    "ia": {
     "editoria": "politica",
@@ -497,72 +631,245 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Bastidores de festa pós-diplomação de Lula.",
+    "motivo": "Disputa jurídica em tribunal sobre mandato parlamentar com baixo apelo geral.",
     "soma": 2
    }
   }
  ],
- "obrigatorios": [],
+ "obrigatorios": [
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": null,
+   "nota": null,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-12T11:07:12Z",
+    "legenda": "NAZA, o documentário 🎥 Um documentário lançado nesta semana reúne 24 militares de Israel que, em silhueta nos terraços de Tel Aviv, contam como o exército escol",
+    "link": "https://www.instagram.com/reel/Dg2KAo-h6g6/"
+   },
+   "triagem": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-12T11:00:45Z",
+    "legenda": "O ex-BBB Davi Brito parabenizou o presidente Lula pela proibição das bets, mesmo tendo que parar de divulgar casas de apostas. O motivo, segundo ele, é que a me",
+    "link": "https://www.instagram.com/reel/Dg2JZtYnyka/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Uerj homenageia 132 perseguidos durante a ditadura militar",
+   "secoes": [
+    "A",
+    "C-universidades"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-12T14:07:07Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTFCS2JBeGc0bjV5RXNHN0tvRGs4M1lUZEE0cjBLM1JJY0hOb1RCV0ZSZ3VQQ21sRGJLOE8yOUNOdlhHVkZRaXZQRDV2NkhqWW1KTUJsYnB2aXZ6a09lOEVxREpPYW5xSnF5OUFueW1CZDF6WTViYUE5Z3ViOG1rM3VLNXM0RmdWVHI0RzFkZ3EyQURrR3ZDVW9RS00zNzBvMmZXTjJuNDVTb2g0RUtCQ3A5bGJSaFVz0gG-AUFVX3lxTE83MzJySncxMDFLZWwwaVZmdks5WlNQOVp6WVhlNjhyazRwRHptLTJ1M3pITTV3ZXZnQVNRa01DRG5GOFRiZXpPbTkxVWdGWjRJMzVLWWtnUE5qRHdIODZINHVrYkJhSkNOX0F1SmI3TURkTW1PT2VxcGdhS2JpSUhObnhWa0g4dHJzZHNpbkdHeG9JcktoRE53djdqekhkYm9ZcXRJNjNMb0Q5UXR5aWpORGIwRlVBc0hjSFFzNWc?oc=5",
+   "editoria": "gerais",
+   "nota": 2,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-12T10:00:03Z",
+    "legenda": "Lançado em dezembro de 1971, durante um dos períodos mais violentos da ditadura militar, Construção marcou uma mudança na carreira de Chico Buarque e se tornou ",
+    "link": "https://www.instagram.com/p/DgxTOHmhSGy/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-12T09:00:04Z",
+    "legenda": "🔥💭",
+    "link": "https://www.instagram.com/p/Dg17n7sjFhM/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "educacao",
+   "nota": 3,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-12T12:00:03Z",
+    "legenda": "O Ministério da Cultura (MinC) e a Universidade Federal de Minas Gerais (UFMG) formalizam, entre os dias 9 e 11 de dezembro de 2026, em Belo Horizonte, uma parc",
+    "link": "https://www.instagram.com/p/Dg2QOJ3kYEz/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "saude",
+   "nota": 2,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-12T13:00:24Z",
+    "legenda": "Um estudo coordenado pelo Instituto Nacional de Câncer (INCA) estima que o tabagismo provoca cerca de 477 mortes por dia no Brasil e gera perdas anuais de R$ 15",
+    "link": "https://www.instagram.com/p/Dg2XIDjiAVf/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-12T12:48:39Z",
+    "legenda": "A trajetória de Davi Kopenawa Yanomami, suas denúncias contra a exploração da Amazônia e a defesa dos povos originários são o fio condutor de “Kopenawa: Sonhar ",
+    "link": "https://www.instagram.com/p/Dg2VyKrJQI7/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "eleicoes",
+   "nota": 2,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-12T03:02:01Z",
+    "legenda": "Odeia o fundão? Então deixa a empresa pagar. Cada eleitor brasileiro vai bancar cerca de R$31 das campanhas de 2026. É o resultado de dividir os R$ 4,96 bilhões",
+    "link": "https://www.instagram.com/reel/Dg1SjdpzvY-/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-12T11:34:21Z",
+    "legenda": "A BFC Lojinha está oficialmente no ar! 🛍️ Manter uma rede de conteúdo independente exige estrutura, pesquisa e dedicação diária. A BFC Lojinha nasce exatamente ",
+    "link": "https://www.instagram.com/p/Dg2NR-SpWjZ/"
+   },
+   "triagem": "candidato"
+  }
+ ],
  "descartados_mais_quentes": [
   {
-   "manchete": "Fachin marca para próxima semana julgamento de ações que questionam regras da escala 5x2",
-   "veiculos": 46,
-   "veiculos_3h": 4,
+   "manchete": "SAIBA MAIS-Sorteio dos grupos da Copa do Mundo Feminina de 2027 no Brasil",
+   "veiculos": 48,
+   "veiculos_3h": 7,
+   "motivo": "fora: esporte (copa do mundo)"
+  },
+  {
+   "manchete": "Valdemar viaja aos EUA em meio a briga interna e busca acordo com Flávio e Eduardo Bolsonaro",
+   "veiculos": 44,
+   "veiculos_3h": 16,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Trump diz que Putin aceitou trégua de Natal e Ano-Novo e troca de prisioneiros com a Ucrânia",
-   "veiculos": 39,
-   "veiculos_3h": 7,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Petróleo despenca e fecha no menor valor desde agosto com fim da era Netanyahu em Israel",
-   "veiculos": 38,
+   "veiculos": 40,
    "veiculos_3h": 3,
    "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Copa do Mundo feminina começa hoje, com sorteio dos grupos",
-   "veiculos": 35,
-   "veiculos_3h": 3,
-   "motivo": "fora: esporte (copa do mundo)"
   },
   {
    "manchete": "Flávio Bolsonaro critica Michelle: 'Não é tão jairzista; incoerente'",
-   "veiculos": 30,
+   "veiculos": 31,
+   "veiculos_3h": 6,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Explosão de carro-bomba em Kiev mata general; ataques a ônibus e van deixam 25 mortos na Ucrânia",
+   "veiculos": 27,
+   "veiculos_3h": 13,
+   "motivo": "fora: crime ou tragedia (mata)"
+  },
+  {
+   "manchete": "Congresso dos EUA aprova lei de financiamento para evitar paralisação do governo",
+   "veiculos": 27,
+   "veiculos_3h": 8,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Ao vivo: Janones recebe a Medalha Rui Barbosa",
+   "veiculos": 26,
    "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Ao vivo: Janones recebe a Medalha Rui Barbosa",
-   "veiculos": 27,
-   "veiculos_3h": 2,
+   "manchete": "Carlos Alberto se aposenta e A Praça É Nossa chega ao fim após 39 anos",
+   "veiculos": 22,
+   "veiculos_3h": 3,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Lula recebe Kassab para discutir nomeações do PSD na Esplanada; dirigente deve assumir Cidades",
-   "veiculos": 25,
-   "veiculos_3h": 5,
+   "veiculos": 22,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Valdemar viaja a Miami para conversar com Eduardo Bolsonaro",
-   "veiculos": 21,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Flávio e Eduardo Bolsonaro articulam reorganização do PL e pedem comando da fundação partidária",
-   "veiculos": 20,
-   "veiculos_3h": 7,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Senado dos EUA deve aprovar projeto de lei para evitar paralisação do governo",
-   "veiculos": 19,
-   "veiculos_3h": 4,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
+   "manchete": "Resultados da Pesagem | UFC 335: Oliveira x Lopes",
+   "veiculos": 18,
+   "veiculos_3h": 8,
+   "motivo": "fora: esporte (ufc)"
   }
  ]
 }
