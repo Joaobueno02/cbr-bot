@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-15T07:06:57Z",
- "pauta_quando": "2026-12-15T07:06:56Z",
+ "quando": "2026-12-15T10:07:47Z",
+ "pauta_quando": "2026-12-15T10:07:46Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,23 +8,23 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 8,
-  "falhas_antes": null,
-  "pedidos_hoje": 5
+  "modelo": "gemini-3.5-flash",
+  "avaliados_agora": 18,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 10
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 125,
- "novos_3h": 6,
- "esquentaram": 3,
+ "total_assuntos": 132,
+ "novos_3h": 8,
+ "esquentaram": 1,
  "candidatos": [
   {
-   "manchete": "Escala 5×2 começa na quarta? Entenda o julgamento no STF",
+   "manchete": "STF retoma julgamento de ações que contestam regras de implementação da escala 5×2",
    "secoes": [
     "B"
    ],
-   "veiculos": 58,
-   "veiculos_3h": 2,
+   "veiculos": 54,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-14T23:07:28Z",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-comeca-a-julgar-em-plenario-virtual-regras-de-transicao-da-escala-5x2.shtml",
    "editoria": "politica",
@@ -32,140 +32,58 @@
    "esquentou": false,
    "lente": [],
    "ia": {
-    "editoria": "politica",
+    "editoria": "economia",
     "I": 3,
     "V": 3,
-    "P": 3,
+    "P": 2,
     "formato": "reels",
     "repetido": false,
     "risco": "",
-    "motivo": "Julgamento no STF sobre a escala de trabalho gera enorme expectativa.",
+    "motivo": "Julgamento no STF sobre escala de trabalho afeta direito de milhões.",
     "soma": 6
    }
   },
   {
-   "manchete": "Salário mínimo de R$ 1.743: veja como ficam BPC, seguro-desemprego, abono e pensão do INSS",
+   "manchete": "Lula prioriza China, Canadá e México no G20 em meio a divergências comerciais com Trump",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 331,
+   "veiculos_3h": 107,
+   "na_pauta_desde": "2026-12-14T10:07:50Z",
+   "link": "https://www.rfi.fr/br/podcasts/linha-direta/20261214-lula-prioriza-china-canad%C3%A1-e-m%C3%A9xico-no-g20-em-meio-a-diverg%C3%AAncias-comerciais-com-trump",
+   "editoria": "america_latina",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "trump"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 3,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Alinhamento geopolítico do governo contra protecionismo de Trump no G20.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
    "secoes": [
     "B"
    ],
-   "veiculos": 26,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-14T11:08:21Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUVBHVEFiU0pXc0E3MjJxLUt1SjRSbzc5NGNqdDg1dk91WTZ2d1BmZ0tFNGVoZkN4cTBuNlJKUUphNWN0MEE5SndvNVRiUm9hSW9ieENXOXhFa05zNVdPQVYwdkUtdHRjMS1WSmlFb0xYNFRBa3RuWUJvdmVIQnRtVGNwc1RlOXhjWllmM29JZ3RhdHVqbjlIeHdxVzVfclRuU1Q5cXlQaFFGUkozQ2dFeF93?oc=5",
-   "editoria": "economia",
-   "nota": 8,
-   "esquentou": true,
-   "lente": [
-    "salario",
-    "inss",
-    "desemprego"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 3,
-    "P": 3,
-    "formato": "reels",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Impacta diretamente o bolso e benefícios de milhões de trabalhadores e aposentados.",
-    "soma": 6
-   }
-  },
-  {
-   "manchete": "Claudia Sheinbaum leva defesa dos migrantes e Plano México à cúpula do G20 em Miami",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 197,
-   "veiculos_3h": 43,
-   "na_pauta_desde": "2026-12-14T10:07:50Z",
-   "link": "https://vermelho.org.br/2026/12/14/no-g20-lula-articula-ampliacao-do-comercio-com-china-mexico-e-canada/?utm_source=rss&utm_medium=rss&utm_campaign=no-g20-lula-articula-ampliacao-do-comercio-com-china-mexico-e-canada",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Sheinbaum no G20 em Miami confronta políticas de imigração dos EUA.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Venezuela concede anistia a 1.200 pessoas, incluindo 300 presos políticos",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 21,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-15T01:08:39Z",
-   "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/15/venezuela-concede-anistia-a-1200-pessoas-incluindo-300-presos-politicos.ghtm",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Venezuela concede anistia ampla, gerando debate político intenso.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Brasil tem 5 milhões de alunos expostos a agrotóxicos em 25 mil escolas",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
+   "veiculos": 15,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-15T07:06:56Z",
-   "link": "https://reporterbrasil.org.br/2026/12/brasil-tem-5-milhoes-de-alunos-expostos-a-agrotoxicos-em-25-mil-escolas/",
-   "editoria": "roca",
-   "nota": 3,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
+   "editoria": "politica",
+   "nota": 5,
    "esquentou": false,
-   "lente": [
-    "agrotoxic"
-   ],
-   "ia": {
-    "editoria": "roca",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Milhões de alunos expostos a agrotóxicos perto de escolas públicas.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Em novo recorde, cesta básica chega a R$ 1.016 em Cuiabá e já custa R$ 235 a mais que há um ano",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTkxON3E1eU01UHFaclk3OGdqWmdISTJ6UU9JSFFBN2J1TThhU1lxRFNIZnM2TEs4a0VoRXRacVloeDNUemwzdE1JdFc2SzhNT3pNSnhLZWlZQTdzMlJKY3M5ZGtjUXdybWJGcDROcG5RVFNHbFpGVjg3NnN6Wl9MUDZncG9mWWQ4S2E2RWF3aHFEUHVvdmQtUmdOVzlVWjExd0lkb3lCZW5pSGJxOThHUVROc0pueTQwR0xQSURtTHdCQXZuY2RtdWZaTjVuT1B2MHNv?oc=5",
-   "editoria": "roca",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "cesta basica"
-   ],
+   "lente": [],
    "ia": {
     "editoria": "economia",
     "I": 3,
@@ -174,35 +92,8 @@
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Alta contínua da cesta básica corrói o poder de compra.",
+    "motivo": "Combate a privilégios e supersalários ataca desigualdade no topo do funcionalismo.",
     "soma": 5
-   }
-  },
-  {
-   "manchete": "Colômbia corta gastos em meio a déficit crescente e rompe relações com Cuba e Nicarágua",
-   "secoes": [
-    "B",
-    "C-internacional",
-    "D-america_latina"
-   ],
-   "veiculos": 26,
-   "veiculos_3h": 11,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
-   "link": "https://www1.folha.uol.com.br/mundo/2026/12/colombia-corta-gastos-em-meio-a-deficit-crescente-e-rompe-relacoes-com-cuba-e-nicaragua.shtml",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Corte de gastos e ruptura diplomática na Colômbia movimentam a geopolítica.",
-    "soma": 4
    }
   },
   {
@@ -210,8 +101,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 40,
-   "veiculos_3h": 2,
+   "veiculos": 48,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-14T05:45:00Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/14/fachin-vota-para-proibir-delegados-em-gabinetes-do-stf-mendonca-ve-direcionamento-e-suspende-julgamento.ghtml",
    "editoria": "politica",
@@ -231,27 +122,28 @@
    }
   },
   {
-   "manchete": "El Gobierno declaró terroristas a la Mara Salvatrucha, al Comando Vermelho y al PCC de Brasil, y otros cinco grupos criminales",
+   "manchete": "Venezuela concede anistia a mais de 1.000 pessoas",
    "secoes": [
-    "B"
+    "B",
+    "D-america_latina"
    ],
-   "veiculos": 40,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-14T15:07:21Z",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/14/governo-da-argentina-diz-que-vai-classificar-pcc-e-comando-vermelho-como-grupos-terroristas.ghtml",
+   "veiculos": 31,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-15T01:08:39Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/regime-da-venezuela-anuncia-anistia-a-cerca-de-1200-pessoas-incluindo-ao-menos-300-presos-politicos.shtml",
    "editoria": "america_latina",
    "nota": 5,
-   "esquentou": true,
+   "esquentou": false,
    "lente": [],
    "ia": {
     "editoria": "america_latina",
     "I": 2,
     "V": 2,
     "P": 2,
-    "formato": "carrossel",
+    "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Governo estrangeiro classifica facções brasileiras como terroristas.",
+    "motivo": "Medida política relevante de anistia a presos na Venezuela.",
     "soma": 4
    }
   },
@@ -260,8 +152,8 @@
    "secoes": [
     "D-terra"
    ],
-   "veiculos": 38,
-   "veiculos_3h": 0,
+   "veiculos": 39,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-14T13:08:02Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/14/avaliacao-governo-lula-areas-ipsos-ipec.ghtml",
    "editoria": "roca",
@@ -283,13 +175,66 @@
    }
   },
   {
+   "manchete": "Promessa de Lula, Tarifa Zero custaria até R$ 102 bilhões por ano, diz Ipea",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-15T01:08:39Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOTZXQ3FkV01leERmQmFzaFB4ZGU3MjVOTmkwNVo1SmN2ZlhrUUctTExXQWhCMlA2Mm5MbUpHeUkzNzVSQzV2X0VGSHpEbEZRTXc5dGltZjNhaDFrYktnb2xEYjE1UENuTm5nZDNSaVBXRDhMaEVjVlg4d2JnZ1lkRzBZNTJYdnBocDJzNTJZZFlTSnZrb1M2ZDNuNmU4SS1LbTFXZjBoZDVhaldnS2RvWlp5aERnX2thMnVGSEZkaw?oc=5",
+   "editoria": "economia",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "tarifa zero"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Estudo do Ipea analisa custos de proposta de passe livre no transporte.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Segunda parcela do 13º salário é antecipada em 2026; veja a data",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 21,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-14T10:07:50Z",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
+   "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "salario"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Antecipação do 13º salário afeta diretamente a renda dos trabalhadores.",
+    "soma": 4
+   }
+  },
+  {
    "manchete": "Lula invitó a Cristina y Máximo Kirchner a su ceremonia de asunción",
    "secoes": [
-    "B",
     "D-america_latina"
    ],
-   "veiculos": 25,
-   "veiculos_3h": 3,
+   "veiculos": 23,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-14T19:07:52Z",
    "link": "https://www.telesurtv.net/lula-cristina-fernandez-juramentacion-brasil/",
    "editoria": "america_latina",
@@ -309,42 +254,15 @@
    }
   },
   {
-   "manchete": "Peru declara emergência sanitária devido a surto de dengue associado ao El Niño",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 47,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-14T05:45:00Z",
-   "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/peru-declara-emergencia-sanitaria-por-surto-de-dengue-associado-a-efeitos-do-el-nino.shtml",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Peru declara emergência sanitária por surto de dengue.",
-    "soma": 4
-   }
-  },
-  {
    "manchete": "Venezuela grants amnesty to more than 1,000 detainees",
    "secoes": [
     "B",
-    "C-internacional",
     "D-america_latina"
    ],
-   "veiculos": 5,
+   "veiculos": 14,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-15T06:50:09Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ0hCZGNlNHNVOWtFeDRIYl9NM1dKdzZ4eGlPaUpYd09US0pKQU92NVNrSFNxb1ZNc2lRR0JTU3RkVVUtSlVjcXNrZzlUZ3ZQa2NINmxSdlN5d25JVV9GYXNoQ2tXcjZkTXNZbTFvUmx1UVRzS1FpbkNmNXVxQmhPOFdBTGx0QWx2R3VOc3lxbXBlTmI0NU5aWXFBZjBwSnBwT1E?oc=5",
+   "link": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
    "editoria": "america_latina",
    "nota": 4,
    "esquentou": false,
@@ -362,30 +280,150 @@
    }
   },
   {
-   "manchete": "Federico García Lorca, poeta espanhol, em 1931: “Se eu tivesse fome e estivesse desamparado na rua, não pediria um pão; pediria meio pão e um livro”",
+   "manchete": "Venezuela: Agencia EFE: Delcy Rodríguez autoriza 1.200 indultos a \"personas vinculadas al conflicto político\" en Venezuela.",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 10,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-15T01:08:39Z",
+   "link": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Governo venezuelano autoriza indultos a pessoas presas por conflito político.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "TRT-MG define reajuste de 5,6% para rodoviários e greve fica suspensa até quarta-feira",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 6,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUFlM0dvZVVQSVRlalUzdGVDbVNhUVUtZm5oRWNPV2NWWjFsS3F0MUZjSldPZEFibzh5anVLbUp2SGJaRWMzWWdwUFVZNWNGLVVGMDRjV1hxbk9VWE1ibEpoNG83a1BnQnI0TldRWEhYX2VnSXRiaTdDNU9UUWxTVzJrZURCbWxRTmQyVjdVYnVvazdydVd6Y3dKUFFqM0F2bE1Qc0lnQnM4aGliSS1lUktuQlNveDhuc2dzdkhkZmE3RlV4?oc=5",
+   "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "greve",
+    "reajuste"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "TRT define reajuste salarial e suspende greve de rodoviários em BH.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Um patrimônio da classe trabalhadora: MST e ENFF reúnem amigos e amigas em celebração à solidariedade e à luta",
    "secoes": [
     "D-terra"
    ],
    "veiculos": 1,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVhiNllZOE9GbUR6MTdnTVY2Ym5hWm1NWWVVenQtWE9hNzh5ZTF6cXl5N0ZvVEJiR25GUU9KVkR6aHZJMi0zb3NVN1ZmY2NvQ1dZLXJyV2RDdERHZklnVUdJR2I3TEdMTGpmRnlhOG1WX0JKTERNNFg0UG1BdDF6anFOcGZlNHNlQUNXT2FQdDVVU1BVTDhGYmFEajdYV3BzZXc?oc=5",
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcncxNDZxcnFYYXc1WWVjYWlPaFo5SGZXVEZOeVBOY0sxTUo0aklXem5HMlYzSUFwSWRjRFZ6MjAtRnpyREdtSWRNVHkwUWZmMGN0NF9JS0dtaXh6MzlLaW5EbXk0RGNfNk85MkZobDZaYVJ1eVduYkVQdlZkQ2pGU3RxTlFHUXVLQll4RTM5Mko4MUc3SHBkR1hHWncxdUFITjFleEg1QloxWHNSSWxvVGY4eWFLZ2huNms5NTM2MndGaXRXeWRYak4zbGJHMnMzby1tWU5lVXFWdXlOeDF5TQ?oc=5",
+   "editoria": "roca",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "trabalhador",
+    "mst"
+   ]
+  },
+  {
+   "manchete": "Volkswagen e trabalhadores se preparam para negociações tensas",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1FsZWpzOTg2LXNWeGU3OU91d2lVRkpuVVVEXzVtcTJJQ204VXA5bmNHVW4tWEdKRmd1cGNLNllRN25kVjIyWWhSaWk0dFpDZFo1UGh5aFFrSWVVQnVudlU0dEpadVp0Umt4WnFuN0pLQkE1Yk1BRVZqbUNmNnNDcm14OVRBNEgwa1NqTlkyX0VncC1IMHRySGFIUzVQTkpqa2dLM0dvY09WdTdR?oc=5",
+   "editoria": "economia",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "trabalhador"
+   ]
+  },
+  {
+   "manchete": "Documentos falsos garantiam fuzis a CACs investigados pela Polícia Federal em Mato Grosso",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXJZRXozRFk1eC1NLWNtU25rYmR2OG9hbGpweGNROFBDaGF5S0NxdE1ZMjhuVjB1RkM0VS1UTm9VMElvSnY5dVdPTjljTHBNXzJreDI4aGxveXBJWEhKWXNHZnBmOHR5WDluZjhYUlpQVW9LbWRVSWQ0eVdMRkhSdno4bHdseVBkSEFuMVVsLVA1dE5iQ1hlZy1Ta0kydTlMRE0zREl2dTluMVhVU28tZ0JFazdaYXBRQVhPZ1h2V3FzcGlRVUE?oc=5",
+   "editoria": "politica",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "investigad"
+   ]
+  },
+  {
+   "manchete": "Incra no RN participa da Feira da Reforma Agrária Neide Cordeiro, iniciativa do MST em Natal",
+   "secoes": [
+    "C-nacional",
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU0tsWVNfZHl3RGM3c1NUTUQwbGZxSnhXV1Q0WF90QVJPbUNOY0pmZ2dteDZ3bkdfOUNMOEJyTHgzVENadHV3akoxZGFhdFlGTjBFWXdYaDlqcEVBUXZsM3hqcFptVGt5aEl0Y0RqRkRaMlI0TWJDcjUwYXdBTU1DQ1dSc1RqTGpzNUxZX1pxOXM2eVJfWERyeGJJX1FfU3VveUYwdGZmQlhJajduTGY5SXZjZG54aWMwNFN3SjdMMDRjZVNoMy1TeDhJQl9uX3BzdFpCN2pXLUw?oc=5",
    "editoria": "roca",
    "nota": 3,
    "esquentou": false,
    "lente": [
-    "fome"
+    "mst"
    ]
   },
   {
-   "manchete": "Cartão de cesta básica em São Caetano entra em debate",
+   "manchete": "Sakamoto: Raoni morreu. Pou­pem as notas de pesar e demarquem as terras indígenas",
    "secoes": [
     "D-terra"
    ],
    "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45SXE5Sm5qVEE0UUJNZ0NQTkhOTGZkc19DTnN1WWNlRTdjeFpwNDNid08xUUM1MjhHSE56ZW9XQS0xbHB5dl92eUdwcDVoWEVOQWVXTU9kMlhWSnFVZldjeUEzOVNEZ3FWbXh5VXhpT2VkU0ktWWl4WA?oc=5",
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
+   "link": "https://www.diariodocentrodomundo.com.br/raoni-morreu-notas-de-pesar-demarquem-terras-indigenas/",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "indigena"
+   ]
+  },
+  {
+   "manchete": "'Mamãe Noel' que recebeu cartinha com pedido de cesta básica não gosta de clima natalino: 'Natal, para mim, é fazer o bem para alguém'",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOYjhoMEtabktqZUpNN0JhdW0yS21Gc0FNTi1kajVIeHZGWmdHOFMtRVltQVB2N3ZCWnpucHlndXc3TGFHVTI5QlU4Y01nTnFwU3NUYU1mbDlpdnNfVzl6QnRNYzhha2k2SllTN2ZFSTBTbkpEcE1PQVFwNHl1TWlGR0VuRmtrU0pGM19jRTNVbGlSeVBMZ3o4MFhGOEM2ekxYaGlTMUgzSEQwTGdUOWozNVM0X2kzcUczT2tMUmljOS1iRFRYNE1WblZrdVJjSDdhbjN6UkkzYWU3eUFxY0xkbDYtQjdEMUZRb2VVYi0tVGNMdGd5c2VtTUtVcjZxbURpalNHTDhFWnFnS2UtbXdRYXcyOUdhdnhOaDk0RnE4ajBoNlQyVUotc0hPNHZZTTlH?oc=5",
    "editoria": "roca",
    "nota": 3,
    "esquentou": false,
@@ -396,28 +434,46 @@
  ],
  "rebaixados": [
   {
-   "manchete": "Assembleia da Juventude Sem Terra debate organização e permanência no campo durante 35º Encontro Estadual do MST",
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
+   "manchete": "Perú declara la emergencia sanitaria por un brote de dengue ante los efectos de El Niño",
+   "veiculos": 48,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-14T05:45:00Z",
    "esquentou": false,
    "ia": {
-    "editoria": "roca",
+    "editoria": "america_latina",
     "I": 2,
     "V": 1,
-    "P": 2,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Encontro do MST debate juventude, organização e permanência na terra.",
+    "motivo": "Surto de dengue e emergência de saúde pública no Peru.",
     "soma": 3
    }
   },
   {
-   "manchete": "Beneficiários do Bolsa Família devem buscar postos de saúde",
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
+   "manchete": "Governo de Javier Milei classifica facções brasileiras como terroristas",
+   "veiculos": 4,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-14T17:07:54Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Governo Milei enquadra facções criminosas brasileiras como organizações terroristas.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Aplicativo gratuito do SUS reúne carteira de vacinação, resultados de exames e histórico de atendimentos no celular e ainda substitui o papel em consultas",
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
    "esquentou": false,
    "ia": {
     "editoria": "saude",
@@ -427,87 +483,15 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Alerta de saúde pública para beneficiários de programa social.",
+    "motivo": "Tecnologia pública facilita acesso a serviços e dados de saúde no SUS.",
     "soma": 3
    }
   },
   {
-   "manchete": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
-   "veiculos": 12,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Venezuela anuncia perdão presidencial, mas repercussão local é baixa.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Abelardo de la Espriella rompe relaciones con Cuba y Nicaragua",
-   "veiculos": 16,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Fato repetido sobre ruptura diplomática colombiana.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Colombia seeks to extradite suspects to U.S. over alleged plot to kill president",
-   "veiculos": 6,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Pedido de extradição pontual na Colômbia.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Atuação de Viviane Barci para Master dependia de aval de Moraes, indica diálogo",
-   "veiculos": 4,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "Acusação de crime sem fonte oficial",
-    "motivo": "Detalhes de investigações judiciais sem condenação.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Tarso Genro elogia Boulos e apoia Orçamento Participativo do governo federal",
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-15T06:50:09Z",
+   "manchete": "Vorcaro depõe à PF sobre a relação com Jaques Wagner",
+   "veiculos": 8,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
    "esquentou": false,
    "ia": {
     "editoria": "politica",
@@ -517,50 +501,104 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Apoio político interno de menor impacto.",
+    "motivo": "Depoimento à PF investiga relações de senador governista com empresário.",
     "soma": 2
    }
   },
   {
-   "manchete": "Delcy Rodríguez firma indulto para más de 1,000 personas en Venezuela",
-   "veiculos": 21,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-15T01:08:39Z",
+   "manchete": "Abelardo de la Espriella rompe relaciones con Cuba y Nicaragua",
+   "veiculos": 44,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-15T06:50:09Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Posicionamento da direita colombiana rompendo relações com governos de esquerda.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Janones planeja transferência de domicílio eleitoral para BH e se cacifa para concorrer à prefeitura em 2028",
+   "veiculos": 4,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-15T06:50:09Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "politica",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Movimentação partidária e troca de domicilio eleitoral visando prefeitura.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Concurso Ministério da Saúde: inscrições para 759 vagas são prorrogadas até dia 21",
+   "veiculos": 7,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "saude",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Prorrogação de prazo em concurso público para o Ministério da Saúde.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Carlos Bolsonaro flerta com gabinete de irmão Flávio no Senado e mostra busto do pai: \"Presente de forma amigável\"",
+   "veiculos": 3,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-15T10:07:46Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
+    "I": 0,
+    "V": 1,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Bastidores e provocações da família Bolsonaro nos gabinetes do Congresso.",
+    "soma": 1
+   }
+  },
+  {
+   "manchete": "Rodríguez Issues Mass Pardon to Advance Venezuela’s Political Opening",
+   "veiculos": 6,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-15T06:50:09Z",
    "esquentou": false,
    "ia": {
     "editoria": "america_latina",
     "I": 2,
-    "V": 2,
+    "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": true,
     "risco": "",
-    "motivo": "Fato duplicado sobre indulto na Venezuela.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Estado brasileiro reconhece responsabilidade por Chacina da Candelária",
-   "veiculos": 14,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-14T23:07:28Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": true,
-    "risco": "",
-    "motivo": "Assunto já publicado pela página anteriormente, sem fato novo relevante.",
-    "soma": 4
+    "motivo": "Mesmo fato da anistia na Venezuela.",
+    "soma": 3
    }
   },
   {
    "manchete": "Colombia severs diplomatic ties with Cuba and Nicaragua: President",
-   "veiculos": 9,
-   "veiculos_3h": 5,
+   "veiculos": 10,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-15T06:50:09Z",
    "esquentou": false,
    "ia": {
@@ -580,63 +618,63 @@
  "descartados_mais_quentes": [
   {
    "manchete": "Morre o cacique Raoni, líder indígena que ensinou ao mundo como respeitar e proteger a Amazônia",
-   "veiculos": 89,
-   "veiculos_3h": 3,
+   "veiculos": 94,
+   "veiculos_3h": 11,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Macron lamenta morte do cacique Raoni; Lula decreta luto oficial de três dias",
-   "veiculos": 58,
-   "veiculos_3h": 4,
+   "manchete": "Brazil's Lula warns against weaponizing trade through discriminatory tariffs",
+   "veiculos": 32,
+   "veiculos_3h": 6,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "G20 começa sob tensão, e Lula pode liderar resistência à agenda de Trump",
-   "veiculos": 43,
-   "veiculos_3h": 1,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
-   "veiculos": 24,
-   "veiculos_3h": 3,
-   "motivo": "fora: crime ou tragedia (dies)"
-  },
-  {
-   "manchete": "Moraes rejeita pedido de Flávio Bolsonaro para suspender processo por ofensa a Lula",
-   "veiculos": 24,
-   "veiculos_3h": 0,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Rússia anuncia cessar-fogo na Ucrânia durante festas de Natal e Ano Novo",
-   "veiculos": 23,
-   "veiculos_3h": 0,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Africa: What Is At Stake for Africa At Trump's Controversial G20 Summit?",
-   "veiculos": 19,
-   "veiculos_3h": 5,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "O rolo da indicação do Ministério de Portos e Aeroportos",
-   "veiculos": 18,
-   "veiculos_3h": 1,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Cineasta Caio Vieira morreu de complicação neurológica após mpox, diz família",
-   "veiculos": 9,
+   "manchete": "Fazenda descarta compra do BRB pela Caixa e busca alternativas",
+   "veiculos": 13,
    "veiculos_3h": 2,
-   "motivo": "fora: crime ou tragedia (morreu)"
+   "motivo": "sem editoria"
   },
   {
-   "manchete": "Rio de Janeiro registra terceira morte por Mpox",
+   "manchete": "Salário mínimo sobe R$ 122 e chega a R$ 1.743 a partir de janeiro de 2027",
+   "veiculos": 12,
+   "veiculos_3h": 1,
+   "motivo": "repetido (20261211-0930-minimo-1743-inpc)"
+  },
+  {
+   "manchete": "UFCG vai abrir mais de 4 mil vagas no Sisu 2027",
+   "veiculos": 10,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Horas após reunião com o TRT, motoristas de ônibus em BH param na avenida Amazonas",
    "veiculos": 6,
    "veiculos_3h": 4,
-   "motivo": "fora: crime ou tragedia (morte)"
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Circle Seeks Brazil Crypto License to Grow Stablecoin Business",
+   "veiculos": 6,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Assassinatos de crianças superam média global na América Latina",
+   "veiculos": 6,
+   "veiculos_3h": 2,
+   "motivo": "fora: crime ou tragedia (assassin)"
+  },
+  {
+   "manchete": "Explosão em mina de carvão deixa morto e 50 desaparecidas na Índia",
+   "veiculos": 5,
+   "veiculos_3h": 2,
+   "motivo": "fora: crime ou tragedia (morto)"
+  },
+  {
+   "manchete": "Earthquake in Northwest China Kills at Least 62",
+   "veiculos": 5,
+   "veiculos_3h": 2,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   }
  ]
 }
