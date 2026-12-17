@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-17T08:36:43Z",
- "pauta_quando": "2026-12-17T08:36:42Z",
+ "quando": "2026-12-17T10:07:01Z",
+ "pauta_quando": "2026-12-17T10:07:00Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,23 +8,23 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.8-flash",
-  "avaliados_agora": 13,
-  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
-  "pedidos_hoje": 6
+  "modelo": "gemini-3.5-flash-lite",
+  "avaliados_agora": 20,
+  "falhas_antes": null,
+  "pedidos_hoje": 7
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 130,
+ "total_assuntos": 128,
  "novos_3h": 8,
- "esquentaram": 0,
+ "esquentaram": 1,
  "candidatos": [
   {
    "manchete": "Flávio Dino suspende diplomação de Deltan Dallagnol como senador eleito",
    "secoes": [
     "B"
    ],
-   "veiculos": 109,
-   "veiculos_3h": 12,
+   "veiculos": 113,
+   "veiculos_3h": 27,
    "na_pauta_desde": "2026-12-16T14:09:52Z",
    "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador.shtml",
    "editoria": "politica",
@@ -41,76 +41,25 @@
     "formato": "reels",
     "repetido": false,
     "risco": "",
-    "motivo": "Dino suspende diplomação de Deltan Dallagnol, alta repercussão jurídica.",
+    "motivo": "Dino suspende diplomação de Deltan; alta repercussão política.",
     "soma": 6
    }
   },
   {
-   "manchete": "STF valida Lei da Dosimetria por 9 a 1 e abre caminho para redução da pena de Bolsonaro",
+   "manchete": "Congresso faz esforço para aprovar Orçamento de R$ 7,45 trilhões para 2027",
    "secoes": [
-    "B"
+    "C-universidades"
    ],
-   "veiculos": 32,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-16T04:25:51Z",
-   "link": "https://jornalggn.com.br/noticia/stf-valida-lei-da-dosimetria-mas-diverge-sobre-alcance-a-golpistas/",
-   "editoria": "politica",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "bolsonar"
-   ],
-   "outras_manchetes": 1,
-   "ia": {
-    "editoria": "politica",
-    "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "reels",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Decisão do STF com grande repercussão que pode alterar a situação penal de Bolsonaro.",
-    "soma": 6
-   }
-  },
-  {
-   "manchete": "Brasil rejeita declaração do G20 dos EUA, omite clima",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 36,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-17T01:28:18Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/lula-nao-isola-brasil-ao-negar-endosso-a-texto-pifio-do-g20.shtml",
-   "editoria": "gerais",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Posicionamento firme do Brasil em conferência internacional diante de divergências sobre o clima.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Câmara aprova MP do Desenrola 3.0 e prorroga Gás do Povo até 2031",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 21,
+   "veiculos": 2,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-17T08:36:42Z",
-   "link": "https://www.gazetadopovo.com.br/economia/camara-aprova-desenrola-3-0-compra-ate-15-bilhoes-dividas/",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDhPZTRJR0cyRG1ocjVCSTl4RTJKWHA1Ml8zVWFyVnBzQXRVM0pKRkg0SXRidDlma251UVNQa3BtdWREcjktOUt1Y190ZmdWNVBQYXZ0RHYxUUZLdEFUcFZLSHJ2M1RvcjRSbXQzMUVPaEczd2wxeXhFMnNJeUIzSTBZZ0g5cmdsS0tzMElkLVQwSUp4My16b28xVl9qVG1pVUhETHAtYkxuZFcyYlNJLQ?oc=5",
    "editoria": "politica",
    "nota": 4,
    "esquentou": false,
-   "lente": [],
+   "lente": [
+    "orcamento"
+   ],
    "ia": {
     "editoria": "economia",
     "I": 3,
@@ -119,187 +68,126 @@
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Medidas de alívio financeiro e subsídio de energia que afetam o orçamento popular.",
+    "motivo": "Esforço do Congresso para aprovar Orçamento de R$ 7,45 tri.",
     "soma": 5
    }
   },
   {
-   "manchete": "Alta dos alimentos faz cesta básica consumir quase metade do salário mínimo líquido em Natal",
+   "manchete": "Escala 5x2 começa nesta quarta; veja o que muda para trabalhador",
    "secoes": [
-    "B",
+    "B"
+   ],
+   "veiculos": 63,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2026-12-16T14:09:52Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/16/lula-celebra-inicio-da-escala-5x2-que-comeca-nesta-quarta-espero-que-empresarios-compreendam.ghtml",
+   "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "trabalhador"
+   ],
+   "ia": {
+    "editoria": "gerais",
+    "I": 3,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Início da escala 5x2 afeta trabalhadores diretamente.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Cesta básica registra alta de 12,12% em novembro e compromete quase metade do salário mínimo em Feira de Santana",
+   "secoes": [
     "D-terra"
    ],
-   "veiculos": 9,
+   "veiculos": 3,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-17T08:36:42Z",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbkdKVlRTSTFycVNvTUs1OE51THFLSklOTEx2aXB1N29ZeG5jbGtyV1dFbWlka2VKNmRicWd3Tl9xdEsxVEtpbjhWdFUzT3dUandtcVR6cGJQb1BqVDkyVkMzakhwR180cUFUbTB0MEdUd2NfN29ZNzB5LVpvSXFnRGVQQVFIaGlSaGdyWFpoM0ZuNmM0bnd5NWRSb1dYMDZ4ZzhSWW1wM2h4SFR3X0JLVU04ay1TYmNQWk15ZFQ2ZFc4QWlONjhIQWxLQzh6eTZSRmgxRllFLTnSAd4BQVVfeXFMUGVlSE9IWElZb3Y3OVFHOTEtVmt1Y291OHhoUG9fcG5rZU1QMDdWZFUtVXNvelVrVnozN1Y2dVdENV85b1dhQXBURWoyRnFRSnJ5MVM4aXMtbzRaWUgzT1h1Mm9ZaEUtemRPUjRGN3BMQnRGSGdNQWh3T3hvbDZwdy1LSEJNUzhkenctU1plMHdkRGJpT3dZX0Z1U2RQd2p4NHR6eEZrREI0dHloWDBuTFRia2hZLWk0cFJQZ2d6UVVOcU9LRmI2c1UzV2dIdGV0ZE94cjR2d1NBV1hIVEVn?oc=5",
-   "editoria": "roca",
-   "nota": 6,
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUnY0Ym11eHgyTlpsM1RfVnYtaVNCZk43UlZOaWxpUnVXRWtkMmduNEY2ZkhOXzh0aHNtRnlnS2VLUC02UlZCMjB0MkxwWmFuQ0I5T2JnaGg5T0wxRVBRTFd5ajdXWnp3bzRtaEtscV93bG8wWXdKYnR6YlJtMnVXSnVGVUE4Y1Y2M1NUZXJiMkhaTlBGbEkwNFJsNE5GOEo4N21zMlF6S3FNUFNQVjVFdzlLSDVGdi1yaVFRbldsOEE3bk1kWmRXankyMHJodUk3MlVGeHExTWMwQQ?oc=5",
+   "editoria": "economia",
+   "nota": 5,
    "esquentou": false,
    "lente": [
     "salario",
     "cesta basica"
    ],
    "ia": {
-    "editoria": "economia",
+    "editoria": "roca",
     "I": 3,
     "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Cesta básica consome metade do salário mínimo em Natal.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "37,6% dos trabalhadores sentiram fome e cansaço antes do fim do turno.",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-17T08:36:42Z",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IMjhSRFVZNFlkNFdWUFpDaXUtSnZaX1NLZXlSczZrX3dUMVZKUVdnNmxSUVZjOVQ1cVVnQy1NRnZiTFRXRElQRXdJbEgxXzFRYWExb2lEMlp0b3NpcTMwRHc2RlhYX2RuWmROYVd2Q2s4V0RZY3BraUJn?oc=5",
-   "editoria": "roca",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "trabalhador",
-    "fome"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Dado expressivo revelando exaustão física e precariedade enfrentadas diariamente pelos trabalhadores.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "|EN VIVO| Sesión clave en Diputados: debaten la suspensión de las PASO para las elecciones de 2027 - Voces Criticas",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 36,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-16T10:07:58Z",
-   "link": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Sessão na Argentina debate suspensão das PASO para 2027.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Caso BYD: trabalhadores estrangeiros têm os mesmos direitos que os brasileiros? Entenda",
-   "secoes": [
-    "B",
-    "C-nacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-17T08:36:42Z",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/trabalhadores-estrangeiros-tem-os-mesmos-direitos-que-os-brasileiros-entenda.ghtml",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "trabalhador",
-    "direito"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 2,
-    "P": 2,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Debate crucial sobre direitos trabalhistas e igualdade jurídica para operários na indústria.",
-    "soma": 4
+    "motivo": "Alta na cesta básica compromete quase metade do salário mínimo.",
+    "soma": 5
    }
   },
   {
-   "manchete": "'Os políticos estão pressionando', diz diretor do BC em mensagem sobre o Master",
+   "manchete": "Bolsonaro pode ser solto? Saiba quanto a pena pode cair com Lei da Dosimetria",
    "secoes": [
-    "B",
-    "C-nacional"
+    "B"
    ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-17T07:47:34Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/os-politicos-estao-pressionando-diz-diretor-do-bc-em-mensagem-sobre-o-master.shtml",
+   "veiculos": 47,
+   "veiculos_3h": 11,
+   "na_pauta_desde": "2026-12-16T04:25:51Z",
+   "link": "https://jornalggn.com.br/noticia/stf-valida-lei-da-dosimetria-mas-diverge-sobre-alcance-a-golpistas/",
    "editoria": "politica",
-   "nota": 3,
-   "esquentou": false,
+   "nota": 5,
+   "esquentou": true,
    "lente": [
-    "master"
+    "bolsonar"
    ],
    "ia": {
     "editoria": "politica",
     "I": 2,
     "V": 2,
     "P": 2,
-    "formato": "feed",
+    "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Denúncias de interferência política em órgãos reguladores financeiros no escândalo Master.",
+    "motivo": "Discussão sobre possível redução de pena de Bolsonaro.",
     "soma": 4
    }
   },
   {
-   "manchete": "6 fazendas têm 12 mil hectares de desmatamento na amazônia após fim da moratória da soja, diz estudo",
+   "manchete": "Senado aprova regulação concorrencial para big techs e amplia poderes do Cade",
    "secoes": [
-    "B",
-    "C-nacional"
+    "B"
    ],
-   "veiculos": 2,
+   "veiculos": 16,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-17T07:47:34Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/6-fazendas-tem-12-mil-hectares-de-desmatamento-na-amazonia-apos-fim-da-moratoria-da-soja-diz-estudo.shtml",
-   "editoria": "gerais",
-   "nota": 3,
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/senado-aprova-regulacao-concorrencial-para-big-techs-e-amplia-poderes-do-cade.shtml",
+   "editoria": "politica",
+   "nota": 4,
    "esquentou": false,
-   "lente": [
-    "desmatamento"
-   ],
+   "lente": [],
    "ia": {
-    "editoria": "gerais",
+    "editoria": "politica",
     "I": 2,
     "V": 2,
     "P": 2,
-    "formato": "feed",
+    "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Levantamento aponta avanço do desmatamento impulsionado pelo monocultivo da soja na Amazônia.",
+    "motivo": "Senado aprova regulação concorrencial para big techs.",
     "soma": 4
    }
   },
   {
-   "manchete": "Argentina Suspends Primaries in Boost to Milei’s Reelection Bid",
+   "manchete": "Em três anos de Milei, Argentina entra em recessão, perde quase 500 mil empregos e vê pobreza avançar",
    "secoes": [
     "D-america_latina"
    ],
-   "veiculos": 9,
+   "veiculos": 12,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-16T21:07:28Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeElHU2FDRXFtUlpPakpsR1FIWFlrVHlHdEtQeHZvUmI0TUdEUG8zSHdQQkluazh4WlYzTmNOMzY4TWpvMWE5OFNuWWVQaEtnOU00OF9pb1BwN0ZpNTlNc2s4V2FVdno3T3lfbnFyeDR3c3pwZ3VmZDJNTl9XY1NHcmNDYlg1M0JwNG1yMWxUQW4wUXhndFJhclJGc3JqN29HX252Zml5dFRhNzRaUVJacmNLZmw?oc=5",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pib-da-argentina-cai-pelo-segundo-trimestre-consecutivo-em-reves-para-milei.shtml",
    "editoria": "america_latina",
    "nota": 5,
    "esquentou": false,
@@ -314,21 +202,98 @@
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Milei suspende primárias na Argentina, manobra para fortalecer reeleição.",
+    "motivo": "Balanço socioeconômico negativo de três anos de governo Milei.",
     "soma": 4
    }
   },
   {
-   "manchete": "Sheinbaum rebate Trump após ser chamada de \"ótima bailarina\" no G20",
+   "manchete": "Diretoria Colegiada da Anvisa suspende temporariamente a importação de insumos para farmácias de manipulação de GLP-1",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 42,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-16T18:07:23Z",
+   "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/anvisa-suspende-importacao-de-insumos-para-manipulacao-de-canetas-emagrecedoras.shtml",
+   "editoria": "saude",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "saude",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Anvisa suspende importação de insumos para GLP-1.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Ministério da Saúde firma acordo para levar ao SUS receitas médicas com desenhos para pessoas que não sabem ler",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 9,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-16T10:07:58Z",
+   "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/sus-adota-receituario-com-ilustracoes-adaptado-a-pessoas-com-dificuldade-para-ler.shtml",
+   "editoria": "saude",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "sus"
+   ],
+   "ia": {
+    "editoria": "saude",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Ministério da Saúde facilita acesso a receitas no SUS.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Lula critica la cumbre del G20 por omitir el cambio climático",
    "secoes": [
     "D-america_latina"
    ],
-   "veiculos": 17,
+   "veiculos": 26,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-17T01:07:04Z",
+   "link": "https://www.gazetadopovo.com.br/mundo/ditador-cuba-agradece-lula-sheinbaum-falas-g20/",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Lula critica omissão sobre mudança climática na cúpula do G20.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Governo Trump planeja enviar centenas de tropas a Cuba para exercícios militares, diz imprensa dos EUA",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 9,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-16T18:07:23Z",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/16/sheinbaum-trump-comentario-bailarina-g20.ghtml",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/16/governo-trump-planeja-enviar-tropas-cuba-exercicios-militares-diz-imprensa-eua.ghtml",
    "editoria": "america_latina",
-   "nota": 6,
+   "nota": 5,
    "esquentou": false,
    "lente": [
     "trump"
@@ -341,66 +306,130 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Sheinbaum rebate declaração machista de Trump no G20.",
+    "motivo": "EUA planejam envio de tropas a Cuba para exercícios militares.",
     "soma": 4
    }
   },
   {
-   "manchete": "Congresso faz esforço para aprovar Orçamento de R$ 7,45 trilhões para 2027",
+   "manchete": "Combate à fome: cozinhas comunitárias de Eunápolis ultrapassam 87 mil refeições servidas em 2026",
    "secoes": [
-    "C-universidades"
+    "D-terra"
    ],
-   "veiculos": 1,
+   "veiculos": 2,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T08:36:42Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDhPZTRJR0cyRG1ocjVCSTl4RTJKWHA1Ml8zVWFyVnBzQXRVM0pKRkg0SXRidDlma251UVNQa3BtdWREcjktOUt1Y190ZmdWNVBQYXZ0RHYxUUZLdEFUcFZLSHJ2M1RvcjRSbXQzMUVPaEczd2wxeXhFMnNJeUIzSTBZZ0g5cmdsS0tzMElkLVQwSUp4My16b28xVl9qVG1pVUhETHAtYkxuZFcyYlNJLQ?oc=5",
-   "editoria": "politica",
-   "nota": 3,
+   "na_pauta_desde": "2026-12-17T01:07:04Z",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcmNrTnFLXzM2dFBNVkdOOWVBZ0Nrd2E0MnE5Z1JCQ0JaajhhNXBVczhsSzFYR2oydm1vSVc0TGlGeHc1NURqamNEZDMyRE5VQXFBSmxWWlhWRFl6X19xY084enBJTW1LLTMwUlNWWS1oTHg1WHZSTWJXVXdVU016WV9UcjdBXzh1VFprMkRKeHpuejNESHRLSTl5SEdjcGNnelVsRGJTV29NWGx6czIxYXdNUUdDNzZtQTEtTnByUzJqd3ZlcjdMNGVWcmNYNXFrTEZoUUFXS2JZMVJRMTRYalRBNHdnSllKQkJPTFZtNUtBWUw4VTNHdTBDakY?oc=5",
+   "editoria": "roca",
+   "nota": 4,
    "esquentou": false,
    "lente": [
-    "orcamento"
+    "fome"
    ]
   },
   {
-   "manchete": "Oficina de Férias: Quando o lobo tem fome + Bichos de sucata - 18/12/2026 - 15:00",
+   "manchete": "La fiebre de las motocicletas dispara los accidentes y pasa factura a los hospitales mexicanos",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
+   "link": "https://elpais.com/mexico/2026-12-17/la-fiebre-de-las-motocicletas-dispara-los-accidentes-y-pasa-factura-a-los-hospitales-mexicanos.html",
+   "editoria": "saude",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "dispara"
+   ]
+  },
+  {
+   "manchete": "Capelinha fortalece a Educação Escolar Quilombola e a valorização de suas raízes Culturais",
    "secoes": [
     "D-terra"
    ],
    "veiculos": 1,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T08:36:42Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbWFnZkdVY0tPSXFWZDVYS2xsMEZ4aUt1bGkwZzNhOUVxclVoOVpYLWFtdzQtYjBFT2V0ZGdVY05NVUVOUl9ZOTVWUWlXT2xHekZqSjhSakZHY3hEQWJacWlxUnNac1ZlQk9NRkwwbE55aW5xbEFTMUt6VzlVNVltMkhYdHVNa29HeHB5XzhKd19Kc21oQ3VfaFY3RW5GdXB4Y1czUkxmSGhTbDhVcWw0?oc=5",
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdWpmZ1pCcmlJRkJHajJRcFJocDlIR2txNy1FblNyVE9hbVRwdDNpNmc1ZXdCVkZJVlBJTGVadVhlNVczemtGYnNnZzNfV3EtTjk1U1k2TnVqUjVIVDRXdUp2aXh4c1VFSUdFSkN2Nm8wYmxzM3JySGtlQVhMTDhwb0llY3I0V29RMGRZZTJpVEk2YVVoX3VEcDBROWFNUmJNOEhtZlMwaV91a0wtb0czMHdXVHBlOExBZzFEOFY3empIU3VHTWsxU1pZdDJmTFk1dE5z?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "quilombola"
+   ]
+  },
+  {
+   "manchete": "POR QUE A VEREADORA LISANDRA PATRÍCIA PEDIU URGÊNCIA NOS R$ 600? ESTÁ PASSANDO FOME?!",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOR3ExdmdyNnM2MmhtUjNHd1hnRmhqcWlValV0bHlLMWZxbk5CRWZTb2JzZjZqTGJQSHlaemw1SGwzaEJPNzVCRjBvNHB5dVE4elZPdXhFSGloUndMM2V2b0RTeWVGRlY1aXVremJQaDJhczk4T2ZNNEpYVHNzUDZpMHZjY0RseER2MnFDOU5taW9xaWdRQVFvS0cyNEpqS1NDby1wZWwzdjFsY3ktd28xOER3YmpDdHhrdi1wN3dxYks3c2RGUDg3SW5obU5ZRFFudDduek9TaHNTQWFzamEwX3dPdzNXR3NhT1VMb1g4SlhwLVg1bXQxZW9JOV9VcmxnNmhiaXhmNzhJMmZo?oc=5",
    "editoria": "roca",
    "nota": 3,
    "esquentou": false,
    "lente": [
     "fome"
    ]
+  },
+  {
+   "manchete": "Trio Gato com Fome comemora 20 anos de carreira",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUhnc2VSNmhrel9XWDBISDZiUTFzUlZhamtCbnE0NmRrMGdfdmtqWWtqWVVkR2FscGx0UDFuNkhjcVc1aUxDSE5rX0tIWXNJeDlhYUxBbEV6QU8tdldFMFBBaTBzdWlxMFJlakJWckJFMnJvZjg1eUh6d05jbXRlS21CREZJRUU4WDkw?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "fome"
+   ]
+  },
+  {
+   "manchete": "Maionese Hellmann's vira alvo de inquérito sobre transgênico a pedido da Heinz",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-17T08:36:42Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/maionese-hellmanns-vira-alvo-de-inquerito-sobre-transgenico-a-pedido-da-heinz.shtml",
+   "editoria": "politica",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "inquerito"
+   ]
   }
  ],
  "rebaixados": [
   {
-   "manchete": "Câmara acata mudanças do Senado e conclui votação do Estatuto do Aprendiz",
-   "veiculos": 14,
+   "manchete": "Em conversas com Vorcaro, Tanure admite ser sócio do Master e discute aportes em empresas",
+   "veiculos": 2,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-16T19:31:37Z",
-   "esquentou": true,
+   "na_pauta_desde": "2026-12-17T07:47:34Z",
+   "esquentou": false,
    "ia": {
-    "editoria": "educacao",
+    "editoria": "politica",
     "I": 2,
     "V": 1,
     "P": 2,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Câmara conclui votação do Estatuto do Aprendiz.",
+    "motivo": "Novos desdobramentos sobre o caso Banco Master e empresários.",
     "soma": 3
    }
   },
   {
    "manchete": "Morango, maracujá e brócolis lideram índice de irregularidades em resíduos de agrotóxicos, aponta Anvisa",
    "veiculos": 2,
-   "veiculos_3h": 2,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-17T07:47:34Z",
    "esquentou": false,
    "ia": {
@@ -416,38 +445,74 @@
    }
   },
   {
-   "manchete": "What is the Brazil-Canada-Mexico pact? A cooperation framework with no tariff cuts, signed at Trump's G20",
-   "veiculos": 6,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-16T16:08:07Z",
+   "manchete": "Prazo de vista de Dino sobre relação de ministros com Vorcaro termina",
+   "veiculos": 17,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
    "esquentou": false,
    "ia": {
     "editoria": "politica",
     "I": 2,
     "V": 1,
-    "P": 2,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Pacto diplomático entre Brasil, Canadá e México assinado sem alterações em tarifas comerciais.",
+    "motivo": "Fim do prazo de vista de Dino sobre ministros e Vorcaro.",
     "soma": 3
    }
   },
   {
-   "manchete": "Câmara aprova divisão de custo de baterias na conta de luz, mas exclui compensação maior por cortes na geração",
+   "manchete": "Nicolás Maduro y Cilia Flores defienden su “inmunidad como jefes de Estado” en la corte federal de Nueva York",
    "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-17T08:36:42Z",
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
    "esquentou": false,
    "ia": {
-    "editoria": "economia",
+    "editoria": "america_latina",
     "I": 2,
     "V": 1,
-    "P": 2,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Divisão de custos operacionais do setor elétrico que recai diretamente nas contas domésticas.",
+    "motivo": "Maduro alega imunidade de chefe de Estado em NY.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "PT e MDB declaram apoio à reeleição de Alcolumbre para a Presidência do Senado",
+   "veiculos": 17,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "PT e MDB apoiam reeleição de Alcolumbre no Senado.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Canada, Mexico, and Brazil Launch Trilateral Framework Covering Trade, Minerals and Organized Crime",
+   "veiculos": 10,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-16T16:08:07Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Canadá, México e Brasil lançam acordo trilateral.",
     "soma": 3
    }
   },
@@ -470,46 +535,46 @@
    }
   },
   {
-   "manchete": "Congresso pode votar Orçamento de 2027 e vetos presidenciais nesta quinta-feira",
+   "manchete": "Hospital alcança 300 cirurgias bariátricas pelo SUS",
    "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-17T08:36:42Z",
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
    "esquentou": false,
    "ia": {
-    "editoria": "politica",
+    "editoria": "saude",
     "I": 2,
     "V": 1,
-    "P": 1,
+    "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Trâmite legislativo regular de votação de vetos e orçamento público no Congresso Nacional.",
+    "motivo": "Hospital atinge marca de bariátricas pelo SUS.",
     "soma": 3
    }
   },
   {
-   "manchete": "Cesta básica sobe 18,05% em Manaus, mas custo da ceia natalina recua 9,3%",
-   "veiculos": 1,
-   "veiculos_3h": 0,
+   "manchete": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
+   "veiculos": 2,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-17T07:47:34Z",
    "esquentou": false,
    "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 1,
-    "P": 1,
+    "editoria": "politica",
+    "I": 1,
+    "V": 2,
+    "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Cesta básica sobe em Manaus, pesando no orçamento popular.",
+    "motivo": "Briga interna no PL termina com agressão em festa.",
     "soma": 3
    }
   },
   {
-   "manchete": "Las prisas de Estados Unidos para presentar un acuerdo comercial en la cumbre del G-20 frustran las negociaciones con México",
-   "veiculos": 10,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T01:07:04Z",
+   "manchete": "Senado das Filipinas destitui a vice-presidente Sara Duterte",
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
    "esquentou": false,
    "ia": {
     "editoria": "america_latina",
@@ -519,43 +584,7 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Negociações comerciais entre EUA e México no G20.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Grupo de 15 partidos anuncia apoio à reeleição de Hugo Motta na Câmara dos Deputados",
-   "veiculos": 8,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-16T14:09:52Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "politica",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Partidos apoiam reeleição de Hugo Motta na Câmara.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "US, Colombia tie up trade deal easing tariffs on key exports",
-   "veiculos": 6,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T01:07:04Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Acordo comercial bilateral entre Colômbia e EUA com baixo impacto para o trabalhador brasileiro.",
+    "motivo": "Senado das Filipinas destitui vice-presidente Sara Duterte.",
     "soma": 2
    }
   }
@@ -563,64 +592,64 @@
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
-   "manchete": "Lula critica unilateralismo de Trump e nega que tenha evitado contato com o presidente norte-americano",
-   "veiculos": 97,
-   "veiculos_3h": 7,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "André Janones diz que está conhecendo melhor Marina Ruy Barbosa: 'Conexão'",
-   "veiculos": 27,
-   "veiculos_3h": 3,
+   "manchete": "Em coletiva no G20, Lula afirma que governo Trump avisou que não reconhecerá sua vitória nas eleições brasileiras",
+   "veiculos": 75,
+   "veiculos_3h": 10,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Dois soldados de paz da ONU morrem em ataque a posto na Síria; Israel alega engano",
    "veiculos": 25,
-   "veiculos_3h": 7,
+   "veiculos_3h": 5,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Zelensky diz estar pronto para renunciar se Rússia puser fim à guerra",
-   "veiculos": 19,
-   "veiculos_3h": 1,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Flamengo: Jorginho é punido pela Conmebol por doping",
-   "veiculos": 14,
-   "veiculos_3h": 1,
-   "motivo": "fora: esporte (flamengo)"
-  },
-  {
-   "manchete": "Trump vetoes Epstein bill minutes before midnight deadline",
-   "veiculos": 9,
-   "veiculos_3h": 9,
+   "manchete": "Enamed 2026: cursos de Medicina com nota baixa caem quase pela metade, mas diminuição no número de alunos avaliados acende alerta",
+   "veiculos": 21,
+   "veiculos_3h": 5,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Podcast analisa postura de Lula no G20 e rumos da relação com Trump",
-   "veiculos": 8,
+   "manchete": "André Janones diz que está conhecendo melhor Marina Ruy Barbosa: 'Conexão'",
+   "veiculos": 10,
    "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Confira o resultado do seu curso de medicina no Enamed 2026",
-   "veiculos": 7,
-   "veiculos_3h": 1,
+   "manchete": "Trump vetoes Epstein bill minutes before midnight deadline",
+   "veiculos": 9,
+   "veiculos_3h": 5,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Cristiano Ronaldo anota duas vezes contra time de Fábio Carille e fica a nove do milésimo gol",
    "veiculos": 7,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "motivo": "fora: esporte (gol)"
   },
   {
-   "manchete": "Latest breaking news available as free video on demand",
+   "manchete": "Podemos negocia comando de empresa pública no Lula 4 além de ministério",
+   "veiculos": 6,
+   "veiculos_3h": 3,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+   "veiculos": 6,
+   "veiculos_3h": 3,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Trump veta projeto sobre Epstein que exige divulgação de mais documentos",
    "veiculos": 6,
    "veiculos_3h": 2,
    "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042",
+   "veiculos": 6,
+   "veiculos_3h": 2,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   }
  ]
 }
