@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-17T15:55:01Z",
- "pauta_quando": "2026-12-17T15:54:59Z",
+ "quando": "2026-12-17T16:05:09Z",
+ "pauta_quando": "2026-12-17T16:05:06Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,23 +8,23 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 18,
-  "falhas_antes": null,
-  "pedidos_hoje": 11
+  "modelo": "gemini-3.5-flash",
+  "avaliados_agora": 9,
+  "falhas_antes": "gemini-3.8-flash: ReadTimeout | gemini-3.5-flash: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 15
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 165,
+ "total_assuntos": 164,
  "novos_3h": 7,
- "esquentaram": 3,
+ "esquentaram": 2,
  "candidatos": [
   {
    "manchete": "Defesa de Anderson Torres pede redução de pena de 24 para 13 anos após decisão do STF sobre Lei da Dosimetria",
    "secoes": [
     "B"
    ],
-   "veiculos": 60,
-   "veiculos_3h": 18,
+   "veiculos": 74,
+   "veiculos_3h": 22,
    "na_pauta_desde": "2026-12-17T14:07:53Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-de-anderson-torres-pede-reducao-de-pena-de-24-para-13-anos-apos-decisao-do-stf-sobre-lei-da-dosimetria.ghtml",
    "editoria": "politica",
@@ -48,8 +48,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 36,
-   "veiculos_3h": 16,
+   "veiculos": 39,
+   "veiculos_3h": 14,
    "na_pauta_desde": "2026-12-17T10:07:00Z",
    "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/dino-devolve-para-julgamento-processo-sobre-moraes-no-master.shtml",
    "editoria": "politica",
@@ -75,8 +75,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 21,
-   "veiculos_3h": 7,
+   "veiculos": 19,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-17T14:07:53Z",
    "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
    "editoria": "economia",
@@ -98,19 +98,17 @@
   {
    "manchete": "Presidente Lula sanciona Projeto de Lei que institucionaliza a Força Nacional do SUS nesta quinta-feira (17/12), em Brasília",
    "secoes": [
-    "A",
     "B"
    ],
-   "veiculos": 10,
-   "veiculos_3h": 9,
+   "veiculos": 13,
+   "veiculos_3h": 12,
    "na_pauta_desde": "2026-12-17T14:07:53Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/17/governo-lula-torna-permanente-a-forca-nacional-do-sus.ghtml",
    "editoria": "politica",
-   "nota": 8,
+   "nota": 6,
    "esquentou": false,
    "lente": [
-    "sus",
-    "demissa"
+    "sus"
    ],
    "ia": {
     "editoria": "saude",
@@ -130,7 +128,7 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 48,
+   "veiculos": 50,
    "veiculos_3h": 7,
    "na_pauta_desde": "2026-12-16T10:07:58Z",
    "link": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html",
@@ -151,55 +149,58 @@
    }
   },
   {
-   "manchete": "Quanto vai custar contribuir para o INSS em 2027?",
+   "manchete": "Argentina vota presupuesto y beneficios para gigantes de la IA impulsados por Milei",
    "secoes": [
-    "B"
+    "B",
+    "C-internacional",
+    "D-america_latina"
    ],
-   "veiculos": 7,
+   "veiculos": 5,
    "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-17T15:54:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG9VSHhMcFRvUzExajBTOE9IS1BGS2tMRGxtdnBHcF9LQ1VfMjFQSlhQNU11N0owTGpiN05fWG9WRnRMdWVzY3p2c19QbnhVVzlSdkZGOTdKeWJueDVxUVhGUkEySlNqMjBZM2N4U3diSVhhY2FzcDBEUHZaejA5aFpxVVBUYmxKcFpV?oc=5",
-   "editoria": "economia",
-   "nota": 5,
+   "na_pauta_desde": "2026-12-17T14:07:53Z",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZkVFSzFSSDY4emFNM201WnFrWWNkczYtUlduTVI2RDRiaVRRTTM3dGFkTjBObGFrbjJVczhmVXpMYUNhT04wb2hmV1BWbFpZZnYwczgtYlRQYm13ZVdxc2lQTnQxZlUyVE4tQ0NVcTNBRWxtQlVPV0NHWjg0bTNSYUJEMzRFbXdpSDNzcmpzNnZCcW5mRUlzYmd4WnVLTXVucVpmcmhBYUZUYzNDMWFXeVFDbV9mNEQ3RldNNEs4ZDFLSmoxeDlUdjV3UjJreG1CbFE?oc=5",
+   "editoria": "america_latina",
+   "nota": 6,
    "esquentou": false,
    "lente": [
-    "inss"
+    "milei"
    ],
    "ia": {
-    "editoria": "economia",
-    "I": 3,
+    "editoria": "america_latina",
+    "I": 2,
     "V": 2,
     "P": 2,
-    "formato": "carrossel",
+    "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Valores de contribuição ao INSS afetam diretamente o bolso do trabalhador.",
-    "soma": 5
+    "motivo": "Governo Milei vota orçamento com benefícios fiscais para grandes empresas de inteligência artificial.",
+    "soma": 4
    }
   },
   {
-   "manchete": "STF valida Lei da Dosimetria, mas diverge sobre alcance a golpistas",
+   "manchete": "Alvo de operação, empresário amigo de Lulinha foi 34 vezes ao Planalto",
    "secoes": [
-    "B"
+    "B",
+    "C-nacional"
    ],
-   "veiculos": 19,
-   "veiculos_3h": 3,
+   "veiculos": 5,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-17T15:54:59Z",
-   "link": "https://jornalggn.com.br/noticia/stf-valida-lei-da-dosimetria-mas-diverge-sobre-alcance-a-golpistas/",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/empresario-citado-em-inquerito-sobre-lulinha-e-alvo-de-operacao-por-suspeita-de-fraudes-no-df.shtml",
    "editoria": "politica",
    "nota": 5,
    "esquentou": false,
    "lente": [],
    "ia": {
-    "editoria": "politica",
-    "I": 3,
+    "editoria": "gerais",
+    "I": 2,
     "V": 2,
     "P": 2,
-    "formato": "carrossel",
+    "formato": "feed",
     "repetido": false,
-    "risco": "",
-    "motivo": "STF valida Lei da Dosimetria com divergência sobre golpistas.",
-    "soma": 5
+    "risco": "Acusação baseada em investigação em andamento.",
+    "motivo": "Operação da PF revela frequentes visitas de empresário investigado ao Palácio do Planalto.",
+    "soma": 4
    }
   },
   {
@@ -230,12 +231,12 @@
    }
   },
   {
-   "manchete": "Dengue y El Niño: ¿está América Latina preparada para una nueva epidemia?",
+   "manchete": "El Niño e mudanças climáticas favorecem avanço da dengue na América Latina",
    "secoes": [
     "B",
     "D-america_latina"
    ],
-   "veiculos": 8,
+   "veiculos": 9,
    "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-16T21:07:28Z",
    "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/o-que-o-el-nino-tem-a-ver-com-o-avanco-da-dengue-pela-america-latina.shtml",
@@ -251,37 +252,7 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Alerta sobre dengue e impacto climático na América Latina.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Argentina vota orçamento e benefícios para gigantes da IA impulsionados por Milei",
-   "secoes": [
-    "B",
-    "C-internacional",
-    "D-america_latina"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-17T14:07:53Z",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1V5NHV4MzA0Y2doa3Y0WDZUdG9ydDJCalBfdXB2d0V2Qmp4VlV3d05ncG03eXVIUER3MlZobXAwY1JwRlRKVVNUVHZ2S21HT3pJbXh4TUV6OVNYdWQ5T3FzLXd3a2NqanQ2ZEhzOTdCa3NuRmJhc202eEdhaWljNndnYVMxajVUcWtBVjhzcjltMG1xYVNzX1JUdEh4Y19RQ2VQNTRudzQtY19kMjh0YVRueDZQQWYzTjZPVG9nVnhDYWsycXlTcmp0V0k4ZkdIWGJCX21WeTlQcEV1aWc?oc=5",
-   "editoria": "america_latina",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "milei",
-    "orcamento"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Orçamento e incentivos a gigantes da IA na Argentina de Milei.",
+    "motivo": "Mudanças climáticas aceleram a proliferação da dengue e impactam a saúde na América Latina.",
     "soma": 4
    }
   },
@@ -291,8 +262,8 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 6,
-   "veiculos_3h": 3,
+   "veiculos": 7,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-17T12:07:32Z",
    "link": "https://www.rfi.fr/br/am%C3%A9ricas/20261217-rev%C3%A9s-para-milei-senado-argentino-adia-debate-sobre-acordo-com-os-eua-por-falta-de-votos",
    "editoria": "america_latina",
@@ -314,46 +285,19 @@
    }
   },
   {
-   "manchete": "Em três anos de Milei, Argentina entra em recessão, perde quase 500 mil empregos e vê pobreza avançar",
+   "manchete": "Congresso tenta votar Orçamento de 2027 e tem 36 vetos presidenciais na pauta desta quinta",
    "secoes": [
-    "D-america_latina"
+    "B"
    ],
-   "veiculos": 14,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-16T16:08:07Z",
-   "link": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo?at_medium=RSS&at_campaign=rss",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": true,
-   "lente": [
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Balanço socioeconômico negativo de três anos de governo Milei.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "15 partidos fecham apoio à reeleição de Motta e isolam bolsonaristas",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 8,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-16T14:09:52Z",
-   "link": "https://vermelho.org.br/2026/12/16/hugo-motta-garante-apoio-de-15-partidos-para-seguir-no-comando-da-camara/?utm_source=rss&utm_medium=rss&utm_campaign=hugo-motta-garante-apoio-de-15-partidos-para-seguir-no-comando-da-camara",
+   "veiculos": 11,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-17T08:36:42Z",
+   "link": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira",
    "editoria": "politica",
    "nota": 6,
    "esquentou": false,
    "lente": [
-    "bolsonar"
+    "orcamento"
    ],
    "ia": {
     "editoria": "politica",
@@ -363,7 +307,35 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Câmara aprova formação de bancada cristã com poder legislativo.",
+    "motivo": "Congresso pauta votação do Orçamento de 2027 e análise de 36 vetos presidenciais.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Câmara aprova criação de bancada cristã com direito a voz e voto no Colégio de Líderes",
+   "secoes": [
+    "A",
+    "B"
+   ],
+   "veiculos": 6,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-17T16:05:06Z",
+   "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/camara-aprova-criacao-de-bancada-crista-com-direito-a-voz-e-voto-no-colegio-de-lideres.htm",
+   "editoria": "politica",
+   "nota": 7,
+   "esquentou": false,
+   "lente": [
+    "direito"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Criação de bancada cristã com direito a voto no Colégio de Líderes da Câmara.",
     "soma": 4
    }
   },
@@ -372,10 +344,10 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 18,
-   "veiculos_3h": 10,
+   "veiculos": 20,
+   "veiculos_3h": 11,
    "na_pauta_desde": "2026-12-17T07:47:34Z",
-   "link": "https://www.diariodocentrodomundo.com.br/tanure-vorcaro-mensagens-sociedade-banco-master/",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY1hmRUl4dmRPN2FpYjZNZVMyVHdPdmxGOUd0WVBobXJaVnc3V09KRGZTQ0RUblFYaUstZ0hBTGsybF8wN05YRUt6ZVVzd3A3WjYySmI3QzUxV1JZYV9PWm8tR2FBQV83Z1BSc3pmUmV2RXZDWWhDU0FvcWU0emhEZG8yN0dKWXIwYTBuNmM5aWN6RldwWWplLXlsM2hCdThpeGVReTZOd3RBWUhjalJnbEMyaE8tY09MVTBUVlBTYnVlSV9DR3JwYlEtY0YtSnZyMlNBOTVfcjR1eERYVGNPdU5ZTjPSAfMBQVVfeXFMUDVvYTJDNWp5VTg2VEZCWEV2OGRqeWt0em1kSGhhRWs4SlZrX0lIMV84ckpsOVc2c1lyQUFpZXFyc1hLcG9FS3FrRUxXZ3kyenNTeDY3WWpjdnBKbEpHUkFrSnBFN0F6cmhqcnJLWngzM05KNENDcWozZHZnQk9mYXVGVnhXRS1UcXJSeEFfTWZZQThyNU9YZFUwZ3pESGJ1R1RnLURfT1IyX2lMSlhtd0kzakF6aTVwMmItcWttNzNmWGt2aHU3bm96UG1GZnBYbVZPUWVSbHEwUHJ6ajlDT0hKWHZSR1pudEcxZG5KNW5MWWNr?oc=5",
    "editoria": "politica",
    "nota": 7,
    "esquentou": true,
@@ -396,43 +368,14 @@
    }
   },
   {
-   "manchete": "Orçamento 2027: Relator apresenta parecer com R$ 68,9 bilhões em emendas parlamentares",
-   "secoes": [
-    "B",
-    "C-nacional"
-   ],
-   "veiculos": 11,
-   "veiculos_3h": 10,
-   "na_pauta_desde": "2026-12-17T08:36:42Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml",
-   "editoria": "politica",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "orcamento"
-   ],
-   "outras_manchetes": 1,
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Valor bilionário de emendas parlamentares no Orçamento.",
-    "soma": 4
-   }
-  },
-  {
    "manchete": "Câmara aprova reajuste para servidores da Casa e da Defensoria Pública da União",
    "secoes": [
     "B"
    ],
-   "veiculos": 17,
-   "veiculos_3h": 6,
+   "veiculos": 20,
+   "veiculos_3h": 8,
    "na_pauta_desde": "2026-12-16T12:10:10Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-concede-reajustes-a-servidores-da-camara-tcu-e-defensoria-publica-da-uniao.shtml",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-define-integrantes-da-comissao-representativa-do-congresso",
    "editoria": "politica",
    "nota": 5,
    "esquentou": false,
@@ -485,8 +428,8 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 11,
-   "veiculos_3h": 4,
+   "veiculos": 12,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-16T16:08:07Z",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeHBaZXlxNDZXSXVkQzI1X0dsZ2R2bFdOSENvWUIwN3luT1FLcUtDZjFLNmViZ2F1MWptYXdkaEtMR1RLdlluSXQ0VFYxVE5JM1M1ZUE4RnpmX2tyeGdZWXhZU0tzd1VCM28wTUhjNXE2VlBObGo0NHhKOXhyVnpsVmFWeUEyUHdxdVBtMU9aMjdsUlNWVDdsaHdoLUx6d0FrSERmS0I1cG05VWhGbWhIU0JEaHVTeDRtUVM4dXAwbkZqa0VDZUlzNmdqUQ?oc=5",
    "editoria": "america_latina",
@@ -502,6 +445,36 @@
     "repetido": false,
     "risco": "",
     "motivo": "Acordo de cooperação internacional entre Brasil, México e Canadá.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Relator do Orçamento exclui R$ 79,4 milhões em emendas de Flávio Bolsonaro",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-17T15:54:59Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbXNwOHNVekpmRW1qWEpFNk82QVduUk55elE4V255SFlQQ3JGaDlMcGZacHNHMF9odEpYMGFZRVNLYzFtXzhENHp1QWNfVFZ3VTJWRUFMV2R0enNDZ25jbmYtcDFOVUhGVUpxNlFYNjdZR0ItRUlTVWxycnVFaHpaYzNmZ0hhVHVPdFdIbzhsNjZfVVpDbkJxNHB2NDBweHlsWjVZTGE5Zm9KZw?oc=5",
+   "editoria": "politica",
+   "nota": 7,
+   "esquentou": false,
+   "lente": [
+    "bolsonar",
+    "flavio",
+    "orcamento"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Corte de emendas parlamentares de figura política específica.",
     "soma": 4
    }
   },
@@ -533,32 +506,57 @@
    }
   },
   {
-   "manchete": "Relator do Orçamento exclui R$ 79,4 milhões em emendas de Flávio Bolsonaro",
+   "manchete": "Fundo Amazônia destinará R$ 53 milhões contra desmatamento e incêndios",
    "secoes": [
-    "B",
-    "C-nacional"
+    "D-america_latina"
    ],
-   "veiculos": 4,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-17T15:54:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbXNwOHNVekpmRW1qWEpFNk82QVduUk55elE4V255SFlQQ3JGaDlMcGZacHNHMF9odEpYMGFZRVNLYzFtXzhENHp1QWNfVFZ3VTJWRUFMV2R0enNDZ25jbmYtcDFOVUhGVUpxNlFYNjdZR0ItRUlTVWxycnVFaHpaYzNmZ0hhVHVPdFdIbzhsNjZfVVpDbkJxNHB2NDBweHlsWjVZTGE5Zm9KZw?oc=5",
-   "editoria": "politica",
-   "nota": 6,
+   "veiculos": 16,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-17T01:28:18Z",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTGgxXzV1RXdVNUg5X25Dc0oxbXJpbVFKOW5vNEt6ODhVemJKSEdWbmE4YXcwc2VhWU9OR1VHcTlJTG02OHdBQ3J1WFJQX3J1ZUlqZzVIWGZQT0JRVF9PcUwxdFNWLTdPeTRSeVlMTjhyQXFiTTIyeXo5ejZzRlRzUDBxSHhkWVhRNmFuM1JlZGNhWlZldXVDbUVISjQxTUkzekpYV0xOV0RrOHFKQ3F0S08yczdua0xPdVhqeDBwNG1zOEdCZ041NnpvY09mVU9DTUYxaURCMnR1UmhNOW9MU2w2cGlPck0?oc=5",
+   "editoria": "america_latina",
+   "nota": 7,
    "esquentou": false,
    "lente": [
-    "bolsonar",
-    "flavio",
-    "orcamento"
+    "desmatamento",
+    "incendio"
    ],
    "ia": {
-    "editoria": "politica",
+    "editoria": "gerais",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Corte de emendas parlamentares de figura política específica.",
+    "motivo": "Recursos para o Fundo Amazônia contra desmatamento e incêndios.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Mpox: São Paulo confirma segunda morte pela doença",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 10,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-16T18:07:23Z",
+   "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/estado-de-sao-paulo-confirma-segunda-morte-por-mpox-em-2026.shtml",
+   "editoria": "eleicoes",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "bolsonar"
+   ],
+   "ia": {
+    "editoria": "eleicoes",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Contas de campanha de deputado bolsonarista reprovadas pelo TRE.",
     "soma": 4
    }
   }
@@ -566,8 +564,8 @@
  "rebaixados": [
   {
    "manchete": "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
-   "veiculos": 26,
-   "veiculos_3h": 10,
+   "veiculos": 23,
+   "veiculos_3h": 9,
    "na_pauta_desde": "2026-12-16T10:07:58Z",
    "esquentou": false,
    "ia": {
@@ -580,6 +578,42 @@
     "risco": "",
     "motivo": "Mudança em receitas médicas do SUS gera curiosidade e debate.",
     "soma": 3
+   }
+  },
+  {
+   "manchete": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims",
+   "veiculos": 6,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-17T07:47:34Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Desdobramento judicial nos EUA sobre imunidade diplomática de Nicolás Maduro.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Carlos Borges participa do 39º Encontro Estadual do MST na Bahia",
+   "veiculos": 5,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-16T23:07:13Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "roca",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Encontro estadual do MST na Bahia tem relevância pontual e baixo apelo geral.",
+    "soma": 2
    }
   },
   {
@@ -602,7 +636,7 @@
   },
   {
    "manchete": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
-   "veiculos": 6,
+   "veiculos": 7,
    "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-17T12:07:32Z",
    "esquentou": true,
@@ -619,21 +653,39 @@
    }
   },
   {
-   "manchete": "Governo federal lança plataforma para orientar trabalhadores sobre fim da escala 6x1",
-   "veiculos": 29,
-   "veiculos_3h": 9,
+   "manchete": "Regras e transição: como vai funcionar o fim da escala 6 por 1",
+   "veiculos": 33,
+   "veiculos_3h": 11,
    "na_pauta_desde": "2026-12-16T14:09:52Z",
    "esquentou": false,
    "ia": {
-    "editoria": "gerais",
+    "editoria": "economia",
     "I": 3,
     "V": 3,
     "P": 2,
     "formato": "reels",
     "repetido": true,
     "risco": "",
-    "motivo": "Fim da escala 6x1 já foi amplamente abordado nos posts anteriores.",
+    "motivo": "Assunto já publicado sobre o início da vigência do fim da escala 6x1.",
     "soma": 6
+   }
+  },
+  {
+   "manchete": "Orçamento 2027: Relator apresenta parecer com R$ 68,9 bilhões em emendas parlamentares",
+   "veiculos": 12,
+   "veiculos_3h": 10,
+   "na_pauta_desde": "2026-12-17T08:36:42Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": true,
+    "risco": "",
+    "motivo": "Tema já abordado no post sobre o parecer do Orçamento e valor recorde de emendas.",
+    "soma": 4
    }
   }
  ],
@@ -643,7 +695,7 @@
    "secoes": [
     "A"
    ],
-   "veiculos": 2,
+   "veiculos": 3,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-17T15:54:59Z",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-decide-votar-mudanca-no-simples-e-governo-lula-cobra-compensacao-por-perda-de-receita.shtml",
@@ -660,15 +712,14 @@
   {
    "manchete": "Em dia de alagamentos, Câmara de SP aprova uso obrigatório de gravata",
    "secoes": [
-    "A",
-    "B"
+    "A"
    ],
-   "veiculos": 6,
-   "veiculos_3h": 3,
+   "veiculos": 5,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-17T14:07:53Z",
    "link": "https://www.congressoemfoco.com.br/noticia/132556/em-dia-de-alagamentos-camara-de-sp-aprova-uso-obrigatorio-de-gravata",
    "editoria": "politica",
-   "nota": 5,
+   "nota": 4,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-17T13:45:43Z",
@@ -678,16 +729,17 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "15 partidos fecham apoio à reeleição de Motta e isolam bolsonaristas",
+   "manchete": "Câmara aprova criação de bancada cristã com direito a voz e voto no Colégio de Líderes",
    "secoes": [
-    "A"
+    "A",
+    "B"
    ],
-   "veiculos": 8,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-16T14:09:52Z",
-   "link": "https://vermelho.org.br/2026/12/16/hugo-motta-garante-apoio-de-15-partidos-para-seguir-no-comando-da-camara/?utm_source=rss&utm_medium=rss&utm_campaign=hugo-motta-garante-apoio-de-15-partidos-para-seguir-no-comando-da-camara",
+   "veiculos": 6,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-17T16:05:06Z",
+   "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/camara-aprova-criacao-de-bancada-crista-com-direito-a-voz-e-voto-no-colegio-de-lideres.htm",
    "editoria": "politica",
-   "nota": 6,
+   "nota": 7,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-17T11:36:27Z",
@@ -739,7 +791,7 @@
    "secoes": [
     "A"
    ],
-   "veiculos": 5,
+   "veiculos": 6,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-16T14:09:52Z",
    "link": "https://www.gazetadopovo.com.br/republica/julgamento-de-deltan-o-que-esperar-de-decisao-no-tse/",
@@ -758,7 +810,7 @@
    "secoes": [
     "A"
    ],
-   "veiculos": 11,
+   "veiculos": 10,
    "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-16T18:07:23Z",
    "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/estado-de-sao-paulo-confirma-segunda-morte-por-mpox-em-2026.shtml",
@@ -889,17 +941,16 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "Presidente Lula sanciona Projeto de Lei que institucionaliza a Força Nacional do SUS nesta quinta-feira (17/12), em Brasília",
+   "manchete": "SBT demite Fabiano Wicher, diretor do Programa Silvio Santos",
    "secoes": [
-    "A",
-    "B"
+    "A"
    ],
-   "veiculos": 10,
-   "veiculos_3h": 9,
-   "na_pauta_desde": "2026-12-17T14:07:53Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/governo-lula-torna-permanente-a-forca-nacional-do-sus.ghtml",
-   "editoria": "politica",
-   "nota": 8,
+   "veiculos": 4,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-16T18:07:23Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNXl2QmRpWGlpeGtENmx5dEprQ0lRVGVucDVSRVdVdG13d3FsYWdOdERPblB4V1N3YUZjVmJLM1JGaUdtb2pYcFBqWjRVR2F2aGpnRFN1TWc1d00xN0djUXBYT0R4ZmhFZ1J5VEtJeVo3YXd3WWRkMFJDTGNPMjBFcnZ4cEoxcnZYZzFVTVJ3elIyN0EwUWVON1prdHdjaENvQXh0LWUxTjF4SV8tR1QtdjJDRXRDTTJEcXB2bdIBwgFBVV95cUxOQmJpR1ZyREMyZnR4YUxkenJqMHZDeVM1OU15YUxrS2RxcVFCVlJMRG9pMHcwcTVxMjc2OXBkNlhyMkZOVTBmaWJLTzhJZjI4MGVpdXFyanRWbUV2U0hLemlQUk9Fc3VaMEM4a3lNWnhSVzBleGNsbzRZYUZaZERfMmVXcEpXR0lTQVJnZlpPbXFpQ25WbG1iS2wydFducHdvREZKdHNTS3o3TkU5UWFBSEVPRS1idXpGTlEwWHpqd3ByZw?oc=5",
+   "editoria": "economia",
+   "nota": 5,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-17T12:45:26Z",
@@ -1086,11 +1137,11 @@
     "A"
    ],
    "veiculos": 5,
-   "veiculos_3h": 3,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-17T14:07:53Z",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQTVVOHZ0NkhxeTJWWWF2Y2Y2a0pyMzZVV0trVjNtRnFqX1pETkY3Y2YzckhsVXpyeVZ3QzdoWUsyZDkwSjJfNldHSHBkYy1ZZ1Y3UWJMUTYwaHFUc3hsWlA3bjZlSmM2ZUJVOV81Tk1tWTVYcWNuRHotTERTWnZDcWdoVUZ1UmplWnI0?oc=5",
    "editoria": "gerais",
-   "nota": 5,
+   "nota": 4,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-17T12:00:08Z",
@@ -1119,16 +1170,16 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "Los industriales prevén que el crecimiento de Brasil en 2027 será el menor en siete años",
+   "manchete": null,
    "secoes": [
     "A"
    ],
-   "veiculos": 2,
+   "veiculos": 0,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-17T14:07:53Z",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcENpczhEOE90RTY5NHlvemx1a25HRWlLclhsVjZOTWY3emtvZTJhMll6cXhMNGFqSlhJWHh0WEMtUnUyNXJ6NjhZd0diOUNScXFDdFc1di1DdEhGSHhxMVNaN0ZuSkVEUzRrRWJMaEE5UkM3bXlIWExYWEk1d3F6SVlZMU9kY21qODVNbVVhNTF6Z0Rxa256VEMxdFJNc09Wamh3Y1hMamdHMmhTdXc0V21USUxoQ0RvZ1pyQW4zLU1pcUM4Z25VeHFrVXZGc2xLMFJCcWhtU0VLY3QwYUhmcdIB-wFBVV95cUxPVmtDeldLZVJtMGI3d3hNM3lMZlZqc2VodXZtTXdMSGt1YWdkdVFRZnJ4eFBFOTdFTTlycmZxVGpULXZRaXBpWXRTRm8xWm1FaFdLd3FLNjZ5ZXdLdENTLTZxN2E2bDdwY3RoanlySmRtNXFweEVyeFJHOS1sU2NUZEg1ZGc3d2RRaDNSVkVXanJmVGt1OFV0QmtZXzljdnV3bWZqZHNmREJSc2pDTWI1akhWMGdnWXM0dWtzQTd1dWRUZkx1YUJ3ZDNPM2RrcUp3OThaYWpjbE9UMHl2cTMwaWo1VVZLQ3ZqV0tOWFFpUGZIejdOWXFEV19fNA?oc=5",
+   "na_pauta_desde": null,
+   "link": null,
    "editoria": "gerais",
-   "nota": 2,
+   "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-17T10:00:05Z",
@@ -1138,17 +1189,17 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "Governo federal lança plataforma para orientar trabalhadores sobre fim da escala 6x1",
+   "manchete": "Regras e transição: como vai funcionar o fim da escala 6 por 1",
    "secoes": [
     "A",
     "B"
    ],
-   "veiculos": 29,
-   "veiculos_3h": 9,
+   "veiculos": 33,
+   "veiculos_3h": 11,
    "na_pauta_desde": "2026-12-16T14:09:52Z",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
+   "link": "https://www.nexojornal.com.br/grafico/2026/12/16/fim-da-escala-6x1-regras-transicao-jornada",
    "editoria": "economia",
-   "nota": 8,
+   "nota": 6,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-17T13:14:13Z",
@@ -1199,51 +1250,51 @@
  "descartados_mais_quentes": [
   {
    "manchete": "Canetada de Dino barra Deltan Dallagnol",
-   "veiculos": 74,
-   "veiculos_3h": 23,
+   "veiculos": 73,
+   "veiculos_3h": 29,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Enamed 2026: DF tem três cursos de medicina com nota máxima. Confira",
+   "veiculos": 50,
+   "veiculos_3h": 18,
    "motivo": "sem editoria"
   },
   {
    "manchete": "André Janones diz que está conhecendo melhor Marina Ruy Barbosa: 'Conexão'",
-   "veiculos": 46,
+   "veiculos": 43,
    "veiculos_3h": 17,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Trump veta projeto que obrigaria divulgação de mais arquivos sobre Epstein",
-   "veiculos": 32,
-   "veiculos_3h": 9,
+   "veiculos": 29,
+   "veiculos_3h": 7,
    "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Lula critica Trump por acolher família Bolsonaro e não reconhecer eleições",
-   "veiculos": 23,
-   "veiculos_3h": 4,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Athletico-PR conhece caminho na fase preliminar para alcançar grupos da Libertadores",
-   "veiculos": 15,
-   "veiculos_3h": 10,
-   "motivo": "fora: esporte (libertadores)"
-  },
-  {
-   "manchete": "Sob governo Eisenkot, Israel aprova 3.000 novas moradias em assentamentos ilegais na Cisjordânia",
-   "veiculos": 15,
-   "veiculos_3h": 6,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
    "manchete": "FirstFT: Trump vetoes bill to release more Epstein files",
-   "veiculos": 13,
-   "veiculos_3h": 4,
+   "veiculos": 15,
+   "veiculos_3h": 7,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Procuradoria Europeia faz buscas na sede do partido de extrema direita espanhol Vox por suspeita de desvio de recursos",
-   "veiculos": 11,
+   "veiculos": 12,
    "veiculos_3h": 3,
    "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Nota baixa no Enamed vai obrigar 17 cursos de medicina a reduzir o número de vagas",
+   "veiculos": 10,
+   "veiculos_3h": 4,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Sorteio da Pré-Libertadores define caminho de Santos e Athletico-PR; veja horário e onde assistir",
+   "veiculos": 9,
+   "veiculos_3h": 7,
+   "motivo": "fora: esporte (libertadores)"
   },
   {
    "manchete": "Vice-presidente das Filipinas sofre impeachment e perde cargo",
@@ -1252,10 +1303,10 @@
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Nota baixa no Enamed vai obrigar 17 cursos de medicina a reduzir o número de vagas",
-   "veiculos": 9,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
+   "manchete": "Premiê do Reino Unido propõe fechar Câmara dos Lordes e trocar por Senado",
+   "veiculos": 8,
+   "veiculos_3h": 7,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   }
  ]
 }
