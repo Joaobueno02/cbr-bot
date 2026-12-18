@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-18T05:56:58Z",
- "pauta_quando": "2026-12-18T05:56:56Z",
+ "quando": "2026-12-18T06:46:20Z",
+ "pauta_quando": "2026-12-18T06:46:19Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,22 +9,22 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 21,
-  "falhas_antes": null,
-  "pedidos_hoje": 3
+  "avaliados_agora": 11,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 5
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 141,
- "novos_3h": 9,
- "esquentaram": 4,
+ "total_assuntos": 145,
+ "novos_3h": 10,
+ "esquentaram": 3,
  "candidatos": [
   {
    "manchete": "Orçamento 2027: Relator apresenta parecer com R$ 68,9 bilhões em emendas parlamentares",
    "secoes": [
     "B"
    ],
-   "veiculos": 57,
-   "veiculos_3h": 16,
+   "veiculos": 53,
+   "veiculos_3h": 8,
    "na_pauta_desde": "2026-12-17T08:36:42Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml",
    "editoria": "politica",
@@ -50,12 +50,12 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 5,
-   "veiculos_3h": 3,
+   "veiculos": 6,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-18T05:56:56Z",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNkhxRnRHd2VaUUl2a1ZHS0FIeVhoaHpFQUk5aENLSnd1WXh4NlVBZ291X0tneXZHUzlrTUN1bEdZMTBKVnV6Nkc2T2lvbFRVZ0JiM1hBQkpRYnZ2YnFmR01xWkRGRFkyZUVBVXFVd28tNVlhLVB2U1F5UHhoSExFMjZTUEF4dnE0TmxmVlo3bmxRTWJTSHJzWUJZNmkyZDBNLTZGNk9SemxEall6MThsWkNEdUNuY1B0UUx4a0l0UDJxUHpXMkd3WklFNUpLZlhhTk95cG1UQ05XS0l0dnhFUmJDYTZlb1pGNjhBVlZwTTR1cld5b1hpQw?oc=5",
    "editoria": "politica",
-   "nota": 8,
+   "nota": 7,
    "esquentou": false,
    "lente": [
     "vorcaro",
@@ -76,31 +76,86 @@
    }
   },
   {
-   "manchete": "Terceirização Terceirizada \"Soluções\" deixa trabalhadores da UFPE sem salário, 13º, férias e rescisão",
+   "manchete": "Com parecer do senador Izalci Lucas (PL-DF), Senado aprova reajuste para servidores da Câmara",
    "secoes": [
-    "C-nacional"
+    "B"
    ],
-   "veiculos": 1,
+   "veiculos": 20,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-18T05:56:56Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTGNoeXprcGt5TTJ1akpBT1J4SlByR3E5dW9DOFlDdERnTWlqV1VwQ0VPYk5ENTdMVmd3TUZLbTBBLUZoUmR0bVNoQ0lvV1J1QVpBRHc3aDVielMyeThnR0dQUU10MTI3cW5ZTlFlT25sQl81MWZaTHRCNWVpLWdEX2RSUUY3emhmZmZ5ZmZMUWJQaDdtcUVXYXlOSHFIcFAyTXRQdTBpZjY4WHh2ZWluZGZNazdoVjBv?oc=5",
-   "editoria": "economia",
-   "nota": 4,
+   "na_pauta_desde": "2026-12-17T20:39:15Z",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-concede-reajustes-a-servidores-da-camara-tcu-e-defensoria-publica-da-uniao.shtml",
+   "editoria": "politica",
+   "nota": 7,
    "esquentou": false,
    "lente": [
-    "trabalhador",
-    "salario"
+    "pl",
+    "reajuste"
    ],
    "ia": {
     "editoria": "politica",
+    "I": 3,
+    "V": 3,
+    "P": 3,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Reajuste para servidores da Câmara gera forte indignação popular.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Milei faz alusão a Lula e critica brasileiro: 'Precisamos remover do continente'",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-17T23:56:14Z",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY2pyQ0QyaVdqZFhwejZVOEpja3RldC0zR2U5ZHhWSTJ3TFQ1N3NsUm9DdEUwY0N0UHdaWkwzRHdBaHZEQ1k4V1ZaSmh4bVB0ZEthN2NHVGRhV1lWdms3aGpJajJSOFBZcDZuaURYLXgwcFo5d1Rsa3hTWjByVXJsc2RPTFVYSjBwN0hTWnZCUXZDeFpDd1c0U0RVRXZuR1pGc3pvSktVWUpJNFUxS21ZMHZKLUlhUUxhMjVFbEV2cXQ1ajh2N0pGWVFlNHlMNXM?oc=5",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "milei"
+   ],
+   "ia": {
+    "editoria": "america_latina",
     "I": 3,
     "V": 3,
     "P": 2,
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Calote em terceirizados afeta direitos básicos de trabalhadores da UFPE.",
+    "motivo": "Ataque direto de Milei a Lula rende alto engajamento.",
     "soma": 6
+   }
+  },
+  {
+   "manchete": "Fux, Mendonça e Kássio do Vorcaro municiam combate da extrema-direita ao judiciário",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-18T05:56:56Z",
+   "link": "https://www.brasil247.com/blog/fux-mendonca-e-kassio-do-vorcaro-municiam-combate-da-extrema-direita-ao-judiciario/",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "extrema direita",
+    "vorcaro"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 3,
+    "V": 2,
+    "P": 3,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Críticas a ministros do STF alimentam o debate sobre o judiciário.",
+    "soma": 5
    }
   },
   {
@@ -109,8 +164,8 @@
     "B",
     "C-nacional"
    ],
-   "veiculos": 11,
-   "veiculos_3h": 2,
+   "veiculos": 10,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-18T05:56:56Z",
    "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-preso.ghtm",
    "editoria": "politica",
@@ -134,27 +189,29 @@
    }
   },
   {
-   "manchete": "OMC volta a discutir pedido do Brasil contra tarifaço dos EUA",
+   "manchete": "Satélites identificam incêndios escondidos na Amazônia brasileira",
    "secoes": [
     "B"
    ],
-   "veiculos": 30,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-17T15:54:59Z",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/17/omc-tarifas-eua-brasil.ghtml",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": true,
-   "lente": [],
+   "veiculos": 3,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-18T02:06:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0FPODV1WnVpNWVBTC12RlRiVUQxRldfbGF6R3BDMnBiaU4yVTc4Y0JPWlhJMXN5WXM4eEZuR0hsQW1SU0R1b3F5NndjNGNOV1lsU0dTUzI4ZDRiMEhRSDdaU3VJWG1RQWpBV3E0b1JicFpoN1dSU0lrMkF5dUtORGdzdV82djZqdVRLLTUwT2RlNnZ1eTY4cGNlMXAyUnlVbktOS0ZTNjI?oc=5",
+   "editoria": "gerais",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "incendio"
+   ],
    "ia": {
-    "editoria": "economia",
+    "editoria": "gerais",
     "I": 3,
     "V": 2,
     "P": 2,
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "OMC discute medidas contra tarifaços comerciais impostos pelos EUA.",
+    "motivo": "Incêndios ocultos na Amazônia afetam o meio ambiente nacional.",
     "soma": 5
    }
   },
@@ -163,7 +220,7 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 28,
+   "veiculos": 29,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-17T23:56:14Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
@@ -184,28 +241,30 @@
    }
   },
   {
-   "manchete": "Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candidatos rumbo a 2027",
+   "manchete": "Maduro y Flores comparecen ante nueva jueza en corte de EE. UU.",
    "secoes": [
     "B",
     "D-america_latina"
    ],
-   "veiculos": 30,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-17T23:56:14Z",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTlhJa3NwZV9hNVlvODY0MUxYTkpZQXNLcGdOLTdVZWsxRndidEVGOHJnMGExYlZueWZobkstanVrZUtsd3pRb0ZBSm5yMVBsbmZPQWtxYm91by14ZEpMR2RwVTh2NndlMXVUbjNDVl96WVNfbTJzWGtMaDR1LUVLWG1iVkRGU081ZVBKdW9fYjB5S09uclg3M2F1WTVWamlmZkR2YmlvajY3SFhuejl0OEllQ3pYcHBNa1hjZEtvbW5qNV9zNTVZcHpfQ0JUTl8zUVlxVVh5Y3FWRUxa?oc=5",
+   "veiculos": 10,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-17T07:47:34Z",
+   "link": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
    "editoria": "america_latina",
    "nota": 5,
    "esquentou": false,
-   "lente": [],
+   "lente": [
+    "corte"
+   ],
    "ia": {
     "editoria": "america_latina",
     "I": 2,
     "V": 2,
     "P": 2,
-    "formato": "feed",
+    "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Reforma eleitoral na Argentina altera regras para as eleições de 2027.",
+    "motivo": "Julgamento de Maduro nos EUA atrai interesse internacional.",
     "soma": 4
    }
   },
@@ -214,7 +273,7 @@
    "secoes": [
     "D-america_latina"
    ],
-   "veiculos": 9,
+   "veiculos": 8,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-17T07:47:34Z",
    "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
@@ -235,12 +294,41 @@
    }
   },
   {
+   "manchete": "Daniel Vorcaro diz ser credor do BRB e aciona o STF sobre dívida",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-18T05:56:56Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGVPSVdJcmlNRVVTS0NRNF94SlRrZDFBM1RVUlJQbV81MFplSjBhcUpoeTVZZm9IVnV6UnJPbjVzU1lFNnM4cWJwWktUR1lUd3hoc3NtMm9BUGU2SWNhUXBub1lhT2tRQlE4eUJUY3BWOUVaLWpGNzFqeVR3cVpBVFZqQWRMQmZIdjNFZG9FMU4tMW8tbmE5MGdzLWxJVnM?oc=5",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "vorcaro"
+   ],
+   "outras_manchetes": 1,
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Envolve figuras ligadas a escândalos financeiros recentes.",
+    "soma": 4
+   }
+  },
+  {
    "manchete": "Márcio Elias Rosa vai comandar Ministério da Defesa a partir de janeiro, diz Planalto",
    "secoes": [
     "B"
    ],
-   "veiculos": 96,
-   "veiculos_3h": 7,
+   "veiculos": 70,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-17T14:07:53Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-rosa-como-ministro-da-defesa.ghtml",
    "editoria": "politica",
@@ -260,42 +348,38 @@
    }
   },
   {
-   "manchete": "Lula choca con Trump en cumbre del G20 desaira acuerdo",
+   "manchete": "Michelle declara apoio a Rogério Marinho para a presidência do Senado",
    "secoes": [
-    "B",
-    "D-america_latina"
+    "D-famosos"
    ],
-   "veiculos": 13,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T23:56:14Z",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVjl1VXhKa1B5M3JVdmFSZ3E3RGI0ZGFNTjFhdXV1WWN5V1JoeG0wWGR2TUthRmxWUS1sTnhQd192bUw5UTdYN05qX3pxZkVBdUpnMllMdko2eEtIdmFtVGwzTVBwUGpXb3VsTHNyQm9CUE5DSU1HUlhnVTR5ZEZTeEp2OFA1Q2Z6UWlVbFVtckswelM5X0HSAZsBQVVfeXFMTnFKMjgwTnJ4XzJSeFdsWkVPeUk4X3ZMNmJuSU1yc3dJdTBlNmZBYVFZRTgwZ1RYTkl6VnhRMUFGWGtDQVROcDFoTU1HQy1QME0yNnRDbzJicWtuMC1kT29mU1I4SEdOcHRmRkRFZDZYS3BXRHF3WkdXaVpRSDVhUktpSnJmUjdKMi1iN1BJUVZwMkFIdzZDVGdja3M?oc=5",
-   "editoria": "america_latina",
+   "veiculos": 46,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-17T22:09:12Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/michelle-bolsonaro-declara-apoio-a-marinho-para-a-presidencia-do-senado.shtml",
+   "editoria": "eleicoes",
    "nota": 5,
    "esquentou": false,
-   "lente": [
-    "trump"
-   ],
+   "lente": [],
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "politica",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Lula bate de frente com Trump em cúpula do G20.",
+    "motivo": "Disputa pelo Senado envolve forças da extrema-direita.",
     "soma": 4
    }
   },
   {
    "manchete": "Jerônimo Rodrigues participa de encontro e feira do MST em Salvador e exalta contribuições do movimento",
    "secoes": [
-    "B",
-    "D-terra"
+    "B"
    ],
-   "veiculos": 8,
+   "veiculos": 7,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-16T23:07:13Z",
+   "na_pauta_desde": "2026-12-18T06:46:19Z",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMmlhSjE5TnJpb3lELWFFa25pUlRZOTEyTHBZcEd4TEZaN3FIS21RTkF1dkhzMkhtSktiUW1VNTRocUpDOVpLdGY5NWd6UVA2S2VYNXktTVlIZ3YyNjNycnJOeVZKbXczM2hQZFZsUlJNUHRKUksxbThDbXJBT3UxUkdYeVR0TkFrQTBJQURkamM1bWtGNlVFZDlEbWZJeGdGZ0FxcXBVcm1FemZ2RVNVSTc1UXdwRWV0YW5FXzhMZWg1UE81eUZPMng4cHYzbk9U?oc=5",
    "editoria": "roca",
    "nota": 5,
@@ -316,52 +400,49 @@
    }
   },
   {
-   "manchete": "Governo Lula amplia acesso à casa própria com juros menores e novos tetos no Minha Casa, Minha Vida",
+   "manchete": "Flávio Bolsonaro questiona impactos econômicos da escala 5×2 e cita risco de desemprego. Veja vídeo",
    "secoes": [
     "B"
    ],
    "veiculos": 6,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-18T05:56:56Z",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTFFEX2dNbUFPbUdub1podlJpdEpNY2lScjg5ai1XbGZJMFcxVzdDVEwyWjVGei1hY2Y4M09FcG1KRkhEelNiS0FlTFZSc1Q5WDlyR1dZR0RHeDBpMkJ6QWRKalRzcUt1NVh6Z1ZFVDRmZ2ltUUNpUlg3R1pTN3B2SlduWERLNVN6OFVzRlUwNEFzZXA5QzQ0QzR3Z1BRMUhtZ3JsVWtrMTRMMk5yN3pzN04waVNkUG1NY2xpWDNmUmJrWG1UcGxDZ0ZFalVoVElfUmN6cDJJMVh5MjRu?oc=5",
+   "na_pauta_desde": "2026-12-17T20:08:06Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORFVPQ2ZmYms5c0ZaeldfOERhdXpLYWw0aFFOcnpibVhkRUVFWThXdkp4d1ZTUldad3ZMM1BZUEhrOWYyb2FueFNZakdXR0tOS29DZzQyMmMxZUpRSTA2QWM2azRBTWlXbUt1UW1oQWpabXBZbGJjWE5wLW1RbS00Y2pqamt4UzB1cVBNaUdmcmZPSmVTSW05RDM3YnBOcF9aVXEzcmx0bG1iWjUzU2l4VEhXbkU0cDE2NmozTkdnN2pUaU41SWV6SmJR?oc=5",
    "editoria": "economia",
-   "nota": 4,
+   "nota": 6,
    "esquentou": false,
    "lente": [
-    "juros"
-   ]
+    "desemprego",
+    "bolsonar",
+    "flavio"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Flávio Bolsonaro ataca impactos econômicos da escala 5x2.",
+    "soma": 4
+   }
   },
   {
-   "manchete": "Satélites identificam incêndios escondidos na Amazônia brasileira",
+   "manchete": "Rombo bilionário do BRB ficará com o GDF e fundo constitucional será dado em garantia",
    "secoes": [
-    "B"
+    "C-nacional"
    ],
-   "veiculos": 3,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-18T02:06:43Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0FPODV1WnVpNWVBTC12RlRiVUQxRldfbGF6R3BDMnBiaU4yVTc4Y0JPWlhJMXN5WXM4eEZuR0hsQW1SU0R1b3F5NndjNGNOV1lsU0dTUzI4ZDRiMEhRSDdaU3VJWG1RQWpBV3E0b1JicFpoN1dSU0lrMkF5dUtORGdzdV82djZqdVRLLTUwT2RlNnZ1eTY4cGNlMXAyUnlVbktOS0ZTNjI?oc=5",
-   "editoria": "gerais",
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-18T06:46:19Z",
+   "link": "https://www.brasil247.com/brasilia/rombo-do-brb-ficara-com-o-gdf-e-fundo-constitucional-sera-dado-em-garantia/",
+   "editoria": "economia",
    "nota": 3,
    "esquentou": false,
    "lente": [
-    "incendio"
-   ]
-  },
-  {
-   "manchete": "Samuel García asegura que obtuvo un amparo para que la UIF descongele sus cuentas",
-   "secoes": [
-    "B",
-    "C-internacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-18T05:56:56Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3d5TVlsaEtnN0t1VFFockJVeTkwV2ZIQ3oyX3E4alhkaDdaWjlvcE5HVTRiRW1haWpwMW4yQzFrQ01DUkQtUGdadkJObE5yOEJYRzlGVmJBMjJNRVF1dHRZVFF5eC1VVGVsckFrNFR1ZWt0SktybU8tZXVvMFlWbGpERnBGMDZtN1hwUmxVU3RBOE5mVHA5SW90U2paOXVTdlFVT1VNMVJBUHpDVFJXNklUVGMzMGs?oc=5",
-   "editoria": "saude",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "sus"
+    "bilionari",
+    "rombo"
    ]
   },
   {
@@ -381,12 +462,28 @@
    ]
   },
   {
+   "manchete": "Nunes Marques vota contra recurso de Bolsonaro sobre inelegibilidade fixada pelo TSE",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 4,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-18T06:46:19Z",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUl9UbjB2X0ZQc0VIcVl0NmcwbWtDUmRzNnl4UlRGYW9UYVRWMXVWSHJ0S0diaTBHRmprZU54VzNScTd3eVY2TjlFZjB2VW95RVBoUUxNRVpkX3lmQUVjTTRsc1Q2S05XSUZzLWNYSlNUOE1GTkZMT2tXRGF5LVRtc0ZKVzdLem5LbHhuVmJSUUJwV19pc1lqU3A0RHRpeVRUXzZER0Y3RUJ2emZUbzdFN0c4TDJkODhpaldkWmtIYTYzUGhkekRMYm9TRURDNTA?oc=5",
+   "editoria": "eleicoes",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "bolsonar"
+   ]
+  },
+  {
    "manchete": "Fernanda Machiaveli deve permanecer à frente do Desenvolvimento Agrário, apesar de pressão do MST",
    "secoes": [
     "D-terra"
    ],
    "veiculos": 1,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-18T05:56:56Z",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM3F4eUpBVkU5SGR3OGxRaS1rYkFkV1p0c252em96aDhYLXRwODUyOUh4Z0VfeGYxQ1h1a2pJamVPcmpkVXNtTjViR3Q2SE1MWlFSTFJiUWsyVk9UTWNBR2tiNTk5SDhPeC1TS216MWZtRVJsMEticmlnYjU2d0Z5SzBpeGdLYllHT2xqbVJ3VHlhdHNzUDJlOEZpSmd0bnBOckFzR0ZmY1BhVlF4Y2FBOXcxRWtWQ280UXVQdFV1aHR4Ukl1eXFPcW5MaENWRnZsSHFHd2I2VFQ?oc=5",
    "editoria": "roca",
@@ -411,43 +508,9 @@
    "lente": [
     "quilombola"
    ]
-  },
-  {
-   "manchete": "Negão da Água realiza 21º Natal Sem Fome e reforça compromisso social com a comunidade de Eunápolis",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-18T05:56:56Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWs2cmpqVDhYSnF0ZUFmblU5YmoyNWVVeWZpWlZ0N1IzUzg0dnk4elBJRE9oMWhsSDJ6cVZUQWttM2h1Q1ViZ053UFljVVZ3R283ejBNXzRFd0ZxelNoemZNejJMNmRhdGNVTjF1dHRuVUNGZjB6cmViNkRSQjhzT0dTS3BqRTRUVzAxMlFHVzViN0ZEZUR5dGQ5SzJGaUZ0U2l5RVdpZ1lMZDFqYzVvU083cjBMT3EzTVIwYm83SEZ4SEJIN3c?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "fome"
-   ]
   }
  ],
  "rebaixados": [
-  {
-   "manchete": "Brasil, Canadá e México: governo Lula prevê reuniões e acordo em 2027",
-   "veiculos": 13,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T08:36:42Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Negociações de acordos comerciais internacionais para 2027.",
-    "soma": 3
-   }
-  },
   {
    "manchete": "ICC seeks arrest of senior Venezuelan officials over alleged crimes against humanity",
    "veiculos": 6,
@@ -467,10 +530,28 @@
    }
   },
   {
-   "manchete": "Fux, Mendonça e Kássio do Vorcaro municiam combate da extrema-direita ao judiciário - Jeferson Miola",
-   "veiculos": 2,
+   "manchete": "Sin primarias en 2027, Argentina irá directo a la elección presidencial",
+   "veiculos": 5,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-18T05:56:56Z",
+   "na_pauta_desde": "2026-12-18T06:46:19Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 1,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Mudança eleitoral na Argentina afeta a política regional.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Jerônimo Rodrigues reconhece papel da oposição, relembra discurso de Lula contra a fome e propõe \"grande mutirão\" pela Bahia",
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-18T06:46:19Z",
    "esquentou": false,
    "ia": {
     "editoria": "politica",
@@ -480,61 +561,25 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Análise sobre atuação de ministros do STF e extrema-direita.",
+    "motivo": "Articulação política na Bahia sobre combate à fome.",
     "soma": 3
    }
   },
   {
-   "manchete": "Vorcaro pede para participar de conciliações sobre restituição do BRB e diz ser credor do banco – e não devedor",
-   "veiculos": 3,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-18T05:56:56Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Envolvido em escândalo tenta se posicionar como credor de banco.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Prisoners released in Venezuela and more photos from Latin America and the Caribbean",
+   "manchete": "Câmara aprova projeto que cria e regulamenta profissão de brigadista de combate a incêndio florestal",
    "veiculos": 6,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T22:09:12Z",
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-18T06:46:19Z",
    "esquentou": false,
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "gerais",
     "I": 2,
     "V": 1,
-    "P": 1,
+    "P": 2,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Soltura de prisioneiros na Venezuela.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Defesa de Maduro e Cilia pede 'imunidade soberana' em nova audiência nos EUA; juíza analisa caso",
-   "veiculos": 6,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T07:47:34Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Defesa de Maduro e Cilia argumenta imunidade soberana.",
+    "motivo": "Regulamentação da profissão de brigadista atrai trabalhadores da área.",
     "soma": 3
    }
   },
@@ -558,7 +603,7 @@
   },
   {
    "manchete": "Moraes-Vorcaro: Fachin manda PGR se manifestar, e julgamento fica para 2027",
-   "veiculos": 14,
+   "veiculos": 12,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-17T14:07:53Z",
    "esquentou": false,
@@ -575,10 +620,10 @@
    }
   },
   {
-   "manchete": "La CPI emite dos ordenes de arresto contra mandos militares por crímenes en Venezuela",
-   "veiculos": 8,
+   "manchete": "Defesa de Maduro e Cilia pede 'imunidade soberana' em nova audiência nos EUA; juíza analisa caso",
+   "veiculos": 10,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-17T12:07:32Z",
+   "na_pauta_desde": "2026-12-17T07:47:34Z",
    "esquentou": false,
    "ia": {
     "editoria": "america_latina",
@@ -588,14 +633,14 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Ordens de prisão contra comandos militares na Venezuela.",
+    "motivo": "Defesa de Maduro e Cilia argumenta imunidade soberana.",
     "soma": 3
    }
   },
   {
-   "manchete": "Golpes en la mesa del Mercosur",
+   "manchete": "Samuel García asegura que obtuvo un amparo para que la UIF descongele sus cuentas",
    "veiculos": 2,
-   "veiculos_3h": 2,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-18T05:56:56Z",
    "esquentou": false,
    "ia": {
@@ -606,19 +651,49 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Crises institucionais no Mercosul.",
+    "motivo": "Caso político local no México com pouco impacto no Brasil.",
     "soma": 2
+   }
+  },
+  {
+   "manchete": "TSE decide o futuro de Deltan. Caso Moraes nas mãos de Fachin",
+   "veiculos": 68,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2026-12-17T10:07:00Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "eleicoes",
+    "I": 3,
+    "V": 3,
+    "P": 3,
+    "formato": "reels",
+    "repetido": true,
+    "risco": "",
+    "motivo": "Caso Deltan já foi abordado em posts anteriores.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Previsão do tempo hoje para Palestina de Goiás (GO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "veiculos": 3,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-17T08:36:42Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "fora",
+    "I": 0,
+    "V": 0,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Previsão do tempo local sem relevância política.",
+    "soma": 0
    }
   }
  ],
  "obrigatorios": [],
  "descartados_mais_quentes": [
-  {
-   "manchete": "FGTS corta juros do Minha Casa, Minha Vida para classe média",
-   "veiculos": 40,
-   "veiculos_3h": 2,
-   "motivo": "repetido (20261217-1915-fgts-juros-mcmv-9)"
-  },
   {
    "manchete": "Alunos da Uerj denunciam caso de racimos num grupo de Whatsapp",
    "veiculos": 30,
@@ -632,22 +707,16 @@
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-   "veiculos": 20,
-   "veiculos_3h": 3,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "José Sarney volta a ser internado para tratar infecção em São Luís (MA)",
-   "veiculos": 17,
-   "veiculos_3h": 0,
-   "motivo": "sem editoria"
-  },
-  {
    "manchete": "O custo social do adiamento da reforma tributária",
-   "veiculos": 15,
-   "veiculos_3h": 3,
+   "veiculos": 14,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Câmara dos EUA vota nesta quinta para tentar derrubar veto de Trump à lei sobre arquivos de Epstein",
+   "veiculos": 14,
+   "veiculos_3h": 0,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
    "manchete": "Trump vetoes Epstein files bill minutes before deadline",
@@ -656,8 +725,8 @@
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Copa Sul-Americana 2027: veja classificados e quando os brasileiros estreiam",
-   "veiculos": 9,
+   "manchete": "'O nosso banco continuará 100% publico', diz Celina após reunião na Fazenda",
+   "veiculos": 13,
    "veiculos_3h": 0,
    "motivo": "sem editoria"
   },
@@ -666,6 +735,18 @@
    "veiculos": 8,
    "veiculos_3h": 0,
    "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Copa Sul-Americana 2027: veja classificados e quando os brasileiros estreiam",
+   "veiculos": 8,
+   "veiculos_3h": 0,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Horóscopo de hoy jueves 17 de diciembre de 2026",
+   "veiculos": 7,
+   "veiculos_3h": 2,
+   "motivo": "fora: entretenimento (horoscopo)"
   },
   {
    "manchete": "Rússia exclui Mar Negro de trégua de fim de ano com Ucrânia",
