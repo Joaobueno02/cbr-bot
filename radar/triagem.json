@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-18T20:39:19Z",
- "pauta_quando": "2026-12-18T20:39:18Z",
+ "quando": "2026-12-18T20:51:18Z",
+ "pauta_quando": "2026-12-18T20:51:16Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,22 +9,22 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.8-flash",
-  "avaliados_agora": 20,
-  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in",
-  "pedidos_hoje": 24
+  "avaliados_agora": 8,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 27
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 147,
- "novos_3h": 6,
- "esquentaram": 1,
+ "total_assuntos": 157,
+ "novos_3h": 5,
+ "esquentaram": 2,
  "candidatos": [
   {
    "manchete": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
    "secoes": [
     "B"
    ],
-   "veiculos": 103,
-   "veiculos_3h": 32,
+   "veiculos": 123,
+   "veiculos_3h": 45,
    "na_pauta_desde": "2026-12-18T17:07:22Z",
    "link": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
    "editoria": "economia",
@@ -46,30 +46,30 @@
    }
   },
   {
-   "manchete": "Deputados aprovam aumento de R$ 122 no salário mínimo no Brasil e valor chega em R$ 1.743 para o próximo...",
+   "manchete": "Comissão do Congresso aprova Orçamento de 2027 com superávit efetivo de R$ 43,8 bi e R$ 68,7 bi em emendas",
    "secoes": [
     "B"
    ],
-   "veiculos": 6,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-18T20:39:18Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-deve-ser-de-r-1743-em-2027-com-aumento-de-r-122.shtml",
-   "editoria": "economia",
+   "veiculos": 50,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2026-12-17T20:39:15Z",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-apresenta-orcamento-com-recorde-de-emendas-que-podem-chegar-a-quase-r-69-bilhoes.shtml",
+   "editoria": "politica",
    "nota": 6,
    "esquentou": false,
    "lente": [
-    "salario"
+    "orcamento"
    ],
    "ia": {
-    "editoria": "economia",
+    "editoria": "politica",
     "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "reels",
+    "V": 2,
+    "P": 3,
+    "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Aumento do salário mínimo impacta diretamente a renda e o poder de compra.",
-    "soma": 6
+    "motivo": "Aprovação final do Orçamento com recorde de emendas e superávit afeta serviços públicos.",
+    "soma": 5
    }
   },
   {
@@ -77,8 +77,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 24,
-   "veiculos_3h": 18,
+   "veiculos": 25,
+   "veiculos_3h": 16,
    "na_pauta_desde": "2026-12-17T23:56:14Z",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/maioria-do-stf-rejeita-adiamento-da-reforma-tributaria.shtml",
    "editoria": "politica",
@@ -98,39 +98,12 @@
    }
   },
   {
-   "manchete": "Congresso aprova Orçamento de 2027 com superávit acima da meta",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 58,
-   "veiculos_3h": 11,
-   "na_pauta_desde": "2026-12-17T20:39:15Z",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-apresenta-orcamento-com-recorde-de-emendas-que-podem-chegar-a-quase-r-69-bilhoes.shtml",
-   "editoria": "politica",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "orcamento"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Aprovação do Orçamento define recursos para serviços públicos e metas fiscais.",
-    "soma": 5
-   }
-  },
-  {
    "manchete": "PF prende suposto elo de propina entre Vorcaro e Ibaneis",
    "secoes": [
     "B"
    ],
-   "veiculos": 58,
-   "veiculos_3h": 4,
+   "veiculos": 57,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-18T05:56:56Z",
    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-detido.ghtml",
    "editoria": "politica",
@@ -149,6 +122,33 @@
     "repetido": false,
     "risco": "acusação de crime em fase de investigação",
     "motivo": "Prisão de suposto operador de propina aprofunda investigações contra cúpula política.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Escala 5X2 ainda gera dúvida entre trabalhadores",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-18T20:39:18Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/portos-estimam-deficit-de-20-mil-trabalhadores-com-fim-da-escala-6x1.shtml",
+   "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "trabalhador"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Guia explicativo sobre direitos na nova escala interessa diretamente a classe trabalhadora.",
     "soma": 5
    }
   },
@@ -184,8 +184,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 27,
-   "veiculos_3h": 18,
+   "veiculos": 29,
+   "veiculos_3h": 17,
    "na_pauta_desde": "2026-12-18T17:07:22Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-manda-arquivar-inquerito-sobre-suspeita-de-interferencia-de-bolsonaro-na-pf.ghtml",
    "editoria": "politica",
@@ -208,27 +208,27 @@
    }
   },
   {
-   "manchete": "Lula confirma Padilha na Saúde e diz que ministério do quarto mandato está 99% definido",
+   "manchete": "Governadora Celina Leão anuncia que BRB continuará público após acordo com governo federal",
    "secoes": [
     "B"
    ],
-   "veiculos": 44,
+   "veiculos": 20,
    "veiculos_3h": 13,
-   "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://www.gazetadopovo.com.br/republica/lula-confirma-padilha-saude-quarto-mandato-99-definido/",
-   "editoria": "saude",
+   "na_pauta_desde": "2026-12-17T20:08:06Z",
+   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/crise-do-brb-fux-homologa-novo-acordo.ghtml",
+   "editoria": "politica",
    "nota": 4,
    "esquentou": false,
    "lente": [],
    "ia": {
-    "editoria": "politica",
+    "editoria": "economia",
     "I": 2,
     "V": 2,
     "P": 2,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Confirmação de liderança no Ministério da Saúde e montagem ministerial governista.",
+    "motivo": "Manutenção de banco público é pauta relevante contra privatizações no DF.",
     "soma": 4
    }
   },
@@ -237,10 +237,10 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 17,
-   "veiculos_3h": 13,
+   "veiculos": 8,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-reduz-para-9-anos-e-seis-meses-pena-de-prisao-para-debora-do-batom.ghtml",
+   "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-reduz-pena-debora-do-batom-com-base-lei-dosimetria/",
    "editoria": "politica",
    "nota": 4,
    "esquentou": false,
@@ -262,8 +262,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 32,
-   "veiculos_3h": 5,
+   "veiculos": 23,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-18T10:07:28Z",
    "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/ministerio-da-saude-inicia-distribuicao-de-25-mil-doses-contra-mpox-e-pede-compra-de-mais-127-mil.shtml",
    "editoria": "saude",
@@ -283,27 +283,28 @@
    }
   },
   {
-   "manchete": "Impasse sobre chapa de Deltan pode exigir nova eleição e deixar Paraná com vaga aberta no Senado",
+   "manchete": "Cuba Enfrenta Crise Energética Aguda com Apenas 7% de Combustível Necessário e Sanções dos EUA; População Sofre Com Racionamento e Interrupções de Água.",
    "secoes": [
-    "B"
+    "B",
+    "D-america_latina"
    ],
-   "veiculos": 19,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-18T02:06:43Z",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/impasse-sobre-chapa-de-deltan-pode-exigir-nova-eleicao-e-deixar-parana-com-vaga-aberta-no-senado.shtml",
-   "editoria": "eleicoes",
-   "nota": 4,
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-18T20:51:16Z",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUFZJd0E2Y2RIM3k5UWJ4aURUWmZ5WmxERmZDbDEzZTc1OThUZzRKd0JGTWh5Ty1aSXpYZWpDcnFEMU5MdjZEZEgwdzU2eEFJcVdMOWJrc2wxQXZ1dnk2V0dfbXE3TXNSMkNOdlU4c2p0Z1FUZXB1NnF3OHdzOXhNSjFjc0Fxb1VGSTVINGx2NTdzS3NIS0EtRlFrTWUyYTVIdTZLeFlXd25BYTg3ZDRMbDZNQzJwNm5mUnQ0V3FDc3Z3QXozcEhnSTN0b2syZ3lsQnZ4T3RtbHBhMTJ3VGZXcmNxMTJJXzlZbmx1X1JocnlKbV9PeXRZaGdvV2tDS3ctVGN2amhkd2hWbVB4?oc=5",
+   "editoria": "america_latina",
+   "nota": 5,
    "esquentou": false,
    "lente": [],
    "ia": {
-    "editoria": "eleicoes",
+    "editoria": "america_latina",
     "I": 2,
     "V": 2,
     "P": 2,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Possibilidade de eleição suplementar para o Senado decorrente de decisão judicial.",
+    "motivo": "Bloqueio econômico dos EUA impacta diretamente condições básicas do povo cubano.",
     "soma": 4
    }
   },
@@ -338,7 +339,7 @@
     "B",
     "D-famosos"
    ],
-   "veiculos": 51,
+   "veiculos": 53,
    "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-17T22:09:12Z",
    "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/michelle-bolsonaro-declara-apoio-a-marinho-para-a-presidencia-do-senado.shtml",
@@ -384,21 +385,32 @@
    }
   },
   {
-   "manchete": "Químicos: sindicatos antecipam escala 5×2 para mais de 90 mil trabalhadores",
+   "manchete": "STF é desaprovado por 58% e aprovado por 28%, diz PoderData",
    "secoes": [
-    "B",
-    "C-nacional"
+    "B"
    ],
-   "veiculos": 4,
+   "veiculos": 15,
    "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-18T20:39:18Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/portos-estimam-deficit-de-20-mil-trabalhadores-com-fim-da-escala-6x1.shtml",
-   "editoria": "economia",
+   "na_pauta_desde": "2026-12-18T12:08:52Z",
+   "link": "https://www.gazetadopovo.com.br/republica/seis-em-cada-dez-brasileiros-desaprovam-trabalho-do-stf-aponta-pesquisa/",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": true,
+   "lente": []
+  },
+  {
+   "manchete": "Lula confirma permanência de Alexandre Padilha à frente do Ministério da Saúde",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 32,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-18T17:07:22Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQjJtQWQ5RjhfLWZabUw4bm1xeHRVdzB2ZUtzeDRqMGtKMWtTWjRrMjA4eWpNNEVKU2xsMGpmZENmR2ZDa0I3bjBmcS1YN2JuTXVYS1c1TTdZTjk3bTd3SG5MNzNVZTBPVUZhWFozTUtYUldFanJGM2ZkWnE4NEx1OEtqbllSZTlkcS1PRUN6UWtVeHhIM2toN3BzMzB1Nlk3S0pnanlheTNPR2I5cWQ4WA?oc=5",
+   "editoria": "saude",
    "nota": 4,
    "esquentou": false,
-   "lente": [
-    "trabalhador"
-   ]
+   "lente": []
   },
   {
    "manchete": "A atriz Marina Ruy Barbosa se pronunciou nesta quarta-feira (16) para negar os rumores de um possível relacionamento com o deputado federal André Janones (Rede-MG). A manifestação ocorreu após o parlamentar afirmar, em entrevista ao podcast do jor",
@@ -415,15 +427,15 @@
    "lente": []
   },
   {
-   "manchete": "Ufam abre seleção para contratação de 78 professores substitutos em Manaus e no interior. Inscrições vão de 4 a 22 de janeiro",
+   "manchete": "Governo Federal entrega 2.254 moradias em dez municípios brasileiros nesta sexta-feira (18)",
    "secoes": [
     "B"
    ],
-   "veiculos": 8,
+   "veiculos": 7,
    "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-17T14:07:53Z",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWnhsLTd1Ym9mNFFsY0NVempmbGpwaWVPWFF5bUM0VGVjejJFb2lNV3Fqc2NsYVJtQ0M5UTRBODVZcG82S2dUVmRRZlkxRnVUd2tiZnQwellkejNRd21wdlB0Q05haGZvSXNlbDF4LUw1eC1YRXItY1V6RmhZZklIaVVWSjZyejMwSlF6Tm1SZG5SY0xCWl9uOFNUUUNWVXVkZzhMelJWd2UxckNHcmJZZE5GUjk2dXFZSnRZUnJ1RWtlSXdTbFRxS1BJYzRYSHVsUmkzdVIzZFM2TVBuVkhGX2lUVU9nemVMTXI1OTgyb0lLR1NqcXc?oc=5",
-   "editoria": "educacao",
+   "na_pauta_desde": "2026-12-18T20:51:16Z",
+   "link": "https://www.poder360.com.br/poder-governo/lula-entrega-196-moradias-em-sao-bernardo-do-campo/",
+   "editoria": "politica",
    "nota": 4,
    "esquentou": false,
    "lente": []
@@ -445,60 +457,26 @@
    ]
   },
   {
-   "manchete": "Cuba nega relatos de que autoridades pediram ajuda para fugir do país",
+   "manchete": "'Passa Tudo': policial civil é preso por vazar informações para milícia",
    "secoes": [
-    "B",
-    "C-internacional",
-    "D-america_latina"
+    "B"
    ],
-   "veiculos": 3,
+   "veiculos": 4,
    "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-18T20:39:18Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWF4VE1JamtJeW9pOVFOSVpuU3BqQ0JqUWUxVWxaNnZiQVFDZ2o3bjRBUTFhdG5CRmNLMGk4ZkR1LXZRbHVRalFKU0EzSERaZlhJUDlDS3BLWGF4dVExTy0zeUNFLWdQSDZ3UE42WDN5SXFBVl91Vnd6Nl9VNU1VVWdCTXFnM1hMci1BUjJwN0xLWlplVjRIMThtYWN2Wm9qT3dPYlNUQWNYa0FhX25wSFhEWQ?oc=5",
-   "editoria": "america_latina",
+   "na_pauta_desde": "2026-12-18T12:08:52Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/policial-civil-e-preso-dentro-de-delegacia-no-rio-sob-acusacao-de-vazar-dados-a-milicia-de-zinho.shtml",
+   "editoria": "gerais",
    "nota": 4,
    "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-   "secoes": [
-    "B",
-    "C-nacional",
-    "D-america_latina"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-18T20:39:18Z",
-   "link": "https://www.bbc.com/portuguese/articles/cqjd7m24kvx4o?at_medium=RSS&at_campaign=rss",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
+   "lente": [
+    "preso"
+   ]
   }
  ],
  "rebaixados": [
   {
-   "manchete": "Fux valida acordo entre DF e governo federal para salvar BRB",
-   "veiculos": 17,
-   "veiculos_3h": 12,
-   "na_pauta_desde": "2026-12-17T20:08:06Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Validação no STF de acordo financeiro público para estabilizar banco do DF.",
-    "soma": 3
-   }
-  },
-  {
    "manchete": "Tesouro prevê dívida pública de até R$ 11,5 trilhões em 2027",
-   "veiculos": 6,
+   "veiculos": 7,
    "veiculos_3h": 6,
    "na_pauta_desde": "2026-12-18T19:09:37Z",
    "esquentou": false,
@@ -511,42 +489,6 @@
     "repetido": false,
     "risco": "",
     "motivo": "Projeções do Tesouro Nacional sobre endividamento público e pagamento de juros.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Receita Federal terá concurso com 146 vagas e salário de R$ 22 mil",
-   "veiculos": 25,
-   "veiculos_3h": 9,
-   "na_pauta_desde": "2026-12-18T12:08:52Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "economia",
-    "I": 1,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Concurso de alta remuneração gera interesse específico de concurseiros.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Estudantes da Uerj denunciam racismo em grupo de WhatsApp",
-   "veiculos": 13,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-18T20:39:18Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "educacao",
-    "I": 1,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "acusação sem condenação formal",
-    "motivo": "Denúncia grave de racismo estudantil dentro de universidade pública fluminense.",
     "soma": 3
    }
   },
@@ -571,7 +513,7 @@
   {
    "manchete": "‘O miliciano perdeu e se escafedeu’, alfineta Lula",
    "veiculos": 13,
-   "veiculos_3h": 7,
+   "veiculos_3h": 6,
    "na_pauta_desde": "2026-12-18T19:09:37Z",
    "esquentou": false,
    "ia": {
@@ -588,8 +530,8 @@
   },
   {
    "manchete": "Vorcaro pede para participar de conciliações sobre restituição do BRB e diz ser credor do banco – e não devedor",
-   "veiculos": 10,
-   "veiculos_3h": 6,
+   "veiculos": 12,
+   "veiculos_3h": 7,
    "na_pauta_desde": "2026-12-18T05:56:56Z",
    "esquentou": true,
    "ia": {
@@ -605,9 +547,27 @@
    }
   },
   {
+   "manchete": "Fachin fala em 'ano de asperezas' no STF, pede debate civilizado e anuncia estudo sobre Código de Ética",
+   "veiculos": 29,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-18T14:08:40Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "politica",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Declaração institucional protocolar de ministro do STF com pouco impacto popular imediato.",
+    "soma": 2
+   }
+  },
+  {
    "manchete": "Senador Jaques Wagner destaca atuação do MST na formação de trabalhadores rurais durante encontro estadual na Bahia",
-   "veiculos": 3,
-   "veiculos_3h": 3,
+   "veiculos": 2,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-18T20:39:18Z",
    "esquentou": false,
    "ia": {
@@ -623,9 +583,27 @@
    }
   },
   {
+   "manchete": "PRESENÇA INSATISFATÓRIA DE AGROTÓXICO EM VEGETAIS É A MENOR DESDE 2013",
+   "veiculos": 5,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-18T14:08:40Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "roca",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Dado sobre agrotóxicos em vegetais é relevante, mas notícia tem baixa repercussão.",
+    "soma": 2
+   }
+  },
+  {
    "manchete": "Cuba reforça suas defesas em meio a tensões com os EUA.",
    "veiculos": 9,
-   "veiculos_3h": 4,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-18T17:07:22Z",
    "esquentou": false,
    "ia": {
@@ -656,6 +634,24 @@
     "risco": "",
     "motivo": "Posicionamento anterior à audiência sem anúncio de novo desfecho na greve.",
     "soma": 3
+   }
+  },
+  {
+   "manchete": "Why cartels are gunning down social media influencers in Mexico",
+   "veiculos": 7,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2026-12-18T12:08:52Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "fora",
+    "I": 0,
+    "V": 1,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Pauta internacional em outro idioma sem impacto direto no cenário brasileiro.",
+    "soma": 1
    }
   }
  ],
@@ -737,7 +733,7 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "Horóscopo do dia: confira o que os astros revelam para esta sexta-feira (18/12)",
+   "manchete": "Guia de Programação: a grade dos canais da TV aberta desta sexta-feira, dia 18 de dezembro de 2026",
    "secoes": [
     "A"
    ],
@@ -745,15 +741,15 @@
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-18T05:56:56Z",
    "link": "https://g1.globo.com/pe/caruaru-regiao/playlist/videos-ab1-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
-   "editoria": null,
-   "nota": null,
+   "editoria": "gerais",
+   "nota": 2,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-18T11:00:04Z",
     "legenda": "O encontro entre a música popular brasileira clássica e a cena urbana ganha um novo capítulo nesta sexta-feira (18 de dezembro), com o lançamento do segundo vol",
     "link": "https://www.instagram.com/p/DhD9DmZzuFd/"
    },
-   "triagem": "fora: entretenimento (horoscopo)"
+   "triagem": "candidato"
   },
   {
    "manchete": null,
@@ -778,20 +774,38 @@
  "descartados_mais_quentes": [
   {
    "manchete": "Gazeta Agora: TSE forma maioria contra Deltan, mas pedido de vista de Mendonça mantém diplomação",
-   "veiculos": 95,
-   "veiculos_3h": 24,
+   "veiculos": 100,
+   "veiculos_3h": 23,
    "motivo": "repetido (20261217-1630-tse-maioria-deltan)"
   },
   {
    "manchete": "FGTS reduz juros do Minha Casa, Minha Vida para parte da classe média",
-   "veiculos": 44,
-   "veiculos_3h": 11,
+   "veiculos": 40,
+   "veiculos_3h": 12,
    "motivo": "repetido (20261217-1915-fgts-juros-mcmv-9)"
   },
   {
    "manchete": "Fábio Felix aciona GDF e pede bloqueio de bens de Ibaneis Rocha",
-   "veiculos": 38,
+   "veiculos": 37,
    "veiculos_3h": 14,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Erika Hilton deixa o PSOL e se filia ao PT após reunião com Lula",
+   "veiculos": 34,
+   "veiculos_3h": 8,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "'Não faz mais sentido’, diz Nikolas Ferreira sobre irmãos de Flávio",
+   "veiculos": 31,
+   "veiculos_3h": 4,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Carlos Madeiro: Manchas de óleo surgem em praias de 3 estados do Nordeste; Ibama investiga",
+   "veiculos": 27,
+   "veiculos_3h": 5,
    "motivo": "sem editoria"
   },
   {
@@ -801,38 +815,20 @@
    "motivo": "fora: crime ou tragedia (mortos)"
   },
   {
-   "manchete": "'Não faz mais sentido’, diz Nikolas Ferreira sobre irmãos de Flávio",
-   "veiculos": 25,
-   "veiculos_3h": 3,
+   "manchete": "Sisu 2027: inscrições serão abertas de 19 a 23 de janeiro — Ministério da Educação",
+   "veiculos": 19,
+   "veiculos_3h": 5,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Lula decide substituir Mauro Vieira e escolhe diplomata assessor da Presidência para Itamaraty",
-   "veiculos": 19,
-   "veiculos_3h": 18,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Sisu 2027: inscrições serão abertas de 19 a 23 de janeiro — Ministério da Educação",
    "veiculos": 17,
-   "veiculos_3h": 5,
+   "veiculos_3h": 16,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Congresso dos EUA aprova projeto que proíbe venda de carros chineses até 2042",
    "veiculos": 16,
-   "veiculos_3h": 3,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Curso de Medicina da UEM mantém nota máxima no Enamed",
-   "veiculos": 15,
-   "veiculos_3h": 4,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Ucrânia ataca Ponte da Crimeia dias antes de cessar-fogo de Natal",
-   "veiculos": 14,
    "veiculos_3h": 4,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   }
