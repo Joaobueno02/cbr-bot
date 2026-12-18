@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-18T17:07:23Z",
- "pauta_quando": "2026-12-18T17:07:22Z",
+ "quando": "2026-12-18T19:09:37Z",
+ "pauta_quando": "2026-12-18T19:09:37Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,52 +8,23 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.8-flash",
-  "avaliados_agora": 15,
-  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
-  "pedidos_hoje": 19
+  "modelo": "gemini-3.5-flash-lite",
+  "avaliados_agora": 13,
+  "falhas_antes": null,
+  "pedidos_hoje": 20
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 141,
- "novos_3h": 13,
- "esquentaram": 3,
+ "total_assuntos": 97,
+ "novos_3h": 7,
+ "esquentaram": 0,
  "candidatos": [
-  {
-   "manchete": "PF aponta Hugo Motta como elo de Vorcaro e núcleo de Ibaneis, suspeito de receber propina do Master",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 58,
-   "veiculos_3h": 18,
-   "na_pauta_desde": "2026-12-18T05:56:56Z",
-   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-detido.ghtml",
-   "editoria": "politica",
-   "nota": 8,
-   "esquentou": true,
-   "lente": [
-    "vorcaro",
-    "master",
-    "propina"
-   ],
-   "ia": {
-    "editoria": "politica",
-    "I": 3,
-    "V": 3,
-    "P": 3,
-    "formato": "reels",
-    "repetido": false,
-    "risco": "acusação em investigação policial sem condenação",
-    "motivo": "PF liga Hugo Motta ao esquema Master e propinas, gerando alto impacto político.",
-    "soma": 6
-   }
-  },
   {
    "manchete": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
    "secoes": [
     "B"
    ],
-   "veiculos": 97,
-   "veiculos_3h": 47,
+   "veiculos": 5,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-18T17:07:22Z",
    "link": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
    "editoria": "economia",
@@ -79,12 +50,12 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 67,
-   "veiculos_3h": 10,
+   "veiculos": 7,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-17T20:39:15Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml",
    "editoria": "politica",
-   "nota": 6,
+   "nota": 5,
    "esquentou": false,
    "lente": [
     "orcamento"
@@ -102,231 +73,43 @@
    }
   },
   {
-   "manchete": "Salário mínimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benefícios",
+   "manchete": "Conta de luz sobe quase o dobro da inflação em 2026 apesar de alívios temporários",
    "secoes": [
     "B",
     "C-nacional"
    ],
-   "veiculos": 6,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-17T15:54:59Z",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/18/salario-minimo-de-r-1743-em-2027-veja-o-que-muda-no-inss-pispasep-e-outros-beneficios.ghtml",
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-18T19:09:37Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/conta-de-luz-sobe-quase-o-dobro-da-inflacao-em-2026-apesar-de-alivios-temporarios.shtml",
    "editoria": "economia",
-   "nota": 7,
-   "esquentou": false,
-   "lente": [
-    "salario",
-    "inss"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 2,
-    "P": 3,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Guia prático com impactos nos benefícios previdenciários e trabalhistas do novo piso.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Congresso derruba vetos e libera reajustes no Judiciário, MPU, Senado e TCU",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 23,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-17T20:39:15Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
-   "editoria": "politica",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "politica",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Congresso derruba vetos e libera reajustes no alto escalão.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Novo documento de identidade muda regras do Bolsa Família, BPC e INSS em 2027; veja quem precisa tirar",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-18T15:52:23Z",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONDZMaTlRakdOLVlnWGpiTjlvYnRpT3NqNlp5TFVXdi1ReGd6Q0FwZUdmZ2lzV293MzUtb3A0ajB1MHlIemJsVjFJaWN6QmtIN0NwZy1PSjJwVm9DWUNPNDR0eVFRN2ZLY2RHdWhmSTJ3QWJqUDA4SDNTV2FaWlZLeGpicUdiT3JYOURqbzg4OV9IU2JvS2loSEJXVVFsTnJvZE1LSXdEOG5zTUJRNTRIVkxxUFFzRTJVRmE4MmNiT0tOVTJnY3dxLXFiMUM1dDZvdFpZ?oc=5",
-   "editoria": "economia",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "inss",
-    "bolsa familia"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Mudança na documentação afeta diretamente beneficiários do Bolsa Família e BPC.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Operação resgata 19 trabalhadores em condições análogas à escravidão em AL e PE",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-18T14:08:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWdRVzdCeDFaZS1YS1BFUjFZZENXcmFQdG1zRUQwZFQ5WjRVbGo3Wk5ac1NyZTR4RVJ6bUQyakhBNWVtTHh5Zm9IYjhPeEppQzlSTER1RkppLTk0STJiOUJFZG9JQy1DMGpLdWlCQV82eG5JOHZUdHB4REZ2WExKb2RkZE94NWlnajJVV2ItSm5QZ2V6TjBMTy0zWUJQbHV2dXpHMVlNellMcG0tY0xHOWNtWXEzcVo1cWc?oc=5",
-   "editoria": "politica",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "trabalhador"
-   ],
-   "ia": {
-    "editoria": "roca",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Resgate de trabalhadores escravizados evidencia grave exploração no campo.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Milei ataca Lula em evento nos EUA: \"erradicar do continente\"",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 5,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://www.diariodocentrodomundo.com.br/milei-ataca-lula-e-diz-que-ele-demoniza-empresarios/",
-   "editoria": "america_latina",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 3,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Retórica agressiva de Milei contra Lula e a esquerda reverbera forte nas redes.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Cuba estima uma queda de 12% do seu PIB em 2026 por pressão dos EUA (ministro da Economia)",
-   "secoes": [
-    "B",
-    "C-internacional",
-    "D-america_latina"
-   ],
-   "veiculos": 9,
-   "veiculos_3h": 9,
-   "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cuba-estima-queda-de-12-do-pib-em-2026-impactado-por-pressao-dos-eua.shtml",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Denúncia do estrago econômico do bloqueio e pressões imperialistas dos EUA em Cuba.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Guerra de liminares no STF: Gilmar Mendes pede sessão extraordinária para discutir regras que evitem decisões individuais conflitantes",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 18,
-   "veiculos_3h": 8,
-   "na_pauta_desde": "2026-12-18T15:52:23Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-no-stf-gilmar-mendes-pede-sessao-extraordinaria-para-discutir-regras-que-evitem-conflitos.ghtml",
-   "editoria": "politica",
    "nota": 4,
-   "esquentou": true,
-   "lente": [],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Exposição dos atritos e contradições internas no STF após divergências monocráticas.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "“Saúde e educação são intocáveis”, diz Lula, ao sancionar lei que torna a Força Nacional do SUS uma política de Estado",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 15,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-17T14:07:53Z",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/lei-cria-forca-nacional-do-sus-e-estabelece-regras-para-atuacao-em-emergencias",
-   "editoria": "saude",
-   "nota": 6,
    "esquentou": false,
    "lente": [
-    "sus"
+    "conta de luz"
    ],
    "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 2,
+    "editoria": "economia",
+    "I": 3,
+    "V": 3,
     "P": 2,
-    "formato": "feed",
+    "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Fortalecimento institucional do SUS e demarcação contra corte de gastos sociais.",
-    "soma": 4
+    "motivo": "Conta de luz subindo o dobro da inflação afeta diretamente o orçamento popular.",
+    "soma": 6
    }
   },
   {
-   "manchete": "Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na PF por falta de provas",
+   "manchete": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
    "secoes": [
     "B",
     "C-nacional"
    ],
    "veiculos": 5,
-   "veiculos_3h": 4,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://www1.folha.uol.com.br/poder/2026/12/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf-por-falta-de-provas.shtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-manda-arquivar-inquerito-sobre-suspeita-de-interferencia-de-bolsonaro-na-pf.ghtml",
    "editoria": "politica",
    "nota": 7,
    "esquentou": false,
@@ -342,328 +125,246 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Arquivamento de inquérito sobre Bolsonaro encerra caso emblemático de acusação na PF.",
+    "motivo": "Arquivamento de inquérito sobre Bolsonaro encerra caso antigo sem grande impacto atual.",
     "soma": 4
    }
   },
   {
-   "manchete": "Presença insatisfatória de agrotóxico em vegetais é a menor desde 2013",
+   "manchete": "Policial civil é preso dentro de delegacia no Rio sob acusação de vazar dados à milícia de Zinho",
    "secoes": [
-    "D-terra"
+    "B",
+    "C-nacional"
    ],
-   "veiculos": 11,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-18T14:08:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNmRLRFZERnVaTm5zeWtkYXlPR2d5cVBmdy0tQ2FpQU0yeGlyUmhDRE1TWG05a0hSNEs4Wl9KOU15RW1LRmFkc0kzS0NJdnhQRzdJbDY5d2JFQ0dEc2xCYzg2QTUxZG9WaExtOGJwUGlpTXhNQWx0UncxUXM5QVExcUtWVHViWXExYXZzX0E3MHdadWhLYmFkbDBMTERWSWl1ZlN0UE5tbjNUODdpcWdqMFdSQ1IzMDlxOTg4?oc=5",
-   "editoria": "roca",
-   "nota": 5,
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-18T19:09:37Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/policial-civil-e-preso-dentro-de-delegacia-no-rio-sob-acusacao-de-vazar-dados-a-milicia-de-zinho.shtml",
+   "editoria": "gerais",
+   "nota": 3,
    "esquentou": false,
    "lente": [
-    "agrotoxic"
+    "preso"
    ],
    "ia": {
-    "editoria": "roca",
+    "editoria": "gerais",
     "I": 2,
     "V": 2,
     "P": 2,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Debate crucial sobre qualidade da alimentação da classe trabalhadora e uso de veneno.",
+    "motivo": "Prisão de policial por vazar dados para milícia expõe corrupção nas forças.",
     "soma": 4
    }
   },
   {
-   "manchete": "Michelle declara apoio a Rogério Marinho para a presidência do Senado",
+   "manchete": "Sindicatos protestam contra Rafael Fonteles no MEC por 'projeto privatista' na educação pública",
    "secoes": [
-    "D-famosos"
+    "B",
+    "C-nacional"
    ],
-   "veiculos": 48,
+   "veiculos": 2,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T22:09:12Z",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/michelle-bolsonaro-declara-apoio-a-marinho-para-a-presidencia-do-senado.shtml",
-   "editoria": "eleicoes",
-   "nota": 5,
+   "na_pauta_desde": "2026-12-18T19:09:37Z",
+   "link": "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/sindicatos-protestam-contra-rafael-fonteles-no-mec-por-projeto-privatista-na-educacao-publica.shtml",
+   "editoria": "educacao",
+   "nota": 3,
    "esquentou": false,
-   "lente": [],
+   "lente": [
+    "educacao publica"
+   ],
    "ia": {
-    "editoria": "politica",
+    "editoria": "educacao",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Protesto sindical contra projeto na educação pública mobiliza trabalhadores da área.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Nova pesquisa mostra equilíbrio entre Milei e Kicillof na disputa pela Presidência da Argentina",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-18T19:09:37Z",
+   "link": "https://www.cartacapital.com.br/mundo/nova-pesquisa-mostra-equilibrio-entre-milei-e-kicillof-na-disputa-pela-presidencia-da-argentina/",
+   "editoria": "america_latina",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "milei"
+   ],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Disputa política na Argentina entre Milei e Kicillof interessa à esquerda regional.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Natal Sem Fome em Maceió: MST distribuirá mil refeições no próximo domingo (20)",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-18T19:09:37Z",
+   "link": "https://mst.org.br/2026/12/18/natal-sem-fome-em-maceio-mst-distribuira-mil-refeicoes-no-proximo-domingo-20/",
+   "editoria": "roca",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "fome",
+    "mst"
+   ],
+   "ia": {
+    "editoria": "roca",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Disputa pelo Senado envolve forças da extrema-direita.",
+    "motivo": "Ação solidária do MST combate a fome e destaca o papel do movimento.",
     "soma": 4
    }
-  },
-  {
-   "manchete": "Tarcísio é diplomado governador de São Paulo por mais quatro anos",
-   "secoes": [
-    "B",
-    "C-nacional"
-   ],
-   "veiculos": 7,
-   "veiculos_3h": 7,
-   "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://www.poder360.com.br/poder-eleicoes-2026/tarcisio-e-diplomado-para-2o-mandato-como-governador-de-sp/",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 44,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/lula-confirma-alexandre-padilha-como-ministro-da-saude-no-proximo-mandato.ghtml",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "TRE-PR confirma diplomação de Deltan Dallagnol como senador do Paraná, após julgamento no TSE ter sido suspenso",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 42,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://g1.globo.com/pr/parana/noticia/2026/12/17/vamos-lutar-ate-o-fim-por-esse-mandato-diz-deltan-dallagnol-apos-diplomacao-no-parana.ghtml",
-   "editoria": "eleicoes",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "STF é desaprovado por 58% e aprovado por 28%, diz PoderData",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 9,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-18T12:08:52Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkx0Yjd0RWs1S1dYeHNMcExPeFFLQ1dPd0pjVExpX0xaeWpGa3pjdHNzSXBkYUlUcTFIeGVTdVJqUjZPSUVuMmRzNDFGTEw1dEpvVnBRUV9UOFpaV0dwMWEzN3VramNLRXphZGUzdHI1RExvbFFQZTdwR3YxM0NsVklNYlk0dzhRRnVsNTJjZ0tDaElWUzFOV05Kdw?oc=5",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": true,
-   "lente": []
-  },
-  {
-   "manchete": "Sergio Moro anuncia pesquisadora da UFPR para presidir a Fundação Araucária",
-   "secoes": [
-    "B",
-    "C-universidades"
-   ],
-   "veiculos": 5,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVBFczVKVk9yYlF3WXAxWEdzLWk1RHNkN1VZRFNkOFdDeGh6WjFiYWhuMjlyaDJKWEw4YmYtUTZNVUFRLUVEYjlScnV0WGNRcjkzWk02eTZMZTRYNWt2Z2N6RkNrVDNoOTZtcU9ZTmdRaGJLeGxGblRpS29TMW52aGFuRWdjSVBScEV1TVhEa1JMbUpfV2Vhc3VsTlZLQUVKci0tWFBObXV3dUM1?oc=5",
-   "editoria": "educacao",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "PGR diz ao STF que não se opõe a acordo entre União e DF sobre BRB",
-   "secoes": [
-    "B",
-    "C-nacional"
-   ],
-   "veiculos": 5,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://www.infomoney.com.br/politica/pgr-diz-ao-stf-que-nao-se-opoe-a-acordo-entre-uniao-e-df-sobre-brb/",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
   }
  ],
  "rebaixados": [
   {
-   "manchete": "Mpox: Ministério da Saúde inicia distribuição das 25 mil novas doses da vacina e solicita mais 127 mil ao fundo da Organização Pan-Americana da Saúde",
-   "veiculos": 39,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-18T10:07:28Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Distribuição de vacinas contra Mpox pelo SUS.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Sin primarias en 2027, Argentina irá directo a la elección presidencial",
-   "veiculos": 10,
+   "manchete": "Tesouro quer reduzir fatia da dívida atrelada à Selic em 2027",
+   "veiculos": 3,
    "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-17T23:56:14Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Mudança em regras eleitorais da Argentina promovida sob o governo Milei.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Boa Vista alcança R$ 85,3 milhões em investimentos na agricultura familiar e nas comunidades indígenas",
-   "veiculos": 5,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T20:08:06Z",
+   "na_pauta_desde": "2026-12-18T19:09:37Z",
    "esquentou": false,
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Investimento em agricultura familiar municipal com apelo focado.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "CMN autoriza reajuste de preços de garantia usados no programa de garantia do Pronaf",
-   "veiculos": 4,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-17T23:56:14Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Reajuste de preços de garantia para o Pronaf.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Mais de 600 toneladas de alimentos: Armazém da Caridade e Ação da Cidadania do RN encerram 2026 com resultado histórico no combate à fome – Arquivo SA",
-   "veiculos": 5,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-17T23:56:14Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "roca",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ação solidária relevante, porém circunscrita regionalmente ao Rio Grande do Norte.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Cesta básica dispara 9,07% em novembro em Toledo, chega a R$ 803,78 e compromete mais da metade do salário mínimo",
-   "veiculos": 5,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "esquentou": true,
    "ia": {
     "editoria": "economia",
-    "I": 1,
+    "I": 2,
+    "V": 1,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Redução da dívida atrelada à Selic interessa mas tem apelo técnico limitado.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": null,
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Dado local de Toledo sobre custo de vida, sem alcance nacional.",
-    "soma": 2
+    "motivo": "Temporal e risco no Tietê afetam cotidiano mas exigem contexto climático mais amplo.",
+    "soma": 3
    }
   },
   {
-   "manchete": "El fiscal ante Casación rechazó el pedido de Cristina Kirchner para no usar la tobillera electrónica",
-   "veiculos": 11,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-17T20:08:06Z",
-   "esquentou": true,
+   "manchete": null,
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "esquentou": false,
    "ia": {
-    "editoria": "america_latina",
-    "I": 1,
+    "editoria": "gerais",
+    "I": 2,
     "V": 1,
-    "P": 0,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Justiça argentina rejeita pedido de Cristina Kirchner.",
-    "soma": 2
+    "motivo": "Temporal e risco no Tietê afetam cotidiano mas exigem contexto climático mais amplo.",
+    "soma": 3
    }
   },
   {
-   "manchete": "Justiça Eleitoral diploma governador, vice, senadores e deputados eleitos pelo Tocantins",
-   "veiculos": 21,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-17T20:08:06Z",
+   "manchete": null,
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
    "esquentou": false,
    "ia": {
-    "editoria": "politica",
-    "I": 1,
-    "V": 0,
-    "P": 0,
+    "editoria": "gerais",
+    "I": 2,
+    "V": 1,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Rito burocrático e protocolar da Justiça Eleitoral no Tocantins.",
-    "soma": 1
+    "motivo": "Temporal e risco no Tietê afetam cotidiano mas exigem contexto climático mais amplo.",
+    "soma": 3
    }
   },
   {
-   "manchete": "IFRJ retifica processo seletivo com 96 vagas para professor substituto",
-   "veiculos": 6,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-17T14:07:53Z",
+   "manchete": null,
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
    "esquentou": false,
    "ia": {
-    "editoria": "educacao",
+    "editoria": "gerais",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Temporal e risco no Tietê afetam cotidiano mas exigem contexto climático mais amplo.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": null,
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Temporal e risco no Tietê afetam cotidiano mas exigem contexto climático mais amplo.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "VÍDEOS: Bom Dia Acre desta sexta-feira, 18 de dezembro de 2026",
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-18T17:07:22Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "fora",
     "I": 0,
     "V": 0,
     "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Retificação pontual de edital local para professor substituto, sem relevância ampla.",
-    "soma": 0
-   }
-  },
-  {
-   "manchete": "Javier Milei – Todos los contenidos del tema – Página 1 de 11",
-   "veiculos": 9,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-17T23:56:14Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 0,
-    "V": 0,
-    "P": 0,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Agregador de matérias sem manchete ou fato jornalístico definido.",
+    "motivo": "Lançamento musical e telejornal local entram na editoria fora.",
     "soma": 0
    }
   }
@@ -727,16 +428,16 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "SP: Rio Tietê atinge volume gigante e provoca alagamentos em Salto",
+   "manchete": null,
    "secoes": [
     "A"
    ],
-   "veiculos": 2,
+   "veiculos": 0,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2R6MDJvaWdHdjBwMFVZMDdINXVQenNlWEJobHJNc0ZzRWdLaWhqd2N1UmwzMlo4UXlLMUI3Y3Fra0tJaTVXa3k3MzNRRFJDckxDWkRkcDBnOGREYkdVT2dIYnBwSXB4QzdsQmJ3T1hHZU5PS1hjRHhhUXBISVJvTTNMRVVFRWg5eV92Wm81V0NWenZHNW5JaFgtV0FYZE5sVl9kRDdYRldkczhLLVJfeE5wdFQ2QQ?oc=5",
+   "na_pauta_desde": null,
+   "link": null,
    "editoria": "gerais",
-   "nota": 2,
+   "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-18T03:00:12Z",
@@ -746,16 +447,17 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "Guia de Programação: a grade dos canais da TV aberta desta sexta-feira, dia 18 de dezembro de 2026",
+   "manchete": "VÍDEOS: Bom Dia Acre desta sexta-feira, 18 de dezembro de 2026",
    "secoes": [
-    "A"
+    "A",
+    "C-nacional"
    ],
-   "veiculos": 3,
+   "veiculos": 1,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-18T17:07:22Z",
-   "link": "https://g1.globo.com/am/amazonas/playlist/videos-bom-dia-amazonia-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
+   "link": "https://g1.globo.com/ac/acre/playlist/videos-bom-dia-acre-desta-sexta-feira-18-de-dezembro-de-2026.ghtml",
    "editoria": "gerais",
-   "nota": 2,
+   "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-18T11:00:04Z",
@@ -786,64 +488,64 @@
  ],
  "descartados_mais_quentes": [
   {
-   "manchete": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
-   "veiculos": 128,
-   "veiculos_3h": 47,
-   "motivo": "repetido (20261217-1630-tse-maioria-deltan)"
-  },
-  {
-   "manchete": "FGTS corta juros do Minha Casa, Minha Vida para classe média",
-   "veiculos": 53,
-   "veiculos_3h": 11,
-   "motivo": "repetido (20261217-1915-fgts-juros-mcmv-9)"
-  },
-  {
-   "manchete": "Erika Hilton deixa o PSOL e se filia ao PT após reunião com Lula",
-   "veiculos": 34,
-   "veiculos_3h": 8,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Número de mortos em deslizamento de terra no Peru sobe para 21",
-   "veiculos": 27,
-   "veiculos_3h": 5,
-   "motivo": "fora: crime ou tragedia (mortos)"
-  },
-  {
-   "manchete": "Carlos Madeiro: Manchas de óleo surgem em praias de 3 estados do Nordeste; Ibama investiga",
-   "veiculos": 23,
-   "veiculos_3h": 9,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Sisu 2027: inscrições serão abertas de 19 a 23 de janeiro — Ministério da Educação",
-   "veiculos": 20,
-   "veiculos_3h": 10,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "'Não faz mais sentido’, diz Nikolas Ferreira sobre irmãos de Flávio",
-   "veiculos": 18,
+   "manchete": "Moraes aplica dosimetria e reduz pena de 'Débora do Batom' de 14 anos para 9 anos e 6 meses",
+   "veiculos": 7,
    "veiculos_3h": 6,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Fachin e Cármen adiam código de ética por 90 dias para ‘reflexão’, um ano após proposta da OAB",
-   "veiculos": 18,
-   "veiculos_3h": 6,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Medicina da UFMT em Cuiabá recebe nota máxima no Enamed",
-   "veiculos": 17,
+   "manchete": "Mendonça determina bloqueio de bens de Ibaneis e Antônio Rueda",
+   "veiculos": 6,
    "veiculos_3h": 4,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Congresso dos EUA proíbe carros chineses no país até 2042",
-   "veiculos": 13,
-   "veiculos_3h": 3,
+   "manchete": "Avança na Alemanha proposta para investigar possível proibição do partido de extrema direita AfD",
+   "veiculos": 5,
+   "veiculos_3h": 2,
    "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Pelo menos 6,7 milhões de mulheres sofrem violência sexual pela 1ª vez antes dos 14 anos, diz IBGE",
+   "veiculos": 4,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Lula diz que Flávio Bolsonaro 'perdeu e se escafedeu' para os EUA por causa de caso 'Dark Horse'",
+   "veiculos": 3,
+   "veiculos_3h": 3,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Polícia investiga estupro coletivo de adolescente de 15 anos em municípios da Grande São Paulo",
+   "veiculos": 3,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+   "veiculos": 3,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Audo Faleiro deve assumir o comando do Itamaraty no lugar de Mauro Vieira no novo mandato de Lula",
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Lula define novo comandante da diplomacia brasileira; conheça Audo Faleiro",
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "STJ solta Fábio Lino, dono de pirâmide financeira ligada a Paulo Guedes",
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
   }
  ]
 }
