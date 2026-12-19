@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-19T22:19:41Z",
- "pauta_quando": "2026-12-19T22:19:38Z",
+ "quando": "2026-12-19T22:35:04Z",
+ "pauta_quando": "2026-12-19T22:35:02Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,12 +9,12 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 15,
-  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
-  "pedidos_hoje": 18
+  "avaliados_agora": 8,
+  "falhas_antes": null,
+  "pedidos_hoje": 19
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 166,
+ "total_assuntos": 163,
  "novos_3h": 5,
  "esquentaram": 2,
  "candidatos": [
@@ -23,8 +23,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 53,
-   "veiculos_3h": 40,
+   "veiculos": 52,
+   "veiculos_3h": 34,
    "na_pauta_desde": "2026-12-19T12:07:48Z",
    "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
    "editoria": "economia",
@@ -40,6 +40,33 @@
     "repetido": false,
     "risco": "",
     "motivo": "Adiantamento de impostos afeta orçamento das famílias.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Salário mínimo será de R$ 1.743 a partir de janeiro de 2027",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 68,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-18T17:07:22Z",
+   "link": "https://www.jornada.com.mx/2026/12/19/deportes/a09n2dep?partner=rss",
+   "editoria": "economia",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "salario"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 3,
+    "P": 1,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Valor do salário mínimo afeta diretamente a vida de milhões.",
     "soma": 6
    }
   },
@@ -77,7 +104,7 @@
     "D-america_latina"
    ],
    "veiculos": 19,
-   "veiculos_3h": 16,
+   "veiculos_3h": 15,
    "na_pauta_desde": "2026-12-19T19:08:55Z",
    "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/presidente-de-cuba-diz-que-transformara-pais-em-inferno-na-terra-para-eventuais-invasores.shtml",
    "editoria": "america_latina",
@@ -99,13 +126,71 @@
    }
   },
   {
+   "manchete": "Fux, do STF, valida acordo entre DF e governo federal para salvar BRB após rombo bilionário envolvendo Banco Master",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 22,
+   "veiculos_3h": 17,
+   "na_pauta_desde": "2026-12-19T22:19:38Z",
+   "link": "https://www.metropoles.com/colunas/grande-angular/lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf",
+   "editoria": "politica",
+   "nota": 8,
+   "esquentou": false,
+   "lente": [
+    "bilionari",
+    "master",
+    "banco",
+    "rombo"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Rombo bilionário do Master e BRB envolve acordo validado pelo STF.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Trump sinaliza ação militar contra Cuba e afirma que ‘alguns regimes não terão outra escolha a não ser cair’",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 14,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-19T19:08:55Z",
+   "link": "https://www.diariodocentrodomundo.com.br/nao-e-a-venezuela-cuba-prepara-militares-e-reservistas-para-invasao-dos-eua/",
+   "editoria": "america_latina",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "trump"
+   ],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Ameaça militar dos EUA contra Cuba mobiliza atenção da geopolítica regional.",
+    "soma": 4
+   }
+  },
+  {
    "manchete": "Erika Hilton anuncia prévias do PT e busca apoio de Lula para Prefeitura de SP",
    "secoes": [
     "A",
     "B"
    ],
-   "veiculos": 43,
-   "veiculos_3h": 5,
+   "veiculos": 47,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-18T20:39:18Z",
    "link": "https://www.congressoemfoco.com.br/noticia/132659/na-filiacao-de-boulos-e-erika-lula-defende-fim-do-fundo-eleitoral",
    "editoria": "politica",
@@ -125,39 +210,11 @@
    }
   },
   {
-   "manchete": "Trump sinaliza ação militar contra Cuba e afirma que ‘alguns regimes não terão outra escolha a não ser cair’",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 9,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-19T19:08:55Z",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWtjRURQbFhyYWEzVXRuM3p1RTUySGt6UVUyYWo3aTdCM243aW1YaHM2aVdmYWFjc2FtVE51QTZDV0hPRlRXUjVnalZCYTQ5NWlIU1h4QmJPdWJJOHY3ZkpDVFdnWFo4NG1EX201a1dVR1hHd0hKbzFzOUZaN2ZzRWx5WHVZaWxGVURtMWlNVXBYSWhBaXBJMUF4SFFCeTNJSGlwQk42V1U3dkswZlkwam9pNFl5eEtsOXgtTDRXcGFPYW4tM0dKMVhnd2J1bG9KR1puSTRR?oc=5",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "trump"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ameaça militar dos EUA contra Cuba mobiliza atenção da geopolítica regional.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Trump asegura que algo \"muy dramático\" ocurrirá en Cuba antes de dos años",
+   "manchete": "Trump prevê que ‘algo muito dramático e positivo’ acontecerá em Cuba nos próximos dois anos",
    "secoes": [
     "D-america_latina"
    ],
-   "veiculos": 17,
+   "veiculos": 18,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-18T23:56:48Z",
    "link": "https://www.gazetadopovo.com.br/mundo/trump-diz-que-algo-muito-dramatico-ocorrera-em-cuba-em-ate-dois-anos/",
@@ -175,7 +232,7 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Ameaças intervencionistas de Trump contra Cuba geram tensão regional.",
+    "motivo": "Declarações intervencionistas de Trump sobre Cuba geram tensão regional.",
     "soma": 4
    }
   },
@@ -251,20 +308,6 @@
    ]
   },
   {
-   "manchete": "3 Universidades Federais têm editais abertos para Mestrados em Educação",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-19T21:08:41Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbEg1bi10WE9xenRXV0l0VlBYcW9DaENUdDh2cHRsUV8xZ0xYRlIwZm1FTVRHSHg0bFhhUVBLMzZ1eDdQU1lqb19FZDZCaEp5MTA0ZmJrNmZMWHAtODdnWk4xV29IaUY3UDVsYWd5MVVPYVFuRmRCcFA4d21XRGhRLUtncXZGS0hCT3Q4dWg2emQ5ajg5ZlU4R3F3?oc=5",
-   "editoria": "educacao",
-   "nota": 3,
-   "esquentou": false,
-   "lente": []
-  },
-  {
    "manchete": "Ronda PAT — Fronteira Oeste | Rio Uruguai ultrapassa cotas de inundação em Itaqui e São Borja; Cemaden mantém alerta de risco alto para a região",
    "secoes": [
     "C-pesquisa"
@@ -297,22 +340,6 @@
    ]
   },
   {
-   "manchete": "Ocupação em supermercado Muffato contra a fome tem tumulto e mobiliza a polícia em Curitiba",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-19T21:08:41Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFpSNWNRSXdrOW9CR3BYcXhwWnRfUF9vVGJnSk5UT09zVW9ESm5aYkhHM0xXcWVzdGJzUGdnd1R5Y2ZlTzhWRzdFYzNpYWxwQTZjQk9DRnJjN0YyTXFKVGZKZDZYX0VZd2xEWkVzbl9hYTNjY19tYnRYLXFRTkhOaGxZOUU5bjIzSHBLcEU0WmJrYjVxdkdaanY0WGVqMHhsOEM0ZUNfWkRmTG8zc1VBTndCbGs3bGs?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "fome"
-   ]
-  },
-  {
    "manchete": "Lula emerges from G20 as Trump’s counterweight in the Americas",
    "secoes": [
     "A"
@@ -327,6 +354,20 @@
    "lente": [
     "trump"
    ]
+  },
+  {
+   "manchete": "3 Universidades Federais têm editais abertos para Mestrados em Educação",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-19T21:08:41Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbEg1bi10WE9xenRXV0l0VlBYcW9DaENUdDh2cHRsUV8xZ0xYRlIwZm1FTVRHSHg0bFhhUVBLMzZ1eDdQU1lqb19FZDZCaEp5MTA0ZmJrNmZMWHAtODdnWk4xV29IaUY3UDVsYWd5MVVPYVFuRmRCcFA4d21XRGhRLUtncXZGS0hCT3Q4dWg2emQ5ajg5ZlU4R3F3?oc=5",
+   "editoria": "educacao",
+   "nota": 3,
+   "esquentou": false,
+   "lente": []
   },
   {
    "manchete": null,
@@ -397,45 +438,13 @@
    "nota": 2,
    "esquentou": false,
    "lente": []
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "roca",
-   "nota": 2,
-   "esquentou": false,
-   "lente": []
   }
  ],
  "rebaixados": [
   {
-   "manchete": "Fux valida acordo entre DF e governo federal para salvar BRB",
-   "veiculos": 20,
-   "veiculos_3h": 14,
-   "na_pauta_desde": "2026-12-19T22:19:38Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Acordo envolvendo bancos públicos e o Distrito Federal.",
-    "soma": 3
-   }
-  },
-  {
    "manchete": "Desempenho nas eleições e escândalo do INSS fazem PDT perder espaço no governo",
-   "veiculos": 6,
-   "veiculos_3h": 6,
+   "veiculos": 7,
+   "veiculos_3h": 7,
    "na_pauta_desde": "2026-12-19T21:08:41Z",
    "esquentou": false,
    "ia": {
@@ -487,9 +496,9 @@
    }
   },
   {
-   "manchete": "Mpox: Governo inicia distribuição de 25 mil novas doses da vacina",
-   "veiculos": 35,
-   "veiculos_3h": 3,
+   "manchete": "Estado de São Paulo recebe 3.000 frascos de vacina contra mpox",
+   "veiculos": 39,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-18T22:09:20Z",
    "esquentou": false,
    "ia": {
@@ -500,49 +509,13 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Distribuição de vacinas pelo SUS.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
-   "veiculos": 5,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-19T19:08:55Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Revisão judicial de crime corporativo.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "O governador de São Paulo, Tarcísio de Freitas, esteve em Mogi das Cruzes na manhã deste sábado (19) para acompanhar a situação das famílias atingidas pelas enchentes provocadas pelo transbordamento do Rio Tietê. Após se reunir com a prefeita Mar",
-   "veiculos": 5,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-19T17:07:34Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Atuação de governador em tragédia climática local.",
+    "motivo": "Chegada de vacinas contra mpox em São Paulo.",
     "soma": 3
    }
   },
   {
    "manchete": "Campanha Natal Sem Fome já recebeu 23 toneladas de alimentos e entregas começam neste sábado (19); veja onde doar na Paraíba",
-   "veiculos": 6,
+   "veiculos": 7,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-19T12:07:48Z",
    "esquentou": false,
@@ -560,7 +533,7 @@
   },
   {
    "manchete": "Bolsonaro aciona STF para ceia de Natal com lista restrita de familiares",
-   "veiculos": 19,
+   "veiculos": 20,
    "veiculos_3h": 10,
    "na_pauta_desde": "2026-12-19T14:08:38Z",
    "esquentou": false,
@@ -579,7 +552,7 @@
   {
    "manchete": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
    "veiculos": 5,
-   "veiculos_3h": 5,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-19T19:08:55Z",
    "esquentou": false,
    "ia": {
@@ -593,6 +566,60 @@
     "motivo": "Ações militares dos EUA na América Latina.",
     "soma": 2
    }
+  },
+  {
+   "manchete": "Ex-ministro do TCU é preso em Brasília por perseguição e ameaça após atrito em parque",
+   "veiculos": 5,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-19T21:08:41Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
+    "I": 1,
+    "V": 1,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Prisão de ex-ministro por perseguição e ameaça.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Ascienden a 12 los fallecidos por las fuertes lluvias de El Niño en la costa de Ecuador",
+   "veiculos": 6,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-19T05:46:11Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 1,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Mortes por chuvas do El Niño na costa do Equador.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Argentina-Rusia: del vínculo estratégico a los posicionamientos del gobierno de Javier Milei- Por Emilia Trabucco",
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-19T22:19:38Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 0,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Análise de política externa da Argentina.",
+    "soma": 1
+   }
   }
  ],
  "obrigatorios": [
@@ -602,7 +629,7 @@
     "A",
     "B"
    ],
-   "veiculos": 19,
+   "veiculos": 20,
    "veiculos_3h": 6,
    "na_pauta_desde": "2026-12-18T20:39:18Z",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWsyLTZpcXFpU1hCX3AyUGkycWEtWUVyN0RzR2VUMGhGcmFWQjVHLVZSb1lDNzNaeHBuVTlJajk4X0JMTE96dUZCQV9DYjBEQlVGYy1hU0IwRVJCb3dXTWNlRmZnaV9rN19WOEN1NzlxTk9RdkVMZ21YZUVQN0hvWjBwVjlPMDhTa2tXWHVMTXAtcU5kNkhwTlRUei1WZThib28zbGtud29tem5COFZMSzVud3ZWQy1TV21J?oc=5",
@@ -660,8 +687,8 @@
     "A",
     "B"
    ],
-   "veiculos": 14,
-   "veiculos_3h": 7,
+   "veiculos": 12,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-19T19:08:55Z",
    "link": "https://revistaforum.com.br/esporte/gabriel-medina-quarto-titulo-mundial-surfe/",
    "editoria": "gerais",
@@ -832,8 +859,8 @@
     "A",
     "B"
    ],
-   "veiculos": 43,
-   "veiculos_3h": 5,
+   "veiculos": 47,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-18T20:39:18Z",
    "link": "https://www.congressoemfoco.com.br/noticia/132659/na-filiacao-de-boulos-e-erika-lula-defende-fim-do-fundo-eleitoral",
    "editoria": "politica",
@@ -904,14 +931,14 @@
    "triagem": "candidato"
   },
   {
-   "manchete": null,
+   "manchete": "Notícias Ao Vivo do Brasil e do Mundo",
    "secoes": [
     "A"
    ],
-   "veiculos": 0,
+   "veiculos": 1,
    "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
+   "na_pauta_desde": "2026-12-19T22:35:02Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFVveGJJMm1ySlF5RmZuX3lwTnlHQ1dxbU9PUU1OZEEwZTIwYmtZcDhyQkZrelVTYmVORDNhN0FGQmpJQUtVV0Y4bXJJMVc1QVNhN1pjX0ViZFZNM2FZcE5fSERLOGs4SS1za0ZmT1NDZjNaUTJoUXNkeUoxMmtkT3R4cnctMWVwSHNqazZIYklVODRsb1dZNDJHVV80NGh4?oc=5",
    "editoria": "gerais",
    "nota": 1,
    "parceiro": {
@@ -985,7 +1012,7 @@
     "A"
    ],
    "veiculos": 1,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-19T21:08:41Z",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbEg1bi10WE9xenRXV0l0VlBYcW9DaENUdDh2cHRsUV8xZ0xYRlIwZm1FTVRHSHg0bFhhUVBLMzZ1eDdQU1lqb19FZDZCaEp5MTA0ZmJrNmZMWHAtODdnWk4xV29IaUY3UDVsYWd5MVVPYVFuRmRCcFA4d21XRGhRLUtncXZGS0hCT3Q4dWg2emQ5ajg5ZlU4R3F3?oc=5",
    "editoria": "educacao",
@@ -1042,7 +1069,7 @@
     "A"
    ],
    "veiculos": 4,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-19T22:19:38Z",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT3pqWnc0OElhNzNpSElVbnVBeV8yTWI2QkRTTGlfMWlPZnZyaEJaMU5fc0g4el9VM3JoNGZEd1hIdVoyQjJZNDkxS3VNNGlwanJCTGV5MlphSGNZSGF3ZUE5UVR4Y3FudHZLWXNFaHdseWxDVW5SUTdjV3FLNGdqLUh5a2plN2xIaGJibnpoRHZObFJrWWcwcFJjMGhpcE5jai1rNjZITEZyeWhjMFpJNXY5LVk5Qm9meUlSWUF4Vi1lWGh2VDlv?oc=5",
    "editoria": "educacao",
@@ -1115,34 +1142,28 @@
  ],
  "descartados_mais_quentes": [
   {
-   "manchete": "Salário mínimo deve ser de R$ 1.743 em 2027, com aumento de R$ 122",
-   "veiculos": 69,
+   "manchete": "Sisu 2027: inscrições começam em 19 de janeiro",
+   "veiculos": 52,
    "veiculos_3h": 4,
-   "motivo": "repetido (20261211-0930-minimo-1743-inpc)"
+   "motivo": "sem editoria"
   },
   {
    "manchete": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
-   "veiculos": 53,
-   "veiculos_3h": 6,
+   "veiculos": 50,
+   "veiculos_3h": 5,
    "motivo": "fora: crime ou tragedia (muerte)"
   },
   {
-   "manchete": "Deslizamento de terra deixa 19 mortos e 13 desaparecidos nos andes do Peru",
-   "veiculos": 27,
-   "veiculos_3h": 4,
-   "motivo": "fora: crime ou tragedia (mortos)"
-  },
-  {
    "manchete": "Moraes reduz penas de mais 40 condenados por atos golpistas, e total chega a 107",
-   "veiculos": 24,
+   "veiculos": 25,
    "veiculos_3h": 5,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Nikolas diz não ver 'sentido' no caminho escolhido por Eduardo, Carlos e Jair Renan Bolsonaro",
+   "manchete": "Neymar chama Nikolas Ferreira de 'futuro presidente' durante festa em São Paulo",
    "veiculos": 20,
-   "veiculos_3h": 13,
-   "motivo": "sem editoria"
+   "veiculos_3h": 6,
+   "motivo": "fora: esporte (atacante)"
   },
   {
    "manchete": "MPF processa influenciador e redes sociais por discurso de ódio contra deputada Ana Elisa",
@@ -1151,27 +1172,33 @@
    "motivo": "repetido (20261219-1430-mpf-ana-elisa-redes)"
   },
   {
-   "manchete": "Neymar chama Nikolas Ferreira de 'futuro presidente' durante festa em São Paulo",
-   "veiculos": 19,
-   "veiculos_3h": 6,
-   "motivo": "fora: esporte (atacante)"
-  },
-  {
-   "manchete": "Lula elige al asesor presidencial Audo Faleiro como nuevo canciller",
-   "veiculos": 18,
-   "veiculos_3h": 2,
-   "motivo": "sem editoria"
-  },
-  {
    "manchete": "Lula participa de live amanhã em meio à expectativa sobre anúncios de Ministérios",
    "veiculos": 17,
    "veiculos_3h": 6,
    "motivo": "sem editoria"
   },
   {
+   "manchete": "Inundações causadas pelo El Niño deixam 11 mortos e 12 desaparecidos no Equador",
+   "veiculos": 17,
+   "veiculos_3h": 3,
+   "motivo": "fora: crime ou tragedia (mortos)"
+  },
+  {
    "manchete": "Show de Shakira é cancelado em Balneário Camboriú",
    "veiculos": 16,
    "veiculos_3h": 5,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Governo francês mobiliza 70 mil policiais para proibir protestos contra aumento do custo de vida",
+   "veiculos": 13,
+   "veiculos_3h": 5,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "AGU cobra R$ 3,14 milhões de Meta e TikTok por anúncios de bets",
+   "veiculos": 13,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   }
  ]
