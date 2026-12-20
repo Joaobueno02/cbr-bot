@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-20T06:38:22Z",
- "pauta_quando": "2026-12-20T06:38:21Z",
+ "quando": "2026-12-20T07:08:28Z",
+ "pauta_quando": "2026-12-20T07:08:27Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,26 +9,26 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 15,
-  "falhas_antes": null,
-  "pedidos_hoje": 4
+  "avaliados_agora": 4,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 6
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
  "total_assuntos": 129,
- "novos_3h": 3,
- "esquentaram": 4,
+ "novos_3h": 2,
+ "esquentaram": 2,
  "candidatos": [
   {
    "manchete": "Salário mínimo sobe para R$ 1.743 em janeiro, confirma governo",
    "secoes": [
     "B"
    ],
-   "veiculos": 19,
+   "veiculos": 13,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-20T01:13:55Z",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORHdUWG5sVGloakdMUmp5bkc5RDJPdTk0RFR4NERJTG1uZDBHclZVWHBVV1lTTHdueXF5bE5yS2NVTUkyTkw3MWZ6WktLb0FUYmdsTHBfYU1EUzBSNkpMR1IwcVRJM0kwZm9JbmJqeUFoRko5d203NmVCR0VVNUtmamVJdUpaeHF5SFlWemtpTl96Z3pGMmc?oc=5",
    "editoria": "economia",
-   "nota": 6,
+   "nota": 5,
    "esquentou": false,
    "lente": [
     "salario"
@@ -46,13 +46,40 @@
    }
   },
   {
+   "manchete": "Lula critica emendas parlamentares aprovadas no orçamento: \"É quase um assalto\"",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 22,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-19T06:30:13Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRk9hQk11cFFoc0ZMcmsxeHN2UlhaTDl1aE0yS3F2ZUtmVTVLNjlEWU1fdjk1MVZwcWJaQmdrN3AyVnVhVnhKMUZScFI2RjdjcXl4U24zOFB3TnU5YW1oY0ZOTmEtbkU5dWxjT1Zvek5ZbG1NRGV6Sm5wNjVUODM5M0tOVkR1enNVcXRlMnlBRmpEa1VHQm9ibFdGaXJBa3NRM2JKSjE1LXRHbVNQOEExSnVYSkw?oc=5",
+   "editoria": "politica",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "orcamento"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 3,
+    "V": 3,
+    "P": 3,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Lula critica emendas duramente; atinge o coração do orçamento federal e gera grande debate.",
+    "soma": 6
+   }
+  },
+  {
    "manchete": "Presidente de Cuba promete \"o inferno na terra\" a eventual agressor após ameaças de Trump",
    "secoes": [
     "B",
     "D-america_latina"
    ],
    "veiculos": 39,
-   "veiculos_3h": 3,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-19T19:08:55Z",
    "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/presidente-de-cuba-diz-que-transformara-pais-em-inferno-na-terra-para-eventuais-invasores.shtml",
    "editoria": "america_latina",
@@ -70,32 +97,6 @@
     "repetido": false,
     "risco": "",
     "motivo": "Ameaças dos EUA e resposta de Cuba geram grande repercussão internacional.",
-    "soma": 6
-   }
-  },
-  {
-   "manchete": "MLB entra em supermercado e reivindica cestas básicas em Maceió",
-   "secoes": [
-    "B",
-    "D-terra"
-   ],
-   "veiculos": 8,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-19T19:08:55Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRU4zb3FLWlZMVFpQU2t4Ylptc2RLaGJnTGNvODV1UjM2Zkk3UUh3Q0pxUUNIR0F5NXhUajBVRXlZekRYTDVGb25LR1lyUWYzT0JYVUI2WlBCeTR2R2lDMzcwTUpUd1R3ZXQ0TW5CNkVvS0tMY2ZGZEpHeVpoVHY5cnJ3WWhmQW1vNl9JeXVoZ2lOZmhMcEUwcFFCaVF5QW0zdTFBVE9KVDdJcnl0bDZzV1I3UzBkYjBrbEE3OTA5cw?oc=5",
-   "editoria": "roca",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "roca",
-    "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "reels",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ação direta do MLB por alimentos mobiliza base e expõe a fome.",
     "soma": 6
    }
   },
@@ -128,11 +129,41 @@
    }
   },
   {
+   "manchete": "Mudanças no INSS em 2027: veja novas regras de aposentadoria, reajuste do piso e biometria",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-20T01:13:55Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRUZWSjR1VGRBbnphaTVyX3hmYXBGU3h0SzUwVXlobEFLSHA5RTcwcWxRWWxJc3lrcHNuTGVRUWh5dGNCTEV0RUlBYW9WWFlBblUyOFZXcVMxVmI3aGJqbldoSHJmeE8xaTNOV0t6c1daY2p5VG9yYmVwbzRRSGg4cFNGU1dYV3gzZ0RiVE8wOGFuRHp2RkZLSUJ4MlJHc2RJalVkYUVFTnBwa0plVTA0ODVCUW9PM1dZa2YzNVBfai1mdm10OGFiMlVB?oc=5",
+   "editoria": "economia",
+   "nota": 7,
+   "esquentou": false,
+   "lente": [
+    "aposentad",
+    "inss",
+    "piso",
+    "reajuste"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 2,
+    "P": 3,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Mudanças no INSS impactam aposentados e trabalhadores de forma profunda.",
+    "soma": 5
+   }
+  },
+  {
    "manchete": "STF mantém início da reforma tributária para janeiro de 2027",
    "secoes": [
     "B"
    ],
-   "veiculos": 36,
+   "veiculos": 48,
    "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-19T12:07:48Z",
    "link": "https://www.gazetadopovo.com.br/economia/governo-propoe-adiar-reforma-tributaria-marco-2027/",
@@ -153,62 +184,12 @@
    }
   },
   {
-   "manchete": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 18,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-19T12:07:48Z",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": true,
-   "lente": [],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Reforma tributária e adiamento de impostos afetam o bolso e preços.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "EUA intensificam pressão sobre Cuba; Havana se prepara para possível invasão militar",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 6,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-19T19:08:55Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNelJGRHZpWV9Hc01penlmaC0tRnpWU2dOVzVKSU9ac0MtY2xoM192ZG9ZYnZoT21remRlVW80c1haWUw3Z2RQc2ZPTElDYXJDd0ljb2FySDZRVEdISHFyM3g5cFlETVJGT3d5OWgwWnJpZ3M3OXpRT1E1eFpzZE5Fd0gzSkthaWFJOUlLZDhJTHpvZm1kd1V5QVo0Y2NxcHBtV0FiUG50QjZFUTk5QVd0dmJuWmkzN2djWW80RnRVRHhSWnBnb2c?oc=5",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": true,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Tensão crescente entre EUA e Cuba mobiliza a geopolítica regional.",
-    "soma": 5
-   }
-  },
-  {
    "manchete": "INSS começa a pagar os benefícios de dezembro no dia 22; veja a data pelo final do seu cartão",
    "secoes": [
     "B",
     "C-nacional"
    ],
-   "veiculos": 5,
+   "veiculos": 6,
    "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-20T06:38:21Z",
    "link": "https://www.metropoles.com/vida-e-estilo/horoscopo/horoscopo-2026-confira-a-previsao-de-hoje-20-12-para-seu-signo",
@@ -231,12 +212,39 @@
    }
   },
   {
+   "manchete": "Michelle Bolsonaro é diplomada no Senado sob gritos de “presidiário”",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 6,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-19T12:07:48Z",
+   "link": "https://www.diariodocentrodomundo.com.br/michelle-bolsonaro-e-vaiada-e-ouve-gritos-de-presidiario-durante-diplomacao-no-df/",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "bolsonar"
+   ],
+   "ia": {
+    "editoria": "eleicoes",
+    "I": 2,
+    "V": 3,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Diplomação de Michelle Bolsonaro com protestos gera forte engajamento e polarização eleitoral.",
+    "soma": 5
+   }
+  },
+  {
    "manchete": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de ônibus no 2º turno",
    "secoes": [
     "B"
    ],
    "veiculos": 7,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-20T01:13:55Z",
    "link": "https://www.diariodocentrodomundo.com.br/flavio-e-prefeito-de-salvador-sao-alvo-de-acao-por-corte-de-onibus-nas-eleicoes/",
    "editoria": "eleicoes",
@@ -257,36 +265,45 @@
     "motivo": "Abuso eleitoral com transporte público afeta diretamente o direito de voto.",
     "soma": 4
    }
-  },
-  {
-   "manchete": "La motosierra de Javier Milei no encontró el paraíso: Argentina no sale del ciclo de crisis",
-   "secoes": [
-    "C-internacional"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-20T06:38:21Z",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMFVFdF9TaGFrU0tMREl6Zzc4ck5JREVRMHVCN2xrNDZKZ0tZM01WQkIzM3h4aEU3Q1JZQUx6eU5KT2ZwSC1Tb3hoWWtWRnFQMFN3cDhHR3h5ZThIN2hkeTVpdG9OaE1SRVpGYVdDam53M2w1T0pSTlVBSmxfdWlNSEw4WkNubG410gGIAUFVX3lxTFAtVEhXVWpHSEpSLWpQakpQY0FFZUhCREFyV2ZGNTB4czV0UGhLT0oycjNaN05SNzdnNVg4YmFzTURsMzlfWkQwSm9zcUFybm9aeDFfR25NV1ZXYnNPMFdISEZiME1pQ1NjcTlWN0hCQlFLWG5Fdi1yUFVUMlQtU1V3QmpOajRVY24?oc=5",
-   "editoria": "america_latina",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Fracasso do plano econômico de Milei na Argentina.",
-    "soma": 4
-   }
   }
  ],
  "rebaixados": [
+  {
+   "manchete": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste",
+   "veiculos": 4,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-20T07:08:27Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "saude",
+    "I": 2,
+    "V": 1,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Vitória do SUS e redução de mortalidade materna no Nordeste, excelente para destacar políticas públicas.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Zapatistas join Mexico’s searching mothers in historic march for the disappeared",
+   "veiculos": 7,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-20T06:38:21Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 1,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Marcha histórica de zapatistas e mães no México por desaparecidos mobiliza solidariedade internacional.",
+    "soma": 3
+   }
+  },
   {
    "manchete": "El año terrible de los cubanos, entre el cerco de Trump y la incertidumbre: “Tengo 80 años y nunca vi nada parecido”",
    "veiculos": 2,
@@ -306,38 +323,20 @@
    }
   },
   {
-   "manchete": "EDITORIAL | O QUE A FOLHA PENSA | A onda dos juízes superpoderosos atingiu seu apogeu antes de arrebentar no escândalo do Banco Master. Lula foi uma das exceções que escaparam à teia de Vorcaro, e por isso deveria se distanciar dos magistrados",
-   "veiculos": 1,
-   "veiculos_3h": 1,
+   "manchete": "Campanha Natal Sem Fome já recebeu 23 toneladas de alimentos e entregas começam neste sábado (19); veja onde doar na Paraíba",
+   "veiculos": 8,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-20T06:38:21Z",
    "esquentou": false,
    "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Editorial sobre poder do STF e relações perigosas com o caso Master.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Las inundaciones por El Niño provocaron el desplazamiento de más de 8.000 familias indígenas del Chaco paraguayo: “El hambre apremia”",
-   "veiculos": 2,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-20T06:38:21Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
+    "editoria": "roca",
     "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Deslocamento e fome de indígenas no Paraguai devido a eventos climáticos.",
+    "motivo": "Ação social importante contra a fome, foco regional na Paraíba.",
     "soma": 3
    }
   },
@@ -415,7 +414,7 @@
   },
   {
    "manchete": "Reportan al menos 11 muertos por inundaciones asociadas a El Niño en Ecuador",
-   "veiculos": 8,
+   "veiculos": 7,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-19T05:46:11Z",
    "esquentou": false,
@@ -432,38 +431,20 @@
    }
   },
   {
-   "manchete": "Marco Rubio admite que mudança política em Cuba \"levará tempo\"",
-   "veiculos": 3,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-20T06:38:21Z",
-   "esquentou": false,
+   "manchete": "Exclusive | Three People Rescued After U.S. Strike on Suspected Drug Boat",
+   "veiculos": 7,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-19T19:08:55Z",
+   "esquentou": true,
    "ia": {
-    "editoria": "america_latina",
-    "I": 1,
+    "editoria": "fora",
+    "I": 0,
     "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Declaração de Marco Rubio sobre política externa dos EUA em Cuba.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "CIT Floripa - SC abre 27 vagas para pesquisadores de campo com foco em estudantes",
-   "veiculos": 3,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-20T06:38:21Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "educacao",
-    "I": 1,
-    "V": 0,
     "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Vagas pontuais para pesquisa em Florianópolis têm baixo impacto geral.",
+    "motivo": "Caso policial militar internacional sem relevância para a pauta social brasileira.",
     "soma": 1
    }
   }
@@ -471,21 +452,21 @@
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
+   "manchete": "Salário mínimo de 2027 deve chegar a R$ 1.743",
+   "veiculos": 47,
+   "veiculos_3h": 1,
+   "motivo": "repetido (20261211-0930-minimo-1743-inpc)"
+  },
+  {
    "manchete": "Nota de pesar da Codevasf pelo falecimento de Eliseu Alves, ex-presidente da Companhia e um dos fundadores da Embrapa",
-   "veiculos": 44,
-   "veiculos_3h": 3,
+   "veiculos": 45,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Acordo entre União, DF e Caixa visa salvar o BRB",
-   "veiculos": 42,
+   "veiculos": 40,
    "veiculos_3h": 4,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Moraes reduz penas de mais 40 condenados por atos golpistas, e total chega a 107",
-   "veiculos": 32,
-   "veiculos_3h": 0,
    "motivo": "sem editoria"
   },
   {
@@ -495,8 +476,26 @@
    "motivo": "fora: esporte (neymar)"
   },
   {
-   "manchete": "Inundações agravadas pelo El Niño matam 11 e deixam 12 desaparecidos no Equador",
+   "manchete": "Boulos, Erika Hilton e mais 13 ex-PSOL se filiam ao PT em ato com Lula em São Bernardo do Campo",
+   "veiculos": 29,
+   "veiculos_3h": 0,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Lula fará transmissão ao vivo com André Janones neste domingo, às 11h",
    "veiculos": 19,
+   "veiculos_3h": 0,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Romênia culpa Rússia por ataques a navios no mar Negro",
+   "veiculos": 18,
+   "veiculos_3h": 0,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Inundações agravadas pelo El Niño matam 11 e deixam 12 desaparecidos no Equador",
+   "veiculos": 18,
    "veiculos_3h": 0,
    "motivo": "fora: crime ou tragedia (desaparecid)"
   },
@@ -509,24 +508,6 @@
   {
    "manchete": "Gilmar marca audiência sobre reparação de danos da tragédia de Brumadinho",
    "veiculos": 15,
-   "veiculos_3h": 0,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Medina vence nas quartas de final de Pipe Masters e conquista o tetracampeonato mundial de surfe",
-   "veiculos": 13,
-   "veiculos_3h": 0,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Lula adia live com anúncio de ministros e remarca transmissão para domingo (20)",
-   "veiculos": 13,
-   "veiculos_3h": 0,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Governo Trump quer deportar mais de 4 mil refugiados somalianos",
-   "veiculos": 11,
    "veiculos_3h": 0,
    "motivo": "sem editoria"
   }
