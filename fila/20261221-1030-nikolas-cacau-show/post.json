@@ -1,5 +1,5 @@
 {
-  "status": "renderizar",
+  "status": "renderizado",
   "formato": "unico",
   "reels": true,
   "editoria": "politica",
@@ -111,15 +111,38 @@
     "onda": 2
   },
   "render": {
-    "quando": "2026-12-21T13:37:35Z",
-    "artes": [],
+    "quando": "2026-12-21T13:40:12Z",
+    "artes": [
+      {
+        "arquivo": "arte-1.jpg",
+        "ok": true,
+        "tamanho": 60,
+        "topo_bloco": 815,
+        "fontes_ok": true,
+        "fontes": [
+          "Fraunces",
+          "Archivo",
+          "Unbounded"
+        ]
+      }
+    ],
     "avisos": [],
-    "erro": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fb1e1467f10>",
-    "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/cbr-bot/cbr-bot/bot/render.py\", line 280, in processar\n    meta = baixar_foto(post[\"foto_url\"], pasta / \"foto.jpg\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/cbr-bot/cbr-bot/bot/render.py\", line 48, in baixar_foto\n    im = Image.open(io.BytesIO(dados))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py\", line 3715, in open\n    raise UnidentifiedImageError(msg)\nPIL.UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fb1e1467f10>\n"
+    "foto": {
+      "largura": 1984,
+      "altura": 1223,
+      "aviso": null
+    },
+    "story": "story.jpg",
+    "reels": {
+      "video": "reels.mp4",
+      "capa": "capa.jpg",
+      "animado": true,
+      "trilha": "politica.m4a"
+    }
   },
   "design_auto": {
-    "quando": "2026-12-21T13:31:55Z",
-    "render_quando": "2026-12-21T13:31:30Z",
+    "quando": "2026-12-21T13:40:30Z",
+    "render_quando": "2026-12-21T13:40:12Z",
     "graves": 0,
     "avisos_gerais": [],
     "texto": {
