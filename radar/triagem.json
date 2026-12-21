@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-21T01:07:37Z",
- "pauta_quando": "2026-12-21T01:07:36Z",
+ "quando": "2026-12-21T02:42:11Z",
+ "pauta_quando": "2026-12-21T02:42:09Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,51 +8,23 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 14,
-  "falhas_antes": null,
-  "pedidos_hoje": 1
+  "modelo": "gemini-3.8-flash",
+  "avaliados_agora": 13,
+  "falhas_antes": "gemini-3.5-flash-lite: resposta ilegível (JSONDecodeError)",
+  "pedidos_hoje": 3
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 149,
- "novos_3h": 8,
- "esquentaram": 2,
+ "total_assuntos": 147,
+ "novos_3h": 7,
+ "esquentaram": 0,
  "candidatos": [
-  {
-   "manchete": "TSE aceita Investigação contra prefeito de Salvador e Flávio Bolsonaro por frota de ônibus",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 70,
-   "veiculos_3h": 20,
-   "na_pauta_desde": "2026-12-20T01:13:55Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno-flavio-bolsonaro-e-prefeito-sao-alvos.shtml",
-   "editoria": "eleicoes",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "bolsonar",
-    "flavio"
-   ],
-   "ia": {
-    "editoria": "eleicoes",
-    "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Investigação eleitoral atinge Flávio Bolsonaro e prefeito de Salvador.",
-    "soma": 6
-   }
-  },
   {
    "manchete": "Novo salário mínimo de 2027 será de R$ 1.743: veja quanto passa a receber quem ganha o piso do INSS",
    "secoes": [
     "B"
    ],
-   "veiculos": 42,
-   "veiculos_3h": 11,
+   "veiculos": 40,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-20T01:13:55Z",
    "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
    "editoria": "economia",
@@ -76,115 +48,148 @@
    }
   },
   {
-   "manchete": "Escala 5x2 no agronegócio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo",
+   "manchete": "Governo federal confirma salário mínimo de R$ 1.743 a partir de janeiro de 2027; decreto deve sair antes do Natal",
    "secoes": [
-    "D-terra"
+    "B"
    ],
-   "veiculos": 14,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-20T06:38:21Z",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos-de-trabalho-e-aumentar-custos-de-producao-diz-estudo.ghtml",
-   "editoria": "roca",
-   "nota": 4,
-   "esquentou": true,
-   "lente": [],
+   "veiculos": 12,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-20T01:13:55Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHBmQ3V4Z0lsSUQzamotYVNkMXU5MG5IVVBRdzIxQ3NfSWZlZ3JOMzQ0TnpqOEsyLW5DYnRKR3h1R0VDQXJmS0J5cTk1VHpSWlFKOUNBZXlCQ1UzdGpZd2IwVmJ4N0h1YXNUM1FRN0dlR1Q5S2k5Mk1WRXR2ZS1SUWRGWFJxV2l4d2FTM3JvQXBnUlZtc24zME14RlNnTTQ5RWc4YnhlM3dBd1k2Q252MHF3ZERsQi1uRmlLZ2hEMERhaHlNMEE?oc=5",
+   "editoria": "politica",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "salario"
+   ],
    "ia": {
-    "editoria": "roca",
+    "editoria": "economia",
     "I": 3,
     "V": 3,
     "P": 2,
-    "formato": "reels",
+    "formato": "carrossel",
     "repetido": false,
-    "risco": "",
-    "motivo": "Trabalho no campo, jornada e emprego geram alto debate e engajamento.",
+    "risco": "repetido com id 1",
+    "motivo": "Confirmação oficial do novo valor do salário mínimo.",
     "soma": 6
    }
   },
   {
-   "manchete": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
+   "manchete": "Direitos CLT: FGTS, 13º, férias e seguro-desemprego na prática",
    "secoes": [
-    "B"
+    "C-nacional"
    ],
-   "veiculos": 7,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-20T22:52:45Z",
-   "link": "https://www.brasil247.com/poder/dino-prepara-julgamento-que-pode-limitar-poder-do-congresso-sobre-o-orcamento/",
-   "editoria": "politica",
-   "nota": 6,
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-21T02:42:09Z",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVp3VmFhdDQtOUdfY2lYWmJDSzFUVk55RUxWLXo0V3dYSFZHbF91Zmg5ZEFCS1FNUTc3aXNEN3pFbEdRODg1ZEM5U1BYYUFQbHRSTE1GX0g4VS1MNU9JbDFVcHZiRW50c0dmWU1KZEdGZFUyd1ktQnV4LS1TOWRMZTN3SmloVTVsY2NxdTZrXzRiX0txU1E?oc=5",
+   "editoria": "economia",
+   "nota": 4,
    "esquentou": false,
    "lente": [
-    "orcamento"
+    "direito",
+    "desemprego"
    ],
    "ia": {
-    "editoria": "politica",
-    "I": 3,
+    "editoria": "economia",
+    "I": 2,
     "V": 2,
     "P": 3,
-    "formato": "carrossel",
+    "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Disputa de poder entre STF e Congresso sobre o Orçamento.",
-    "soma": 5
+    "motivo": "Guia prático sobre direitos trabalhistas previstos na CLT empodera a classe contra abusos.",
+    "soma": 4
    }
   },
   {
-   "manchete": "Ministério da Fazenda vai propor ao STF o adiamento do início da reforma tributária",
+   "manchete": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
    "secoes": [
     "B"
    ],
-   "veiculos": 25,
-   "veiculos_3h": 5,
+   "veiculos": 33,
+   "veiculos_3h": 7,
    "na_pauta_desde": "2026-12-20T23:43:39Z",
-   "link": "https://vermelho.org.br/2026/12/20/governo-lula-propoe-ao-stf-estender-testes-da-reforma-tributaria-ate-marco/?utm_source=rss&utm_medium=rss&utm_campaign=governo-lula-propoe-ao-stf-estender-testes-da-reforma-tributaria-ate-marco",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/com-ferias-adiadas-ministros-do-stf-podem-julgar-adiamento-da-reforma-tributaria-nesta-semana.shtml",
    "editoria": "politica",
    "nota": 4,
    "esquentou": false,
    "lente": [],
    "ia": {
     "editoria": "economia",
-    "I": 3,
+    "I": 2,
     "V": 2,
     "P": 2,
-    "formato": "carrossel",
+    "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Reforma tributária afeta economia e estados; grande repercussão.",
-    "soma": 5
+    "motivo": "Julgamento no STF define prazos e rumos da reforma tributária sobre o consumo.",
+    "soma": 4
    }
   },
   {
-   "manchete": "Sisu 2027 abre inscrições em janeiro e permite usar notas de até três edições do Enem",
+   "manchete": "Lula llama a crear un «bloque fuerte» en Suramérica para defender sus intereses - EFE",
    "secoes": [
     "B"
    ],
-   "veiculos": 18,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-20T01:13:55Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRTN2b0dJTFlrSVRyTjJ1WER4S0JZWldvS3B1czZyVmtGMThOLW1UVmRfRFhYX3ZyaWZ4NkJMMWRFYzZvUWgzSGZNUXdVQW1yZXFRcUlvMUtxWXl0cjZmSXVDUHhpMXY3SU5JdGp3SzV6QjFJbGRtZkxzWWpydlJpX3ZkZWxwRWpOSUNGRDlDZW1WMm1fNmhGZkNVRkFvVzdkdWhoNlJ0aUc3VHowRWZDMEdmZXg?oc=5",
-   "editoria": "educacao",
+   "veiculos": 5,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-20T19:26:29Z",
+   "link": "https://www.telesurtv.net/lula-bloque-fuerte-intereses-sudamerica/",
+   "editoria": "saude",
    "nota": 4,
    "esquentou": false,
-   "lente": [],
+   "lente": [
+    "sus"
+   ],
    "ia": {
-    "editoria": "educacao",
-    "I": 3,
+    "editoria": "america_latina",
+    "I": 2,
     "V": 2,
     "P": 2,
-    "formato": "carrossel",
+    "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Sisu afeta milhares de estudantes que buscam acesso ao ensino superior.",
-    "soma": 5
+    "motivo": "Proposta de integração sul-americana visa fortalecer soberania dos países frente às potências imperialistas.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Entidades pedem a Lula taxação de ultraprocessados e mais verba para agroecologia",
+   "secoes": [
+    "B",
+    "C-nacional",
+    "D-terra"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-21T01:07:36Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/entidades-pedem-a-lula-taxacao-de-ultraprocessados-e-mais-verba-para-agroecologia.shtml",
+   "editoria": "roca",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "taxacao"
+   ],
+   "ia": {
+    "editoria": "roca",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Entidades defendem agroecologia popular e cobram tributação pesada sobre grandes corporações de ultraprocessados.",
+    "soma": 4
    }
   },
   {
    "manchete": "Rubio diz que mudança em Cuba “tomará tempo”; Waltz cita caso Maduro e fala em ação “não só militar”",
    "secoes": [
-    "B",
     "D-america_latina"
    ],
    "veiculos": 5,
-   "veiculos_3h": 2,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-20T01:13:55Z",
    "link": "https://www.gazetadopovo.com.br/mundo/rubio-diz-que-mudanca-em-cuba-tomara-tempo-waltz-cita-caso-maduro-e-fala-em-acao-nao-so-militar/",
    "editoria": "america_latina",
@@ -229,17 +234,43 @@
    }
   },
   {
-   "manchete": "Cleitinho critica benefícios de deputados federais e anuncia PEC para submeter privilégios de governadores à consulta popular",
+   "manchete": "Manifestantes invadem supermercado e exigem cestas básicas",
+   "secoes": [
+    "B",
+    "D-terra"
+   ],
+   "veiculos": 7,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-20T19:26:29Z",
+   "link": "https://www.poder360.com.br/poder-brasil/manifestantes-ocupam-supermercados-e-exigem-kit-ceias-para-o-natal/",
+   "editoria": "roca",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "cuidar criminalização do movimento social",
+    "motivo": "Ação contra a fome expõe contradições da miséria frente aos lucros das grandes redes.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "STF condena ex-assessor de Moraes a 11 anos e 4 meses de prisão por vazamento de mensagens",
    "secoes": [
     "B"
    ],
-   "veiculos": 6,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-20T21:08:13Z",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSEpLa0oyNzE2ZlJyc1M2NXl2UktuU3NGU1hqMng4M1RFUnJoc3hHUHVqc3JMdmttb1djZE1FUUJHTmRCX2tyd0x0QUNXV3lZUTZwTmthZVdxQ29fMEt0ajJhaE1LOG12a3B5Z0FjWHg0OTVoZ0pGUWZJb3ZLTzVPdnFhbk9FWVdGb1diR1BWbkNUa2ZKZHVic1NXZWxvb19uQWFhUWx5U2NodE9wdF8xbXFOclJ3WTJpbW9CRkR0dXU0YWI2ZTZhbm1Id29MMVB4ZUppMXl4Y3lrWFZXQ3JZVFJLLWYwVFFKcEttSEtpX3FXUE02eVducnh3?oc=5",
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-21T02:42:09Z",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcjE4YTdtV0JNVmEwTXc1cFpUSTJYYjFqVDcyeU5zNFRPSmhrN0JsMk82VWltSFdsaUU2cXV0N0lDRExuMnI2SWp4MXl6OWtuLXpGem1jZ0JaTkVzdTFRVFhXRXNMVWY2ajhuREpDX0JvX3htRWNITnZIU1lpNzhkNTRUSzZmTDJ5NE00OHpjUElMY29vaUNVaVp2WldiaHp6SWdFUS04WWlHNWFmR3JORmE0R0ZJYUF5a3JvYXZSZzZ5MERSeVJ5bTJ6NDBFV0RybWxhRkRDMHF1N2s40gHrAUFVX3lxTE9rT2NBMmpKSWVHLVkwX19ud0g0d2NVLVFnd0Z2WGhXQTk0djlmNUJienpQbzlhdXE3bVMtbXhsZ2U2eVg5LUNvSi1pNlBTOXRocUYwVkRVX202ZFVYbFBvb1pvblNnQUtvbWJUbmtqQUVUY0t5a3RZTkN1NDQ0SjVkUG5QZ0FTTVdGNVIxbEhIMGtGNGRnRzZEVkp3QkZyOFRsanRfZklZa0YxQzFaZzFKTmRPczdUMUYtNzZKMzRWVS1WWl9CWFh6TFZHV3ZnWXlRbXlmWWJHR2QyeThqQmFjcUZSMWJWejBFbjg?oc=5",
    "editoria": "politica",
-   "nota": 5,
-   "esquentou": true,
+   "nota": 4,
+   "esquentou": false,
    "lente": [],
    "ia": {
     "editoria": "politica",
@@ -249,7 +280,89 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Críticas a privilégios e proposta de PEC.",
+    "motivo": "Condenação de ex-assessor de Moraes expõe desdobramentos de vazamentos de mensagens na corte.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Florianópolis terá greve de ônibus a partir das 9h desta segunda; veja o que foi decidido",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-21T02:42:09Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM21RTXZpd3prbGI5ZmhfLXhWQ0pDM2JXT0NiT3pWU2Y5UGpsVWZhWldQRkt1cktkTnpsdzAyUDdEajJwbDNuOTNPMVJyUWdDQmVzRVRqRURvVklId1pFaHluQ3M5VTYySGlQbXN3QmhiWmpqVTAtZmRjcHRwODZFUTNsMldVQjU5QjRSTE0tdTg5V3hfR3lfR3lmSmlERkZ4Yy1OYWo3SlRTZ0VWZkxLT0EtUl8za2tk?oc=5",
+   "editoria": "economia",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "greve"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Paralisação do transporte coletivo expressa luta firme da categoria por reposição e direitos.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "MLB cobra cestas básicas para famílias em situação de fome",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-20T19:26:29Z",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DV3Jqd3pwWHVHMGNwVDZIRVlMZDE1cThUUUNHVmtOakZwa3kwRGFEVnRPV3VCdEhhU08wOFBXMVJRcEtabGowV3hENlZkTG1seGt2b0RlWEoxT2F1WGkwaWgtQWtuUk3SAWdBVV95cUxPQ1dyand6cFh1RzBjcFQ2SEVZTGQxNXE4VFFDR1ZrTmpGcGt5MERhRFZ0T1d1QnRIYVNPMDhQVzFSUXBLWmxqMFd4RDZWZExtbHhrdm9EZVhKMU9hdVhpMGloLUFrblJN?oc=5",
+   "editoria": "roca",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "fome"
+   ],
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Luta legítima do MLB contra a fome evidencia descaso histórico com as famílias vulneráveis.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Movimento aliado do MST invade atacarejo em Natal às vésperas do Natal e exige cestas básicas",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-20T22:52:45Z",
+   "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/movimento-de-esquerda-invade-40-supermercados-para-exigir-cestas-de-natal-e-panetones/",
+   "editoria": "roca",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "mst"
+   ],
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "cuidar criminalização do movimento social",
+    "motivo": "Mobilização popular por comida escancara a urgência do combate à fome no atacarejo.",
     "soma": 4
    }
   },
@@ -259,7 +372,7 @@
     "D-terra"
    ],
    "veiculos": 1,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-20T23:43:39Z",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMEZyZ2U1Q1JPa1V2aG9OTDY5MGFDVXNOY0FRWnlHRk1hQktqZTg3d0Y1WHVkUmxQWVlCazR2YW1fcjVXeTJLMFZhWDVJOHpVTXFuaFl5TWtTblJBVWFNYXRzVm1wV2xwYzREbHdJTE81RnlOQVZUeTFzZmp0Q2UxTjRKd3ZFYVd6S0dXT19KN0hjQTBCYm92NzJSOFhRZFppM0ZuRFVWdVNwUHhqNEdpOFFoZ0RKZGxxOGczZm1KR1JXUkdSX2x1U2c5LWpTOEE3OThJV29zSGVLa3JIN0R0NQ?oc=5",
    "editoria": "roca",
@@ -275,7 +388,7 @@
     "D-terra"
    ],
    "veiculos": 1,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-20T22:52:45Z",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1FBZ0lueVZUeXpFR1ZpaFZ0VnlWTDl5ZGlxQnc1MGxQZlJqUURvWGV1eld5Z19hZ0FMM3BYeHhOXzVRSThNM3JZQjBDV0QxWENiQTdReVhMMDg0NjNlZWE4M192U0swNV9CVW1DeUdqNm5hcE9ybjF3Z08teVpBdGdnUl9PQTJ4a3FWZWZxN2VTZGdJb1UxMHM4V0daN0xM?oc=5",
    "editoria": "roca",
@@ -291,7 +404,7 @@
     "D-terra"
    ],
    "veiculos": 1,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-20T23:43:39Z",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rYU9CNVpaZVpmekotcU5mc1hCeUdHbWNYNEh1eUJHUnVFc3dqRGVNUGlGNmFnVmpDUnBJ?oc=5",
    "editoria": "roca",
@@ -299,54 +412,6 @@
    "esquentou": false,
    "lente": [
     "fome"
-   ]
-  },
-  {
-   "manchete": "Salvador tem quase 700 vagas de emprego nesta segunda-feira (21/12)",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-19T19:10:45Z",
-   "link": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/20/inscricoes-para-selecao-nos-portos-de-salvador-e-aratu.ghtml",
-   "editoria": "economia",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "vagas"
-   ]
-  },
-  {
-   "manchete": "Policial aposentado desaparece após fugir de abrigo em Aparecida de Goiânia",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-21T01:07:36Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSmxwNmJfZ0NHUWktWFlQZmhSY3pPdkk4bnNGNGZFemhUUXMya2trZjdYZ2VwNmlneEJpeEhwa3R4cktob2otS3ZLb283SXZZYk1CRTNxQmMyQ190LUJIN0NKUzMwVWU4dTluanJ6WFZBbm9PZ19QMTVHNmUwdjFKbFpXSFA1LTJtdFBucjJHYzNJVmxtQlFxWDZlYVFJNGhwc0NkWEt3OVp5ckIzQ081a09RZHlrNGQtYUhCcHEwVkozMEV30gHTAUFVX3lxTE5jN1pOV2d5Q0s4SUZmSWhTNFdqdjljbjdWeEw1UzNIZkp5Q2NNSm9wRnUycVVsQXl4OVpsWTNYUUprSGFWY1JQM1NyaDBnNFJmdXI3bG9rQ0RMOGdiSkI2djJjYlJLSUJheko2MGJjSjdaV1h5YWktUTNvZ2dpaFNUV0ttWGJ5cUhnVHM2MGFEVXMzT05mWTVhT3JFZjJya1ZqM09ZYWFkeks1SlJiY1lOLU9DVklwSXhqZzdFbFh5VDNsXzlOYXZJOFItM0JJMldhcUU?oc=5",
-   "editoria": "economia",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "aposentad"
-   ]
-  },
-  {
-   "manchete": "Operação do Exército na Terra Indígena Yanomami causa prejuízo - RCWTV",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-20T22:52:45Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOenRvZmpCdHRCODZwTVJDTGk4LXYwZG5ZcHdIT1k3dHBOOUh3YWdDMXdDaWttdGEwdl9MRUhmZEh3ZDlYZG5nTEhHNW1ROWtIb1R4ZUZ3Wm5obEpyb1psVnIzNnZ2QkhRVkNtS1EzZkwtR1ItSXU2UXkxTjZybDZBb01fS1RJUlRESWJ6ZHBPVkdlSVh6dlY1Y01Xb051UdIBngFBVV95cUxOenRvZmpCdHRCODZwTVJDTGk4LXYwZG5ZcHdIT1k3dHBOOUh3YWdDMXdDaWttdGEwdl9MRUhmZEh3ZDlYZG5nTEhHNW1ROWtIb1R4ZUZ3Wm5obEpyb1psVnIzNnZ2QkhRVkNtS1EzZkwtR1ItSXU2UXkxTjZybDZBb01fS1RJUlRESWJ6ZHBPVkdlSVh6dlY1Y01Xb051UQ?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "indigena"
    ]
   },
   {
@@ -390,26 +455,12 @@
    "secoes": [
     "A"
    ],
-   "veiculos": 2,
+   "veiculos": 1,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-20T14:07:07Z",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmZIdE85eW8weEpSX0R2bUJEQl9sSXpRYkNaZDYyU183UzJ5aHdNeWdGNHpWMjVPV0xpN1V6cC1YTXdPWnduSkVoS1lFQVJaTF9HSGlrZXZCVG5HaGJEbm12ZDFFR0JkUTAwM3JDYWxSemxGS3pGdERmNllkQVdwTVRVODlNbW5ZT2hDQ2JfNmNZNFVHaWFqZEFQSGp4SnFpM29JNi1yNEd5U3VWWkhQZElB0gG3AUFVX3lxTE11azR4a3JpSzhwQWM4YVpLQ1l0aDBFbnd4M3d1US02cHhmNUgxSEJ1bmJ5VUlrM3hWdV8zMFhkbEdudXBIdXFWYVh2ckt6ajV4LWg0b3NtaC1ab0FFSDFZSWpuWi1rUzlkZDFkbEx6d2U0dm53ejVaTERwd3NVSklndU9fcGxkZU9qVXhkNlh4VVJzT3FuUmd3YWFLNDZSeUdCSEhvZ29KMFlWRnBFRmJZU2VfZ1ZMRQ?oc=5",
    "editoria": "gerais",
-   "nota": 2,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Tudo sobre chuvas-em-sÃo-paulo -",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-19T19:08:55Z",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wakJ4R1d1Y1VVU1E5Qm5kbi0yTldlaXRjem1HOXQzZ0owNU1zc0tZRmcwd0NscmQ4VEZjZ0lPWXZEMkp6cDFRdUdRRTY3QXpoZGFId014YXRudFFITkhvLVRqcFFjNF9OMGM5MnM5QW5kckU?oc=5",
-   "editoria": "politica",
-   "nota": 2,
+   "nota": 1,
    "esquentou": false,
    "lente": []
   },
@@ -450,7 +501,7 @@
   {
    "manchete": "MST: a luta pela terra não pode ser reduzida a uma narrativa de criminalização",
    "veiculos": 1,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-20T23:43:39Z",
    "esquentou": false,
    "ia": {
@@ -466,27 +517,45 @@
    }
   },
   {
-   "manchete": "Entidades pedem a Lula taxação de ultraprocessados e mais verba para agroecologia",
-   "veiculos": 3,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-21T01:07:36Z",
+   "manchete": "Inquéritos de Lulinha e Flávio no STF chegam a 2027 com pendências e conclusão indefinida",
+   "veiculos": 4,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-21T02:42:09Z",
    "esquentou": false,
    "ia": {
-    "editoria": "roca",
+    "editoria": "politica",
+    "I": 1,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Lentidão nas conclusões de inquéritos de figuras políticas alimenta percepção de impunidade jurídica.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Venezuela iniciará 2027 con nuevo Tribunal Supremo \"justo y honorable\", según jefa negociadora de la oposición",
+   "veiculos": 8,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-20T19:07:25Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
     "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Cobrança por taxação de ultraprocessados e apoio à agroecologia.",
+    "motivo": "Disputas institucionais e negociações com a oposição venezuelana afetam estabilidade política regional.",
     "soma": 3
    }
   },
   {
    "manchete": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-   "veiculos": 11,
-   "veiculos_3h": 6,
+   "veiculos": 12,
+   "veiculos_3h": 7,
    "na_pauta_desde": "2026-12-20T15:20:38Z",
    "esquentou": false,
    "ia": {
@@ -502,20 +571,20 @@
    }
   },
   {
-   "manchete": "Venezuela iniciará 2027 con nuevo Tribunal Supremo \"justo y honorable\", según jefa negociadora de la oposición",
-   "veiculos": 8,
+   "manchete": "Lira tenta se reposicionar no Senado após protagonismo na Câmara e é cortejado por candidatos",
+   "veiculos": 3,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-20T19:07:25Z",
+   "na_pauta_desde": "2026-12-21T02:42:09Z",
    "esquentou": false,
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "politica",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Reestruturação do judiciário na Venezuela sob acordo político.",
+    "motivo": "Disputa de bastidores de Arthur Lira reflete acordos de poder da elite parlamentar.",
     "soma": 2
    }
   },
@@ -538,42 +607,6 @@
    }
   },
   {
-   "manchete": "Concurso da Receita Federal oferece 146 vagas e salários de até R$ 22 mil; inscrições abertas a partir de 21 de novembro.",
-   "veiculos": 14,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-19T19:10:45Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "educacao",
-    "I": 1,
-    "V": 1,
-    "P": 0,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Concurso público de interesse restrito a concurseiros.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Empresa anuncia 24 vagas de emprego e estágio em São Luís; veja oportunidades",
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-20T23:43:39Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "economia",
-    "I": 1,
-    "V": 0,
-    "P": 0,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Vagas de emprego locais em São Luís.",
-    "soma": 1
-   }
-  },
-  {
    "manchete": "Natal Sem Fome: campanha busca arrecadar alimentos para famílias em Porto Velho",
    "veiculos": 1,
    "veiculos_3h": 1,
@@ -593,8 +626,8 @@
   },
   {
    "manchete": "Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump",
-   "veiculos": 46,
-   "veiculos_3h": 6,
+   "veiculos": 43,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-19T19:08:55Z",
    "esquentou": false,
    "ia": {
@@ -608,39 +641,57 @@
     "motivo": "Assunto já publicado recentemente sobre ameaças dos EUA a Cuba.",
     "soma": 6
    }
+  },
+  {
+   "manchete": "Marco Legal da IA: Câmara vota o projeto nesta segunda-feira (21) em Brasília",
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-20T22:52:45Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": true,
+    "risco": "",
+    "motivo": "PL da misoginia já foi citado em posts anteriores.",
+    "soma": 4
+   }
   }
  ],
  "obrigatorios": [
   {
-   "manchete": "Tudo sobre chuvas-em-sÃo-paulo -",
+   "manchete": "‘Como é que resolve? Não sei’, diz Tarcísio sobre enchentes em cidades do Estado de SP",
    "secoes": [
     "A"
    ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-19T19:08:55Z",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wakJ4R1d1Y1VVU1E5Qm5kbi0yTldlaXRjem1HOXQzZ0owNU1zc0tZRmcwd0NscmQ4VEZjZ0lPWXZEMkp6cDFRdUdRRTY3QXpoZGFId014YXRudFFITkhvLVRqcFFjNF9OMGM5MnM5QW5kckU?oc=5",
+   "veiculos": 19,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-21T01:07:36Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV0pMUklMYVVfQTYwUFdhSjVFR0VuLVNDdEk0MmFHRFV4RWFsN0N2ZmM2cFZZT2VWRWhLakIwVU5MQ214U1dYV3pMTFdiZVFNNXhLTEhIN3NIUTJwQ1p0NW5oZFIwcHFBbzNZZ2hSS29VZlhUMDBFYVh4UjVyR0dVUUU0ZlNJVEZxTElEZGkzMTNLVkZ0b25CT3IwZmFNX3g0V0xvT1NVdF83Y1k5TUtxNUxueUVwRU5zMkx3c1BSSjJxZ9IBxwFBVV95cUxNbE9qdDhzUlVqMTdYSjJnbTlnaFhhTEt1ZkcwandLUmdwaHZSSG4xTWVIUVJZYVNvT3NkdmduSE1UVjVJSXh0eFhHbUxOVTIyVUZMazVPaFhJT0IyNEdVV0pvWFR6N3g1NzF0OHZGSG9oNUhuSFVrZ01vbVZ5T0Z0V2Z6aHBCRm5fTjNQOFhoNmw4OUxKY092UDBobGRHWXNMVWlYZU5RNm82aXoxYUt3WU5wWWk3eGQ4OWR3eTN5anBVam9pbE53?oc=5",
    "editoria": "politica",
-   "nota": 2,
+   "nota": 5,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-20T03:02:23Z",
     "legenda": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), admitiu não ter uma resposta de curto prazo para enfrentar as enchentes que atingem o estado. Ao ",
     "link": "https://www.instagram.com/reel/DhJ4-74hmGK/"
    },
-   "triagem": "candidato"
+   "triagem": "repetido (20261220-0930-tarcisio-enchentes-nao-sei)"
   },
   {
    "manchete": "Pimenta pede a Hugo Motta votação de PL da misoginia nesta segunda (21)",
    "secoes": [
     "A"
    ],
-   "veiculos": 2,
+   "veiculos": 1,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-20T23:43:39Z",
-   "link": "https://www.metropoles.com/brasil/apos-criticas-de-tabata-pimenta-pede-votacao-do-pl-da-misoginia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUVlnaWpoTWhpYTRKczJOdTJnMUF5OWFIUmNaMlFneER2bjRiNGEtcWVsSUlvaXdzTjJESFA5LWFiaVhlaEh6LU9qUHFkT3BFcXlCa25xRk9pbWVGZzloM0RLQWVETVlKRGlYdTUta01mV2pQYzQxLWp4MjFZNGFnZk81V2VEYjZTX0J4ZzE1bng?oc=5",
    "editoria": "politica",
-   "nota": 4,
+   "nota": 3,
    "parceiro": {
     "perfil": "luzmanifesto",
     "quando": "2026-12-20T18:32:28Z",
@@ -713,14 +764,14 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "\"Vamos continuar até derrubarmos o governo da fraude\". Noite de tensão em Telavive depois de protestos convocados por Benjamin Netanyahu",
+   "manchete": "Hezbollah reúne apoiadores em protesto contra governo no Líbano",
    "secoes": [
     "A"
    ],
-   "veiculos": 2,
+   "veiculos": 13,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-20T12:08:21Z",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNNC1pQVhBZFJlZ1BDa09ac2dNR2t5dmRJRzc0LUFVS0V4NTZLWXJPVHhPX1Jnay1yU3QtdTRGYlBqVkFMMmZoNGxZVVhMZHpUdkltcmtMZUxyUm1rdVN5XzAtaHdNNi1Yalo1UDZiU3lFWDEweF9tLWRBVF92WjIyR0NoelBWMTNNSWpieC1MN0EyeTlsWXh4UmpzU2tNbjhVSEQwb3RmeEdQbWljZUxveF8wZkxoT2l1NjBVMFF5YVROZlQtQ3JLeHc5N05hYTJlMU9sYUlCUFlYeGRZR0JJTmZGM25aZ2ZsX05BcmxDWl9tZTY2RENHeGFLa2FteGN4UjdFZjh6N09VQ19mN3RVNUxxOS1sOFpKS25WemMwMXN3S3lXbmhFVWVMR3MzZw?oc=5",
+   "na_pauta_desde": "2026-12-19T22:19:38Z",
+   "link": "https://operamundi.uol.com.br/oriente-medio/repressao-a-manifestacao-do-hezbollah-no-libano-termina-contra-mortos-e-feridos/",
    "editoria": null,
    "nota": null,
    "parceiro": {
@@ -755,12 +806,12 @@
    "secoes": [
     "A"
    ],
-   "veiculos": 2,
+   "veiculos": 1,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-20T14:07:07Z",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmZIdE85eW8weEpSX0R2bUJEQl9sSXpRYkNaZDYyU183UzJ5aHdNeWdGNHpWMjVPV0xpN1V6cC1YTXdPWnduSkVoS1lFQVJaTF9HSGlrZXZCVG5HaGJEbm12ZDFFR0JkUTAwM3JDYWxSemxGS3pGdERmNllkQVdwTVRVODlNbW5ZT2hDQ2JfNmNZNFVHaWFqZEFQSGp4SnFpM29JNi1yNEd5U3VWWkhQZElB0gG3AUFVX3lxTE11azR4a3JpSzhwQWM4YVpLQ1l0aDBFbnd4M3d1US02cHhmNUgxSEJ1bmJ5VUlrM3hWdV8zMFhkbEdudXBIdXFWYVh2ckt6ajV4LWg0b3NtaC1ab0FFSDFZSWpuWi1rUzlkZDFkbEx6d2U0dm53ejVaTERwd3NVSklndU9fcGxkZU9qVXhkNlh4VVJzT3FuUmd3YWFLNDZSeUdCSEhvZ29KMFlWRnBFRmJZU2VfZ1ZMRQ?oc=5",
    "editoria": "gerais",
-   "nota": 2,
+   "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-20T13:48:54Z",
@@ -906,61 +957,61 @@
  "descartados_mais_quentes": [
   {
    "manchete": "Lula confirma permanência de Esther Dweck, Margareth Menezes e Luiz Marinho e anuncia Audo Faleiro no Itamaraty",
-   "veiculos": 124,
-   "veiculos_3h": 30,
+   "veiculos": 127,
+   "veiculos_3h": 17,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
-   "veiculos": 71,
-   "veiculos_3h": 2,
+   "manchete": "TSE admite ação contra Flávio Bolsonaro por ônibus em Salvador",
+   "veiculos": 69,
+   "veiculos_3h": 7,
+   "motivo": "repetido (20261220-1015-tse-flavio-onibus-salvador)"
+  },
+  {
+   "manchete": "Eliseu Alves, o economista que pensou a Embrapa para o trópico, morre aos 95 anos",
+   "veiculos": 56,
+   "veiculos_3h": 3,
    "motivo": "fora: crime ou tragedia (morre)"
   },
   {
-   "manchete": "Tarcísio diz que não há solução imediata para alagamentos em SP: ‘Não tem mágica’",
-   "veiculos": 41,
-   "veiculos_3h": 8,
+   "manchete": "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
+   "veiculos": 26,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Atualização: Moraes autoriza ceia de Natal de Bolsonaro com nove familiares; Carlos fica de fora",
-   "veiculos": 21,
-   "veiculos_3h": 4,
+   "manchete": "‘Como é que resolve? Não sei’, diz Tarcísio sobre enchentes em cidades do Estado de SP",
+   "veiculos": 19,
+   "veiculos_3h": 1,
+   "motivo": "repetido (20261220-0930-tarcisio-enchentes-nao-sei)"
+  },
+  {
+   "manchete": "Receita Federal abre inscrições nesta segunda para concurso com 146 vagas",
+   "veiculos": 18,
+   "veiculos_3h": 5,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
-   "veiculos": 15,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
+   "manchete": "Hezbollah reúne apoiadores em protesto contra governo no Líbano",
+   "veiculos": 13,
+   "veiculos_3h": 0,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
-   "veiculos": 12,
+   "manchete": "China reporta tres casos de MERS, incluido un fallecido, informa la OMS",
+   "veiculos": 11,
    "veiculos_3h": 2,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Presidente do Corinthians revela negociação com Yuri Alberto para evitar prejuízo milionário",
-   "veiculos": 8,
-   "veiculos_3h": 5,
-   "motivo": "fora: esporte (corinthians)"
-  },
-  {
-   "manchete": "Lula confirms Audo Faleiro as Brazil's next foreign minister",
-   "veiculos": 8,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
-  },
-  {
    "manchete": "Bebê do Acre que se engasgou com pipoca aparece sorrindo após procedimento em SC; veja vídeo",
    "veiculos": 8,
-   "veiculos_3h": 3,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Ventania tomba caminhão na Linha Vermelha durante temporal no Rio; veja vídeo",
-   "veiculos": 8,
+   "manchete": "Vídeo: Repórter do SBT é roubada durante entrada ao vivo no Rio",
+   "veiculos": 7,
    "veiculos_3h": 2,
    "motivo": "sem editoria"
   }
