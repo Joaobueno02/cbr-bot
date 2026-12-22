@@ -1,23 +1,40 @@
 {
- "quando": "2026-12-22T09:11:12Z",
- "pauta_quando": "2026-12-22T09:11:11Z",
+ "quando": "2026-12-22T09:37:08Z",
+ "pauta_quando": "2026-12-22T09:37:07Z",
  "ok": true,
  "erro": null,
- "metodo": "regras + gemini",
+ "metodo": "regras",
  "ia": {
   "ia": "gemini",
-  "ok": true,
-  "erro": null,
-  "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 16,
-  "falhas_antes": null,
-  "pedidos_hoje": 4
+  "ok": false,
+  "erro": "Gemini: gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemi",
+  "modelo": null,
+  "avaliados_agora": 0,
+  "pedidos_hoje": 6
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
  "total_assuntos": 126,
- "novos_3h": 5,
+ "novos_3h": 6,
  "esquentaram": 3,
  "candidatos": [
+  {
+   "manchete": "R$ 1.743: novo salário mínimo muda INSS, BPC e seguro-desemprego",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 22,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-21T23:08:08Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYndFTnkzc2l6SW4wYXlYQzZZck53djU0aW53S19ZdjVhTUdXYU03RjNtS2ljUVllcnNyUUJING9xbW5qWkxrY3NBU2MyUGxzSmVJQWtGb1BscU9IdFZkSUpJSFJwd013elpNSTBGT2IwSzJRdGNWQWlVTGxIWmJNZ3pPV01QanVsSWtIbGtSSFNqOWV3aHhLTXZfejd4T1JRbTY5Rw?oc=5",
+   "editoria": "economia",
+   "nota": 8,
+   "esquentou": false,
+   "lente": [
+    "salario",
+    "inss",
+    "desemprego"
+   ]
+  },
   {
    "manchete": "Reforma tributária pode ser adiada para março de 2027; Fazenda propõe prorrogação ao STF",
    "secoes": [
@@ -25,7 +42,7 @@
    ],
    "veiculos": 48,
    "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-20T23:43:39Z",
+   "na_pauta_desde": "2026-12-22T09:37:07Z",
    "link": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
    "editoria": "politica",
    "nota": 4,
@@ -48,7 +65,7 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 71,
+   "veiculos": 72,
    "veiculos_3h": 6,
    "na_pauta_desde": "2026-12-21T21:08:40Z",
    "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml",
@@ -72,41 +89,14 @@
    }
   },
   {
-   "manchete": "Fim da escala 6x1: O que muda para porteiros e condomínios",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-22T09:11:11Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-fiscaliza-fim-da-escala-6x1-e-orienta-empresas-nos-primeiros-90-dias-entenda.shtml",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "6x1"
-   ],
-   "ia": {
-    "editoria": "gerais",
-    "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Fim da escala 6x1 aplicada a porteiros toca diretamente nas condições de trabalho.",
-    "soma": 6
-   }
-  },
-  {
    "manchete": "Gilmar vota para impedir que ministros do STF derrubem decisões de colegas",
    "secoes": [
     "B"
    ],
-   "veiculos": 39,
-   "veiculos_3h": 6,
+   "veiculos": 42,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-21T09:43:36Z",
-   "link": "https://www.gazetadopovo.com.br/republica/guerra-decisoes-monocraticas-fachin-convocar-sessao-extraordinaria-stf/",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-restringir-decisoes-conflitantes-de-ministros-no-stf.ghtml",
    "editoria": "politica",
    "nota": 4,
    "esquentou": false,
@@ -124,44 +114,16 @@
    }
   },
   {
-   "manchete": "Pará tem 11 concursos e seleções com 1.393 vagas e salários de até R$ 13,7 mil",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 36,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-21T05:56:00Z",
-   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/22/governo-do-df-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional.ghtml",
-   "editoria": "economia",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "salario",
-    "vagas"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Muitas vagas e salários altos no Pará atraem forte interesse popular.",
-    "soma": 5
-   }
-  },
-  {
    "manchete": "Ex-secretário de Saúde de Boa Vista e médico são alvos de operação da PF contra desvio de R$ 20 milhões",
    "secoes": [
     "B"
    ],
-   "veiculos": 12,
-   "veiculos_3h": 2,
+   "veiculos": 16,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-21T12:09:49Z",
    "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/22/medico-usava-instituto-como-ponte-em-esquema-alvo-da-pf-por-desvio-de-r-20-milhoes-na-saude-de-boa-vista.ghtml",
    "editoria": "politica",
-   "nota": 4,
+   "nota": 5,
    "esquentou": true,
    "lente": [],
    "ia": {
@@ -181,12 +143,12 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 14,
-   "veiculos_3h": 2,
+   "veiculos": 17,
+   "veiculos_3h": 6,
    "na_pauta_desde": "2026-12-21T09:43:36Z",
    "link": "https://g1.globo.com/economia/noticia/2026/12/22/inss-inicia-pagamento-de-beneficios-de-dezembro-veja-calendario.ghtml",
    "editoria": "economia",
-   "nota": 4,
+   "nota": 5,
    "esquentou": false,
    "lente": [
     "inss"
@@ -204,14 +166,39 @@
    }
   },
   {
+   "manchete": "Rafael Fonteles, do PT, é o governador com melhor avaliação do Brasil, segundo ranking da AtlasIntel",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 39,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-21T19:08:13Z",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd0NQbVg3M1pERFVhMFJHenhVT1FRTnV4TVpNZzdhN1ZyOUFsNUU5MGl6c1dQSks2cW9DWE52RUVYMnl4Sm9SVU1LbTZrWHllaXZjZTdXV09zT193Q3JRSTRDTXo3MUFDMEM2RFJlTDYzNG5OM3gyNEl2QWg0YWFob0R3?oc=5",
+   "editoria": "eleicoes",
+   "nota": 4,
+   "esquentou": true,
+   "lente": [],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 3,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Ranking de governadores gera engajamento e discussão político-partidária.",
+    "soma": 5
+   }
+  },
+  {
    "manchete": "Congresso deve votar marco legal da Inteligência Artificial nesta 2ª",
    "secoes": [
     "B"
    ],
-   "veiculos": 63,
-   "veiculos_3h": 2,
+   "veiculos": 66,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-22T01:08:46Z",
-   "link": "https://www.camara.leg.br/noticias/1331756-camara-pode-votar-hoje-projeto-que-institui-a-lei-geral-de-inteligencia-artificial",
+   "link": "https://www.gazetadopovo.com.br/republica/entidades-reagem-contra-marco-legal-ia-deve-ser-votado-camara/",
    "editoria": "politica",
    "nota": 4,
    "esquentou": false,
@@ -257,70 +244,16 @@
    }
   },
   {
-   "manchete": "EUA aplica sanções contra influência chinesa no Caribe",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 16,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-21T23:08:08Z",
-   "link": "https://www.cartacapital.com.br/mundo/governo-trump-anuncia-sancoes-para-tentar-frear-influencia-da-china-no-caribe-e-na-america-central/",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Sanções dos EUA no Caribe mexem com a geopolítica da região.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Posse de Lula tem 26 líderes mundiais confirmados, Trump incerto e Milei descartado; veja nomes",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 11,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-21T12:09:49Z",
-   "link": "https://www.metropoles.com/brasil/posse-de-lula-deve-receber-cerca-de-100-delegacoes-e-26-chefes-de-estado",
-   "editoria": "america_latina",
-   "nota": 7,
-   "esquentou": false,
-   "lente": [
-    "trump",
-    "milei"
-   ],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Presença de líderes internacionais na posse de Lula gera grande repercussão midiática.",
-    "soma": 4
-   }
-  },
-  {
    "manchete": "Sergipe recebe primeiras doses da vacina contra a Mpox enviadas pelo Ministério da Saúde",
    "secoes": [
     "B"
    ],
    "veiculos": 13,
-   "veiculos_3h": 1,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-21T09:43:36Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2ladEF1MFppbTVFNE44WEVZR3B2Wm5ZM21Gd3ZIOHVQaTBxcXF1OXlCQVZ4X292TnIzeWNwYU1Rdm1jMmFpTy1YeF9oZ25NYU9TOFh0YWwyTE9kbkZXMmV0eW56TlpMdlQweHktOFBvRm4yc0x3X1NFelp1ZmRDVGs2Y3JLRWgwdUhIeUVRZGwzbkpwaXhYSnRjSXc4WjVOclkzTVhTaGxjeUE4LXhkRkV0QQ?oc=5",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-pode-ter-recorde-de-temperatura-do-ano-nesta-terca-feira-22.shtml",
    "editoria": "saude",
-   "nota": 4,
+   "nota": 5,
    "esquentou": false,
    "lente": [],
    "ia": {
@@ -332,31 +265,6 @@
     "repetido": false,
     "risco": "",
     "motivo": "Ações do SUS e chegada de vacinas interessam à classe trabalhadora.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Nikolas passa mal na última sessão da Câmara em 2026",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 21,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-21T21:08:40Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMUlsWlVIbTJmTTN1TmN5N001d3NERjluSW9FUXhUaDBTaFd1YXhEaC1DcUVZZUJmbWVCTE1LUW9aZlktQnljTjh2cG16UV96SU1DX2o0Wm1Bd3R6SnAxMWh2SE1vT1IwRjFkTE1xa1F3WHg2UGlVNWxDOXduQkQyTnFoM05VQ2tPT2RRZGt1RnA0eWlnbFA2WFF3RXotbGVvUnNJSUcxNNIBrAFBVV95cUxOT1dydXJqZHZ4WF96MjZNd0VjcmpCUUJwcGp5dUJnTkVuQThJLVlmQm9Bdnp1SWNVTE84OWpsQjhraW1KNzh2TTZXMzRSa0VKck5zc1pRamJSYmVFbkhoVllYbTM5TG41YU9XRlkzZ3lUUGloQ0ZGU0JrVFM2cmgtSHVaU0NOWTFMYjlLZkYzTEh0MWlUUV8yb0FCeE9sWDJuUkd5ay16b2hLUEtG?oc=5",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": true,
-   "lente": [],
-   "ia": {
-    "editoria": "eleicoes",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Fato político envolvendo parlamentar no encerramento do ano legislativo.",
     "soma": 4
    }
   },
@@ -388,35 +296,145 @@
    }
   },
   {
-   "manchete": "UFBA paga auxílio-trans de R$ 700 após repasse do MEC",
+   "manchete": "Instituto Federal abre 100 vagas em cursos gratuitos no litoral de SP com bolsa mensal de R$ 500 para jovens",
    "secoes": [
-    "C-universidades"
+    "B"
    ],
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-22T09:11:11Z",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd0ROaWJQRDlYRlA3WEc1d1RBeFVleEpXVTduTV9fTzkzT2d5b1ZMMC1pWVlISGdUSkFqVTYtUDJVMnBadVp5MzMzUVZka1JaMVN4WjhtLTljcVhTQTNfb2Fkek1QRXBTblc3MnBBckpsREFPYy10LVBFQW5yUTBENGdSMVJCVGR6cm9kT01PLWpxU1hHRHc?oc=5",
+   "veiculos": 8,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-21T05:56:00Z",
+   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/22/governo-do-df-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional.ghtml",
    "editoria": "educacao",
-   "nota": 3,
+   "nota": 5,
    "esquentou": false,
    "lente": [
-    "auxilio"
+    "vagas"
    ]
   },
   {
-   "manchete": "A Ouvidoria do SUS : instrumento de participação social para governança democrática em saúde",
+   "manchete": "China adverte EUA para que parem de prejudicar relações da China com América Latina após revogação de vistos",
    "secoes": [
-    "C-pesquisa"
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 6,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-21T23:08:08Z",
+   "link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/22/china-adverte-eua-para-que-parem-de-prejudicar-relacoes-da-china-com-america-latina-apos-revogacao-de-vistos.htm",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Governo convida vice da Argentina para posse de Lula; Milei segue 'barrado'",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 6,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-21T19:08:13Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3pYOWNtMERnY2M0bDVUV0syYXhjeUQ0RXRVeW1sam1pZE1YZ2twaVpQTUxiaEtyMmR5MVBOblR5c1I5T0gyZHZLRjZyQ3MyTHVmaC1EVG5mYVdSNU16ek9xTGhHQUVCZ3hUdWlCWFhQX3hrcC1pRlNyX3UwSzNhamk0S3hOTmtGN0xpV1ZxTGJacGpETHluVzhicGZCQjZLeGprSU4xYmQ?oc=5",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "milei"
+   ]
+  },
+  {
+   "manchete": "Governo fiscaliza fim da escala 6x1 e orienta empresas nos primeiros 90 dias; entenda",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-22T09:11:11Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-fiscaliza-fim-da-escala-6x1-e-orienta-empresas-nos-primeiros-90-dias-entenda.shtml",
+   "editoria": "economia",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "6x1"
+   ]
+  },
+  {
+   "manchete": "EUA anuncia sanções para combater influência chinesa no Caribe e na América Central",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 14,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-21T23:08:08Z",
+   "link": "https://www.cartacapital.com.br/mundo/governo-trump-anuncia-sancoes-para-tentar-frear-influencia-da-china-no-caribe-e-na-america-central/",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Greve em BH: ônibus circulam normalmente no início desta segunda (21/12)",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 6,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-21T19:29:44Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTW16MVlBa0UxOGRRdmx4MFVHVVVya2UzbkU2OGFzb1RIWno5OGctaXdpTkZ5S29QQUh6YzhBbmlQSVlYdmpJdnFfRU14TURpV2NGZTM3Q3lLa25zX29icVdZUy1uVkprYWdveXVpLU0xUGJKRThheWs5ZHZQdVdLU01nbm1UZ29XV21fMDdtaHNiaTJKeG1HYzZjZ1VqbUc1T3J5ZzIyVFhMb3U4UHhZLW9FNFlESGUtMndz0gHAAUFVX3lxTE5YVnYzYjdHaTc3Y3JRU3lydmNXLTlrWEdiR25lVlRvcmpVaUQ3MDQzMWdwN3BlVENFR01uVGNBUFJYYjhUeXp1QnlQQmNsbHlkMDlqanZNMFU2a2t3OURnT29PbnhZZ2xhTXNrcUtNVE1TZ3RiNWNSNFdhZ2NSdWxNNGFuYlljVUZQZEhNcERDdHBpTzE3a3doLTc2NFVFbnUxUGxHSm1veEpZZVNFbEt6b3F4bUxVQkhaTmEyTl9KNg?oc=5",
+   "editoria": "economia",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "greve"
+   ]
+  },
+  {
+   "manchete": "Gobierno endurece el tono ante crisis ambiental y pide que CEO mundial de Anglo American viaje a Chile",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-22T01:08:46Z",
+   "link": "https://www.telesurtv.net/reprimen-chile-minera-contaminacion-mapocho/",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Mexican immigrant dies in ICE custody; Mexico demands answers",
+   "secoes": [
+    "B",
+    "C-internacional",
+    "D-america_latina"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-22T09:37:07Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUzU0cHNyMXVtU3F0amJkaGoxN3V5bE1FWkZhYnRhdFJkSW8xY3h2VnZJdnB5aEpNQWt1OE40SDRaeU9wM2w1X1dza1U3S3lwdmJGUE1xUDNjSGJaTVFKR0xYWDNYbHBzbXJ4WUhKUmdSdDhVa1A0RDFiN0NodjlvOVFUUTRSdzhPT1FhYzl1RmdSb2pWUWpEUDJqaXlLZ9IBowFBVV95cUxQaFVHUm9fUTN6dmw3QmNwRlRPNDlIZFlrMlhYZnl1dzBaNVZpVkxaRmtlZUhqU25aUURVWEktVTZhaDY3bVpDdHRSc0k2S0lpcnZVTVpoTmlYVDVVcm13aWJOY1lJTXVvTFZTWFZNQ0tOcll0NEhSbGVNaERZa2VrcEtnZXVaS21rQUJ4VE9zYmRxUGVLYXNyUEhwVEZhQ1lycWRr?oc=5",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "ice"
+   ]
+  },
+  {
+   "manchete": "Justiça Federal determina atuação conjunta para reforçar segurança na Terra Indígena Nonoai",
+   "secoes": [
+    "D-terra"
    ],
    "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-22T09:11:11Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ3hVdTJKS285MXVLa3dJaDFVbkNsRFJ4ZDgwT1lkY3dkYnlzSHc0clF0TFFtbGdRcDF5N19FRUJYY3YySkVzQ3h2V0RpZXk4a0pORVFUWGt4SWJ2X3A1NnZDSGdFdnYyVjZvazZOd1BBTWM5V3dHcFVFelNvQlpid2J6ZGJuYVNyMFRtUmo1QVJxQ1U?oc=5",
-   "editoria": "saude",
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-22T09:37:07Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXRPeGpRNHQ1SkNiV1NJVFpERnR0aWVYaVViQm1lNHQwREpJZFh1ams4dHl2NzdUeWZGVXd5eDdVWlh2OTdTOW5pNlJBVHlJM2hEVzlsZkNOeHJzcTFZbVBicS03WGhFbGw2UmlKV1dZZUJ3eXNiaGxvWWhyOHJTN0lMS3VTUkdPZV85VWVwRmxIZi1lUjI2ZzFjbXVjX0VGYUl1S1JyNlNUelE3V3FLX0ZEM09nd0hGaGxtZVF2czlzNFpJVnc?oc=5",
+   "editoria": "roca",
    "nota": 3,
    "esquentou": false,
    "lente": [
-    "sus"
+    "indigena"
    ]
   }
  ],
@@ -440,6 +458,24 @@
    }
   },
   {
+   "manchete": "Brent sobe 0,66% e fecha a US$ 90,61 com tensão no Oriente Médio",
+   "veiculos": 11,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-21T21:08:40Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Alta do petróleo afeta custos e inflação para trabalhadores.",
+    "soma": 3
+   }
+  },
+  {
    "manchete": "Dois Riachos transforma escola Santa Maria em unidade de educação quilombola",
    "veiculos": 2,
    "veiculos_3h": 0,
@@ -454,24 +490,6 @@
     "repetido": false,
     "risco": "",
     "motivo": "Transformação em escola quilombola é vitória local importante para a comunidade.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "UTFPR Ponta Grossa abre quatro bolsas de R$ 700",
-   "veiculos": 6,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-21T19:08:13Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "educacao",
-    "I": 1,
-    "V": 1,
-    "P": 0,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Bolsas de universidade têm alcance local e baixo impacto geral.",
     "soma": 2
    }
   },
@@ -514,8 +532,8 @@
   {
    "manchete": "EUA enviam tropas a Guantánamo e ampliam ameaças a Cuba",
    "veiculos": 20,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-22T01:53:42Z",
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-21T17:09:53Z",
    "esquentou": true,
    "ia": {
     "editoria": "america_latina",
@@ -531,7 +549,7 @@
   },
   {
    "manchete": "China pede que EUA parem de ameaçar Cuba em meio a temores sobre possível ataque americano",
-   "veiculos": 48,
+   "veiculos": 37,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-22T01:53:42Z",
    "esquentou": true,
@@ -569,7 +587,7 @@
    "manchete": "Sudão do Sul em alto risco de fome. Conflitos agravam crise alimentar",
    "veiculos": 2,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-20T21:08:13Z",
+   "na_pauta_desde": "2026-12-22T09:37:07Z",
    "esquentou": false,
    "ia": {
     "editoria": "fora",
@@ -605,62 +623,62 @@
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
-   "manchete": "Lula confirma mais quatro ministros para novo governo; veja nomes",
-   "veiculos": 208,
-   "veiculos_3h": 25,
+   "manchete": "Lula confirma quatro ministros para o próximo mandato e anuncia Audo Faleiro como novo chanceler",
+   "veiculos": 82,
+   "veiculos_3h": 6,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Fachin arquiva pedido de prisão preventiva contra Eduardo Bolsonaro",
-   "veiculos": 42,
-   "veiculos_3h": 0,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Assembleia Geral da ONU se reúne para confirmar Catherine Pollard como secretária-geral interina",
-   "veiculos": 25,
-   "veiculos_3h": 2,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Brasileiros fecham 2026 mais otimistas com o próximo ano do que a média global, aponta Ipsos",
-   "veiculos": 19,
-   "veiculos_3h": 0,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Governo libera 4.779 moradias do Minha Casa, Minha Vida em 14 estados",
-   "veiculos": 13,
-   "veiculos_3h": 0,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Recesso de fim de ano altera funcionamento da UFJF; veja o que abre e fecha em Juiz de Fora",
-   "veiculos": 10,
-   "veiculos_3h": 2,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Rafael Fonteles, Daniel Vilela e Otaviano Pivetta lideram ranking de aprovação dos governadores",
-   "veiculos": 9,
-   "veiculos_3h": 2,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "EUA querem acirrar controle sobre exportações de chips para a China após escândalo envolvendo Nvidia",
-   "veiculos": 9,
-   "veiculos_3h": 2,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Janones nega que Lula tenha associado mpox à população LGBT",
-   "veiculos": 8,
+   "manchete": "Resultado do Encceja 2026: consulta e certificação",
+   "veiculos": 58,
    "veiculos_3h": 1,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "China ameaça retaliar EUA por restrição a chips que atinge o Brasil",
+   "manchete": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus em Salvador na eleição",
+   "veiculos": 48,
+   "veiculos_3h": 2,
+   "motivo": "repetido (20261220-1015-tse-flavio-onibus-salvador)"
+  },
+  {
+   "manchete": "Assembleia Geral da ONU se reúne para confirmar Catherine Pollard como secretária-geral interina",
+   "veiculos": 26,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Senado aprova controles mais rígidos à exportação de chips de IA para a China; votação na Câmara é esperada para segunda-feira",
+   "veiculos": 13,
+   "veiculos_3h": 1,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Janones nega que Lula tenha associado mpox à população LGBT",
+   "veiculos": 10,
+   "veiculos_3h": 1,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Novo líder de Israel se reúne com Trump após desgaste na relação entre os países",
+   "veiculos": 9,
+   "veiculos_3h": 1,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Mais de 25 chefes de Estado e de governo confirmam presença na cerimônia de posse de Lula",
+   "veiculos": 8,
+   "veiculos_3h": 3,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Muere a los 86 años el actor Lance Henriksen, Bishop en la saga ‘Alien’",
    "veiculos": 7,
+   "veiculos_3h": 1,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "China ameaça retaliar EUA por restrição a chips que atinge o Brasil",
+   "veiculos": 6,
    "veiculos_3h": 3,
    "motivo": "sem editoria"
   }
