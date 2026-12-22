@@ -1,47 +1,29 @@
 {
- "quando": "2026-12-22T09:37:08Z",
- "pauta_quando": "2026-12-22T09:37:07Z",
+ "quando": "2026-12-22T11:08:52Z",
+ "pauta_quando": "2026-12-22T11:08:51Z",
  "ok": true,
  "erro": null,
  "metodo": "regras",
  "ia": {
   "ia": "gemini",
   "ok": false,
-  "erro": "Gemini: gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemi",
+  "erro": "Gemini: gemini-flash-latest: ReadTimeout | gemini-flash-latest: HTTP 503 This model is currently experiencing high demand. Spikes in",
   "modelo": null,
   "avaliados_agora": 0,
-  "pedidos_hoje": 6
+  "pedidos_hoje": 8
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 126,
- "novos_3h": 6,
+ "total_assuntos": 141,
+ "novos_3h": 4,
  "esquentaram": 3,
  "candidatos": [
-  {
-   "manchete": "R$ 1.743: novo salário mínimo muda INSS, BPC e seguro-desemprego",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 22,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-21T23:08:08Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYndFTnkzc2l6SW4wYXlYQzZZck53djU0aW53S19ZdjVhTUdXYU03RjNtS2ljUVllcnNyUUJING9xbW5qWkxrY3NBU2MyUGxzSmVJQWtGb1BscU9IdFZkSUpJSFJwd013elpNSTBGT2IwSzJRdGNWQWlVTGxIWmJNZ3pPV01QanVsSWtIbGtSSFNqOWV3aHhLTXZfejd4T1JRbTY5Rw?oc=5",
-   "editoria": "economia",
-   "nota": 8,
-   "esquentou": false,
-   "lente": [
-    "salario",
-    "inss",
-    "desemprego"
-   ]
-  },
   {
    "manchete": "Reforma tributária pode ser adiada para março de 2027; Fazenda propõe prorrogação ao STF",
    "secoes": [
     "B"
    ],
-   "veiculos": 48,
-   "veiculos_3h": 5,
+   "veiculos": 54,
+   "veiculos_3h": 6,
    "na_pauta_desde": "2026-12-22T09:37:07Z",
    "link": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
    "editoria": "politica",
@@ -61,12 +43,42 @@
    }
   },
   {
+   "manchete": "Aposentado que ganha acima do mínimo tem reajuste menor em janeiro: o INSS corrige pelo INPC do ano, e não pelo aumento do salário mínimo, e o índice sai em 12 de janeiro",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 30,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-21T19:14:06Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGplOG9LQVkwcThRZzNldlQwa1YxalIzMGo0WWpkUmJPX0VqZm13WEFDWGc4eGFtSWNjRGJTRXhUZ2lBeGtXMnMtZEpVUmxrUVRvanItR1JTd2I5RzA5VGlYRndQb3ZDMXhPRFJqU2pydHJ3UU9GZ0FSc1pOVE5YdlpFNGc0b19VV1k0dGNMTDV1Tm1KTmpiYVJOVUVTVnM?oc=5",
+   "editoria": "economia",
+   "nota": 8,
+   "esquentou": true,
+   "lente": [
+    "salario",
+    "aposentad",
+    "inss",
+    "reajuste"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 3,
+    "P": 3,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Reajuste menor do INSS afeta milhões de aposentados acima do mínimo.",
+    "soma": 6
+   }
+  },
+  {
    "manchete": "Fabio Serapião: Mendonça autoriza abertura de inquérito contra Hugo Motta no caso Master",
    "secoes": [
     "B"
    ],
-   "veiculos": 72,
-   "veiculos_3h": 6,
+   "veiculos": 75,
+   "veiculos_3h": 21,
    "na_pauta_desde": "2026-12-21T21:08:40Z",
    "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml",
    "editoria": "politica",
@@ -89,14 +101,49 @@
    }
   },
   {
+   "manchete": "PF faz buscas em operação contra Flávio Bolsonaro e Willer Tomaz",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 30,
+   "veiculos_3h": 29,
+   "na_pauta_desde": "2026-12-22T11:08:51Z",
+   "link": "https://c-level.folha.uol.com.br/negocios/2026/12/pf-faz-buscas-em-operacao-contra-flavio-bolsonaro-e-willer-tomaz.shtml",
+   "editoria": "politica",
+   "nota": 7,
+   "esquentou": false,
+   "lente": [
+    "bolsonar",
+    "flavio"
+   ]
+  },
+  {
+   "manchete": "TSE investiga Flávio Bolsonaro por suspeita de redução de ônibus em Salvador durante eleição",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 43,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-21T23:08:08Z",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
+   "editoria": "eleicoes",
+   "nota": 7,
+   "esquentou": false,
+   "lente": [
+    "bolsonar",
+    "flavio"
+   ]
+  },
+  {
    "manchete": "Gilmar vota para impedir que ministros do STF derrubem decisões de colegas",
    "secoes": [
     "B"
    ],
-   "veiculos": 42,
-   "veiculos_3h": 5,
+   "veiculos": 44,
+   "veiculos_3h": 13,
    "na_pauta_desde": "2026-12-21T09:43:36Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-restringir-decisoes-conflitantes-de-ministros-no-stf.ghtml",
+   "link": "https://www.gazetadopovo.com.br/republica/guerra-decisoes-monocraticas-fachin-convocar-sessao-extraordinaria-stf/",
    "editoria": "politica",
    "nota": 4,
    "esquentou": false,
@@ -114,42 +161,17 @@
    }
   },
   {
-   "manchete": "Ex-secretário de Saúde de Boa Vista e médico são alvos de operação da PF contra desvio de R$ 20 milhões",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 16,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-21T12:09:49Z",
-   "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/22/medico-usava-instituto-como-ponte-em-esquema-alvo-da-pf-por-desvio-de-r-20-milhoes-na-saude-de-boa-vista.ghtml",
-   "editoria": "politica",
-   "nota": 5,
-   "esquentou": true,
-   "lente": [],
-   "ia": {
-    "editoria": "saude",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Operação da PF investiga desvio milionário na saúde de Boa Vista.",
-    "soma": 5
-   }
-  },
-  {
    "manchete": "INSS começa a pagar benefícios de dezembro nesta terça-feira",
    "secoes": [
     "B"
    ],
-   "veiculos": 17,
-   "veiculos_3h": 6,
+   "veiculos": 21,
+   "veiculos_3h": 11,
    "na_pauta_desde": "2026-12-21T09:43:36Z",
    "link": "https://g1.globo.com/economia/noticia/2026/12/22/inss-inicia-pagamento-de-beneficios-de-dezembro-veja-calendario.ghtml",
    "editoria": "economia",
    "nota": 5,
-   "esquentou": false,
+   "esquentou": true,
    "lente": [
     "inss"
    ],
@@ -166,94 +188,34 @@
    }
   },
   {
-   "manchete": "Rafael Fonteles, do PT, é o governador com melhor avaliação do Brasil, segundo ranking da AtlasIntel",
+   "manchete": "Concurso da UFS oferta vagas para professor com salário de R$ 26,3 mil",
    "secoes": [
     "B"
    ],
-   "veiculos": 39,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-21T19:08:13Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd0NQbVg3M1pERFVhMFJHenhVT1FRTnV4TVpNZzdhN1ZyOUFsNUU5MGl6c1dQSks2cW9DWE52RUVYMnl4Sm9SVU1LbTZrWHllaXZjZTdXV09zT193Q3JRSTRDTXo3MUFDMEM2RFJlTDYzNG5OM3gyNEl2QWg0YWFob0R3?oc=5",
-   "editoria": "eleicoes",
-   "nota": 4,
-   "esquentou": true,
-   "lente": [],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 3,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ranking de governadores gera engajamento e discussão político-partidária.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Congresso deve votar marco legal da Inteligência Artificial nesta 2ª",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 66,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-22T01:08:46Z",
-   "link": "https://www.gazetadopovo.com.br/republica/entidades-reagem-contra-marco-legal-ia-deve-ser-votado-camara/",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Marco regulatório da IA afeta direitos e empregos, tema quente no Congresso.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Apoio da Casa Branca a empresa dos Emirados ligada à família Trump causa disputa sobre mina de ouro na Venezuela",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-22T09:11:11Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/empresa-dos-emirados-ligada-a-familia-trump-queria-mina-na-venezuela-ajuda-da-casa-branca-acirrou-disputa.shtml",
-   "editoria": "america_latina",
-   "nota": 4,
+   "veiculos": 29,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2026-12-21T05:56:00Z",
+   "link": "https://www.metropoles.com/distrito-federal/gdf-oferece-60-vagas-gratuitas-em-cursos-de-estetica-para-maes-atipicas",
+   "editoria": "economia",
+   "nota": 6,
    "esquentou": false,
    "lente": [
-    "trump"
+    "salario",
+    "vagas"
    ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Envolvimento da família Trump em disputa de mina na Venezuela rende apuração.",
-    "soma": 4
-   }
+   "outras_manchetes": 1
   },
   {
    "manchete": "Sergipe recebe primeiras doses da vacina contra a Mpox enviadas pelo Ministério da Saúde",
    "secoes": [
     "B"
    ],
-   "veiculos": 13,
-   "veiculos_3h": 4,
+   "veiculos": 7,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-21T09:43:36Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-pode-ter-recorde-de-temperatura-do-ano-nesta-terca-feira-22.shtml",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2ladEF1MFppbTVFNE44WEVZR3B2Wm5ZM21Gd3ZIOHVQaTBxcXF1OXlCQVZ4X292TnIzeWNwYU1Rdm1jMmFpTy1YeF9oZ25NYU9TOFh0YWwyTE9kbkZXMmV0eW56TlpMdlQweHktOFBvRm4yc0x3X1NFelp1ZmRDVGs2Y3JLRWgwdUhIeUVRZGwzbkpwaXhYSnRjSXc4WjVOclkzTVhTaGxjeUE4LXhkRkV0QQ?oc=5",
    "editoria": "saude",
-   "nota": 5,
+   "nota": 4,
    "esquentou": false,
    "lente": [],
    "ia": {
@@ -269,41 +231,14 @@
    }
   },
   {
-   "manchete": "Filho do presidente da Caixa nega ter favorecido o Master em negociações com a estatal",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-22T09:11:11Z",
-   "link": "https://www.gazetadopovo.com.br/republica/filho-do-presidente-da-caixa-nega-ter-favorecido-o-master-em-negociacoes-com-a-estatal/",
-   "editoria": "politica",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "master"
-   ],
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Denúncia envolvendo filho do presidente da Caixa e o caso Master.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Instituto Federal abre 100 vagas em cursos gratuitos no litoral de SP com bolsa mensal de R$ 500 para jovens",
+   "manchete": "Cursinho da Faculdade de Medicina da USP tem inscrições abertas para 300 vagas em 2027",
    "secoes": [
     "B"
    ],
-   "veiculos": 8,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-21T05:56:00Z",
-   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/22/governo-do-df-oferece-500-vagas-gratuitas-em-cursos-de-qualificacao-profissional.ghtml",
+   "veiculos": 10,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-21T11:07:18Z",
+   "link": "https://www1.folha.uol.com.br/educacao/2026/12/cursinho-da-faculdade-de-medicina-da-usp-tem-inscricoes-abertas-para-300-vagas-em-2027.shtml",
    "editoria": "educacao",
    "nota": 5,
    "esquentou": false,
@@ -312,137 +247,167 @@
    ]
   },
   {
-   "manchete": "China adverte EUA para que parem de prejudicar relações da China com América Latina após revogação de vistos",
+   "manchete": "China adverte os EUA para que parem de prejudicar seus laços com a América Latina após revogação de vistos",
    "secoes": [
     "B",
+    "C-internacional",
     "D-america_latina"
    ],
    "veiculos": 6,
-   "veiculos_3h": 3,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-21T23:08:08Z",
-   "link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/22/china-adverte-eua-para-que-parem-de-prejudicar-relacoes-da-china-com-america-latina-apos-revogacao-de-vistos.htm",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/22/china-adverte-os-eua-para-que-parem-de-prejudicar-seus-lacos-com-a-america-latina.ghtml",
    "editoria": "america_latina",
    "nota": 5,
    "esquentou": false,
    "lente": []
   },
   {
-   "manchete": "Governo convida vice da Argentina para posse de Lula; Milei segue 'barrado'",
+   "manchete": "Vorcaro autorizou repasses de pelo menos R$ 43,7 milhões a empresa de cunhada de Hugo Motta",
    "secoes": [
-    "D-america_latina"
+    "B",
+    "C-nacional"
    ],
-   "veiculos": 6,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-21T19:08:13Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3pYOWNtMERnY2M0bDVUV0syYXhjeUQ0RXRVeW1sam1pZE1YZ2twaVpQTUxiaEtyMmR5MVBOblR5c1I5T0gyZHZLRjZyQ3MyTHVmaC1EVG5mYVdSNU16ek9xTGhHQUVCZ3hUdWlCWFhQX3hrcC1pRlNyX3UwSzNhamk0S3hOTmtGN0xpV1ZxTGJacGpETHluVzhicGZCQjZLeGprSU4xYmQ?oc=5",
-   "editoria": "america_latina",
+   "veiculos": 5,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-22T11:08:51Z",
+   "link": "https://www.brasil247.com/poder/vorcaro-liberou-r-437-milhoes-para-empresa-de-cunhada-de-hugo-motta-aponta-pf/",
+   "editoria": "politica",
    "nota": 5,
    "esquentou": false,
    "lente": [
-    "milei"
+    "vorcaro"
    ]
   },
   {
-   "manchete": "Governo fiscaliza fim da escala 6x1 e orienta empresas nos primeiros 90 dias; entenda",
+   "manchete": "China rebate EUA e nega ter agentes de influência na América Central e Caribe",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 17,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-21T23:08:08Z",
+   "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/22/china-rebate-eua-e-nega-ter-agentes-de-influencia-na-america-central-e-caribe.htm",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Gobierno endurece el tono ante crisis ambiental y pide que CEO mundial de Anglo American viaje a Chile",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-22T01:08:46Z",
+   "link": "https://www.telesurtv.net/reprimen-chile-minera-contaminacion-mapocho/",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "PF deflagra operação para investigar lavagem de dinheiro envolvendo plataformas de apostas esportivas",
    "secoes": [
     "B",
     "C-nacional"
    ],
    "veiculos": 3,
    "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-22T09:11:11Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-fiscaliza-fim-da-escala-6x1-e-orienta-empresas-nos-primeiros-90-dias-entenda.shtml",
-   "editoria": "economia",
-   "nota": 4,
+   "na_pauta_desde": "2026-12-22T11:08:51Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml",
+   "editoria": "politica",
+   "nota": 5,
    "esquentou": false,
    "lente": [
-    "6x1"
+    "lavagem"
    ]
   },
   {
-   "manchete": "EUA anuncia sanções para combater influência chinesa no Caribe e na América Central",
+   "manchete": "Líder da Groenlândia diz que temia ser capturado por militares dos EUA",
    "secoes": [
+    "B",
     "D-america_latina"
    ],
-   "veiculos": 14,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-21T23:08:08Z",
-   "link": "https://www.cartacapital.com.br/mundo/governo-trump-anuncia-sancoes-para-tentar-frear-influencia-da-china-no-caribe-e-na-america-central/",
+   "veiculos": 18,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-21T14:09:01Z",
+   "link": "https://www.gazetadopovo.com.br/mundo/premie-groenlandia-diz-temeu-ser-capturado-eua-crise-trump/",
    "editoria": "america_latina",
-   "nota": 4,
+   "nota": 5,
    "esquentou": false,
    "lente": []
   },
   {
-   "manchete": "Greve em BH: ônibus circulam normalmente no início desta segunda (21/12)",
+   "manchete": "Demócratas acusan a Trump de «conspirar» para lanzar una operación militar en Cuba - EFE",
    "secoes": [
-    "B"
-   ],
-   "veiculos": 6,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-21T19:29:44Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTW16MVlBa0UxOGRRdmx4MFVHVVVya2UzbkU2OGFzb1RIWno5OGctaXdpTkZ5S29QQUh6YzhBbmlQSVlYdmpJdnFfRU14TURpV2NGZTM3Q3lLa25zX29icVdZUy1uVkprYWdveXVpLU0xUGJKRThheWs5ZHZQdVdLU01nbm1UZ29XV21fMDdtaHNiaTJKeG1HYzZjZ1VqbUc1T3J5ZzIyVFhMb3U4UHhZLW9FNFlESGUtMndz0gHAAUFVX3lxTE5YVnYzYjdHaTc3Y3JRU3lydmNXLTlrWEdiR25lVlRvcmpVaUQ3MDQzMWdwN3BlVENFR01uVGNBUFJYYjhUeXp1QnlQQmNsbHlkMDlqanZNMFU2a2t3OURnT29PbnhZZ2xhTXNrcUtNVE1TZ3RiNWNSNFdhZ2NSdWxNNGFuYlljVUZQZEhNcERDdHBpTzE3a3doLTc2NFVFbnUxUGxHSm1veEpZZVNFbEt6b3F4bUxVQkhaTmEyTl9KNg?oc=5",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "greve"
-   ]
-  },
-  {
-   "manchete": "Gobierno endurece el tono ante crisis ambiental y pide que CEO mundial de Anglo American viaje a Chile",
-   "secoes": [
+    "B",
     "D-america_latina"
    ],
    "veiculos": 5,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-22T01:08:46Z",
-   "link": "https://www.telesurtv.net/reprimen-chile-minera-contaminacion-mapocho/",
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-21T09:43:36Z",
+   "link": "https://elpais.com/america/iberoamerica-democracia/2026-12-22/cuba-la-crisis-y-el-peligro-de-una-operacion-militar-estadounidense.html",
    "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "trump"
+   ]
+  },
+  {
+   "manchete": "Procon Maceió divulga pesquisa de preços da Cesta Básica de dezembro",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-21T21:08:40Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWhLelExT2I4ZFNnVnAwQ0YzY2R4ejVBbDZYVldHTmloeWtaZERMMXhhUHFmRlpyZnBKQWlUSFB2NFZsdXpqREVSR09KZjRCT0t6d2tVNnJCWm1MVzRaODBhb1p0aFpjMFhNQUpaX2pKWkdlelhUdWo1Y3l4QXlsZF9SZ041UkFEUDNMa1BCNDM4c2dNbG13YlJzYXJPU05QRWlZel9iRDNZT0Vl?oc=5",
+   "editoria": "roca",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "cesta basica"
+   ]
+  },
+  {
+   "manchete": "AtlasIntel: Daniel Vilela tem 72% de aprovação e inicia 2027 entre os governadores mais bem avaliados do país",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 22,
+   "veiculos_3h": 15,
+   "na_pauta_desde": "2026-12-21T19:08:13Z",
+   "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/22/elmano-tem-aprovacao-de-56percent-dos-cearenses-mostra-pesquisa-quaest.ghtml",
+   "editoria": "eleicoes",
    "nota": 4,
    "esquentou": false,
    "lente": []
   },
   {
-   "manchete": "Mexican immigrant dies in ICE custody; Mexico demands answers",
+   "manchete": "Cotado para o MEC, Fonteles lidera aprovação entre governadores, diz Quaest",
    "secoes": [
-    "B",
-    "C-internacional",
-    "D-america_latina"
+    "B"
    ],
-   "veiculos": 2,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-22T09:37:07Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUzU0cHNyMXVtU3F0amJkaGoxN3V5bE1FWkZhYnRhdFJkSW8xY3h2VnZJdnB5aEpNQWt1OE40SDRaeU9wM2w1X1dza1U3S3lwdmJGUE1xUDNjSGJaTVFKR0xYWDNYbHBzbXJ4WUhKUmdSdDhVa1A0RDFiN0NodjlvOVFUUTRSdzhPT1FhYzl1RmdSb2pWUWpEUDJqaXlLZ9IBowFBVV95cUxQaFVHUm9fUTN6dmw3QmNwRlRPNDlIZFlrMlhYZnl1dzBaNVZpVkxaRmtlZUhqU25aUURVWEktVTZhaDY3bVpDdHRSc0k2S0lpcnZVTVpoTmlYVDVVcm13aWJOY1lJTXVvTFZTWFZNQ0tOcll0NEhSbGVNaERZa2VrcEtnZXVaS21rQUJ4VE9zYmRxUGVLYXNyUEhwVEZhQ1lycWRr?oc=5",
-   "editoria": "america_latina",
+   "veiculos": 16,
+   "veiculos_3h": 8,
+   "na_pauta_desde": "2026-12-21T19:08:13Z",
+   "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/quaest-aprovacao-governadores.ghtm",
+   "editoria": "eleicoes",
    "nota": 4,
    "esquentou": false,
-   "lente": [
-    "ice"
-   ]
-  },
-  {
-   "manchete": "Justiça Federal determina atuação conjunta para reforçar segurança na Terra Indígena Nonoai",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-22T09:37:07Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXRPeGpRNHQ1SkNiV1NJVFpERnR0aWVYaVViQm1lNHQwREpJZFh1ams4dHl2NzdUeWZGVXd5eDdVWlh2OTdTOW5pNlJBVHlJM2hEVzlsZkNOeHJzcTFZbVBicS03WGhFbGw2UmlKV1dZZUJ3eXNiaGxvWWhyOHJTN0lMS3VTUkdPZV85VWVwRmxIZi1lUjI2ZzFjbXVjX0VGYUl1S1JyNlNUelE3V3FLX0ZEM09nd0hGaGxtZVF2czlzNFpJVnc?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "indigena"
-   ]
+   "lente": []
   }
  ],
  "rebaixados": [
   {
    "manchete": "Alerta internacional sobre lavagem de dinheiro na advocacia completa 3 anos sem medidas da OAB",
    "veiculos": 2,
-   "veiculos_3h": 2,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-22T09:11:11Z",
    "esquentou": false,
    "ia": {
@@ -458,28 +423,10 @@
    }
   },
   {
-   "manchete": "Brent sobe 0,66% e fecha a US$ 90,61 com tensão no Oriente Médio",
-   "veiculos": 11,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-21T21:08:40Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Alta do petróleo afeta custos e inflação para trabalhadores.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Dois Riachos transforma escola Santa Maria em unidade de educação quilombola",
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-22T09:11:11Z",
+   "manchete": "Processos Seletivos Especiais Indígena e Quilombola 2027: Resultados finais divulgados nesta segunda-feira, 21",
+   "veiculos": 4,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-21T17:09:53Z",
    "esquentou": false,
    "ia": {
     "editoria": "educacao",
@@ -489,14 +436,14 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Transformação em escola quilombola é vitória local importante para a comunidade.",
+    "motivo": "Divulgação de resultados de processos seletivos para indígenas e quilombolas.",
     "soma": 2
    }
   },
   {
    "manchete": "“Raízes do Guaporé: Histórias, Memórias e Cultura Quilombola” é exibido na UNIR de Vilhena para estudantes de Pedagogia e comunidade surda",
    "veiculos": 1,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-22T09:11:11Z",
    "esquentou": false,
    "ia": {
@@ -512,27 +459,9 @@
    }
   },
   {
-   "manchete": "Secretaria de Agricultura Familiar terá orçamento de R$ 3,4 milhões em Sinop",
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-22T09:11:11Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "roca",
-    "I": 1,
-    "V": 1,
-    "P": 0,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Orçamento de secretaria municipal de agricultura tem alcance restrito.",
-    "soma": 2
-   }
-  },
-  {
    "manchete": "EUA enviam tropas a Guantánamo e ampliam ameaças a Cuba",
-   "veiculos": 20,
-   "veiculos_3h": 1,
+   "veiculos": 24,
+   "veiculos_3h": 8,
    "na_pauta_desde": "2026-12-21T17:09:53Z",
    "esquentou": true,
    "ia": {
@@ -549,8 +478,8 @@
   },
   {
    "manchete": "China pede que EUA parem de ameaçar Cuba em meio a temores sobre possível ataque americano",
-   "veiculos": 37,
-   "veiculos_3h": 1,
+   "veiculos": 35,
+   "veiculos_3h": 6,
    "na_pauta_desde": "2026-12-22T01:53:42Z",
    "esquentou": true,
    "ia": {
@@ -563,24 +492,6 @@
     "risco": "",
     "motivo": "Repetição de ameaças dos EUA a Cuba, já abordado em posts anteriores.",
     "soma": 4
-   }
-  },
-  {
-   "manchete": "Entraves à ajuda empurram Sudão do Sul para a fome, diz ONG",
-   "veiculos": 2,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-22T09:11:11Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "fora",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Crise humanitária grave no Sudão do Sul, mas sem impacto direto no Brasil.",
-    "soma": 2
    }
   },
   {
@@ -600,86 +511,68 @@
     "motivo": "Fome no Sudão do Sul é repetição do contexto da questão 8.",
     "soma": 2
    }
-  },
-  {
-   "manchete": "União Europeia emite 77,8 mil Cartões Azuis para trabalhadores estrangeiros",
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-22T09:11:11Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "fora",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Cartões para trabalhadores na União Europeia têm pouca repercussão no Brasil.",
-    "soma": 2
-   }
   }
  ],
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
-   "manchete": "Lula confirma quatro ministros para o próximo mandato e anuncia Audo Faleiro como novo chanceler",
-   "veiculos": 82,
-   "veiculos_3h": 6,
+   "manchete": "Resultado do Encceja 2026 sai hoje (21) pelo INEP: veja notas e quem passa",
+   "veiculos": 63,
+   "veiculos_3h": 7,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Resultado do Encceja 2026: consulta e certificação",
-   "veiculos": 58,
-   "veiculos_3h": 1,
+   "manchete": "Lula escolhe novo chanceler e mantém três ministros no próximo mandato",
+   "veiculos": 46,
+   "veiculos_3h": 3,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus em Salvador na eleição",
-   "veiculos": 48,
-   "veiculos_3h": 2,
-   "motivo": "repetido (20261220-1015-tse-flavio-onibus-salvador)"
-  },
-  {
-   "manchete": "Assembleia Geral da ONU se reúne para confirmar Catherine Pollard como secretária-geral interina",
-   "veiculos": 26,
+   "manchete": "Fachin arquiva pedido de prisão preventiva contra Eduardo Bolsonaro",
+   "veiculos": 43,
    "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Senado aprova controles mais rígidos à exportação de chips de IA para a China; votação na Câmara é esperada para segunda-feira",
-   "veiculos": 13,
-   "veiculos_3h": 1,
+   "manchete": "Conselho de Segurança propõe Catherine Pollard como secretária-geral interina da ONU",
+   "veiculos": 29,
+   "veiculos_3h": 5,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Verão começa nesta segunda com previsão de calor e pancadas de chuva no Sul de Minas",
+   "veiculos": 17,
+   "veiculos_3h": 4,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Irán: Guardia Revolucionaria de Irán: El emplazamiento del sistema de defensa antimisiles Patriot en la base aérea de Ali Al Salem, en Kuwait, fue atacado con misiles tierra-tierra.",
+   "veiculos": 14,
+   "veiculos_3h": 3,
+   "motivo": "fora: crime ou tragedia (atacado)"
+  },
+  {
+   "manchete": "China ameaça adotar “medidas contundentes” contra restrições dos EUA à exportação de chips",
+   "veiculos": 12,
+   "veiculos_3h": 3,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Janones nega que Lula tenha associado mpox à população LGBT",
+   "manchete": "Dupla Sena 3047: prêmio pode chegar a R$ 670 mil",
    "veiculos": 10,
-   "veiculos_3h": 1,
+   "veiculos_3h": 4,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Novo líder de Israel se reúne com Trump após desgaste na relação entre os países",
-   "veiculos": 9,
-   "veiculos_3h": 1,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
+   "manchete": "Posse de Lula já tem 26 líderes mundiais confirmados e cerca de cem delegações",
+   "veiculos": 10,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
   },
   {
-   "manchete": "Mais de 25 chefes de Estado e de governo confirmam presença na cerimônia de posse de Lula",
+   "manchete": "Só 16% veem melhora na economia, menor índice do terceiro mandato de Lula",
    "veiculos": 8,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Muere a los 86 años el actor Lance Henriksen, Bishop en la saga ‘Alien’",
-   "veiculos": 7,
-   "veiculos_3h": 1,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "China ameaça retaliar EUA por restrição a chips que atinge o Brasil",
-   "veiculos": 6,
-   "veiculos_3h": 3,
+   "veiculos_3h": 8,
    "motivo": "sem editoria"
   }
  ]
