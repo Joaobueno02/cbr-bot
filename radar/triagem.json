@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-23T20:08:12Z",
- "pauta_quando": "2026-12-23T20:08:11Z",
+ "quando": "2026-12-23T22:00:17Z",
+ "pauta_quando": "2026-12-23T22:00:15Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,25 +9,25 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 19,
-  "falhas_antes": null,
-  "pedidos_hoje": 16
+  "avaliados_agora": 20,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 18
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 147,
- "novos_3h": 6,
- "esquentaram": 6,
+ "total_assuntos": 150,
+ "novos_3h": 8,
+ "esquentaram": 8,
  "candidatos": [
   {
-   "manchete": "Quaest mostra que 47% aprovam o governo do presidente Lula e 45% desaprovam",
+   "manchete": "Lula anuncia Rui Costa como novo ministro de Minas e Energia a partir de janeiro | Agora Brasil",
    "secoes": [
     "B"
    ],
-   "veiculos": 75,
-   "veiculos_3h": 8,
-   "na_pauta_desde": "2026-12-23T10:07:30Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/23/quaest-47percent-aprovam-governo-lula-e-45percent-desaprovam-veja-resultados-por-estado.ghtml",
-   "editoria": "eleicoes",
+   "veiculos": 126,
+   "veiculos_3h": 105,
+   "na_pauta_desde": "2026-12-23T18:08:47Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml",
+   "editoria": "politica",
    "nota": 4,
    "esquentou": false,
    "lente": [],
@@ -39,7 +39,35 @@
     "formato": "reels",
     "repetido": false,
     "risco": "",
-    "motivo": "Pesquisa Quaest mostra aprovação e desapropração do governo Lula.",
+    "motivo": "Lula anuncia Rui Costa como novo ministro de Minas e Energia.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "TSE admite ação de Flávio Bolsonaro que pede cassação de Lula e Alckmin",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 47,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-22T19:07:16Z",
+   "link": "https://www.gazetadopovo.com.br/republica/tse-admite-acao-de-flavio-contra-lula-e-alckmin-por-uso-eleitoral-de-beneficios-sociais/",
+   "editoria": "eleicoes",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "bolsonar",
+    "flavio"
+   ],
+   "ia": {
+    "editoria": "eleicoes",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "TSE admite ação de Flávio Bolsonaro pedindo cassação.",
     "soma": 6
    }
   },
@@ -48,8 +76,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 21,
-   "veiculos_3h": 5,
+   "veiculos": 22,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-23T12:07:11Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/23/congresso-promulga-norma-que-dificulta-aborto-legal-em-criancas-vitima-de-violencia-sexual.ghtml",
    "editoria": "politica",
@@ -69,30 +97,241 @@
    }
   },
   {
-   "manchete": "Abono Salarial: mais de 239 mil trabalhadores ainda podem sacar benefício",
+   "manchete": "Governo fecha acordo para comprar remédio de alto custo contra câncer com preço sigiloso",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 27,
+   "veiculos_3h": 27,
+   "na_pauta_desde": "2026-12-23T20:08:11Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/governo-fecha-acordo-para-comprar-remedio-de-alto-custo-contra-cancer-com-preco-sigiloso.shtml",
+   "editoria": "saude",
+   "nota": 5,
+   "esquentou": true,
+   "lente": [],
+   "ia": {
+    "editoria": "saude",
+    "I": 3,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Governo fecha acordo sigiloso para remédio contra câncer.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Lula deixa de fora de indulto natalino condenados por crimes organizado, financeiro e por atos golpistas",
+   "secoes": [
+    "A",
+    "B"
+   ],
+   "veiculos": 14,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-23T20:08:11Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-concede-indulto-e-deixa-de-fora-lideres-de-faccoes-e-condenados-por-atos-golpistas.ghtml",
+   "editoria": "gerais",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "politica",
+    "I": 3,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Lula exclui golpistas e crimes financeiros do indulto natalino.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "A Grande São Luís amanheceu nesta quarta-feira (23) com uma greve de rodoviários de sete empresas de transporte coletivo. A paralisação afeta cerca de 85 linhas. Segundo o Sindicato dos Rodoviários do Maranhão (STTREMA), a greve foi motivada pelo",
    "secoes": [
     "B"
    ],
-   "veiculos": 15,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-23T00:07:17Z",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeW5uaHR5VGJ6UVowc21EWi00dkVYcWVQQXVxUUJOVWRzX0hnZTdPOHRtYUUtSzZsRUVMZEpxYVYySml2VmNfNzdtNkU3a2dhZ1IxTi1LLThLX3JLQmRtbXc1Zl90U0h2V0syX2xkM0VwMDV2M1k2TkROZGMxYlZsY0t6UXRyYUF5dFhuVXRnc0xURnlhZFFTM2lRaVA4Y05ja0Y5Ql9xekNSWjV6N0stejBlVmoyUVljazJuLTQ4dFNvV1RuTlQ4eGdoM2lEeHQ1MkR2WWxuVdIB3AFBVV95cUxOdHc4bmtQdkJIelM3b3FNMzhSV09yZmI3ejlfVHdWLTJXdi1kY3h1UXdQVldpcE9ndUN2N1luczlnd0l5MGNxbE9jeGY1MUFob29EcXNJaWoxN2V6TUV5Sm04OTd1ZFFfc0Rsd2c0UVJueHhtM0FWcjdiVjI2SnRURFlLZkI0eUxCQzZ2bHlKX0F1a1R1U3RnRHBoNGNNN3BuRW9ta2UzQ0NTQmtBWXU3ZmxZRFhiSVdqVFQzQWVvNnJJVEczY3NZTmZDWldhY0tlRjVZaldwOEdPYUJD?oc=5",
+   "veiculos": 6,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-23T10:07:30Z",
+   "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/23/greve-do-transporte-coletivo-em-uberaba-e-suspensa.ghtml",
    "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "greve"
+   ],
+   "ia": {
+    "editoria": "gerais",
+    "I": 3,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Greve de rodoviários afeta transporte na Grande São Luís.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões — Ministério da Saúde",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 7,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-23T00:07:17Z",
+   "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/orcamento-teresina-sancionado.ghtml",
+   "editoria": "politica",
    "nota": 5,
    "esquentou": true,
    "lente": [
-    "trabalhador"
+    "orcamento"
    ],
    "ia": {
-    "editoria": "economia",
+    "editoria": "saude",
+    "I": 3,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Saúde terá o maior orçamento da história em 2027.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Transporte público será reajustado e prefeitura amplia tarifa social; entenda",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-23T22:00:15Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcDBNLVdSS3NNdktYeThLNTB4TzVndkFSakRzci0zdW9iYzJhTjVzUnZ2THFMM1RhYVVldTlCVGdLLXhua0d0SURmb2lJSFQ4UHhabkp1Y0tjYndPTUNrcHJSYk80MHBfNGJIRVc3NGMzNS00d2loOGp0aUZXQk52MWdPXy10MXBKY1JOa19wWXFFaWVFODFMbTkzdTBvdmUtMXplT3JwbWRra3R2TTE1aGJuUEFLT2ZUbUpMeW9WT3I2LVZpb0doY2gwUlFOWDlueThoTU8yWXJHUQ?oc=5",
+   "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "transporte publico"
+   ],
+   "ia": {
+    "editoria": "gerais",
     "I": 3,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Abono salarial disponível para milhares de trabalhadores.",
+    "motivo": "Reajuste no transporte público e ampliação de tarifa social.",
     "soma": 5
+   }
+  },
+  {
+   "manchete": "Lula apoia Davi Alcolumbre para conter danos na presidência do Senado",
+   "secoes": [
+    "B",
+    "D-famosos"
+   ],
+   "veiculos": 30,
+   "veiculos_3h": 9,
+   "na_pauta_desde": "2026-12-23T16:08:04Z",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-apoia-davi-alcolumbre-para-conter-danos-na-presidencia-do-senado/",
+   "editoria": "eleicoes",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Lula apoia Alcolumbre para conter danos no Senado.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "El Niño na América do Sul: Paraguai declara catástrofe climática e coloca Exército nas ruas; 34 morrem no Peru",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 24,
+   "veiculos_3h": 9,
+   "na_pauta_desde": "2026-12-23T14:09:20Z",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/23/el-nino-na-america-do-sul-paraguai-declara-catastrofe-climatica-e-deslizamentos-de-terra-no-peru-deixa-mortos.ghtml",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": true,
+   "lente": [],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Catástrofe climática no Paraguai e Peru devido ao El Niño.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Gilmar Mendes critica Dallagnol e diz que pessoas que distorceram a lei para punir desafetos agora dizem ser perseguidas",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 8,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2026-12-23T00:07:17Z",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-mendes-critica-dellagnol-e-diz-que-pessoas-que-distorceram-a-lei-para-punir-desafetos-agora-dizem-ser-perseguidas.shtml",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Gilmar Mendes critica Dallagnol e postura de perseguidos.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Empresário apontado pela PF como intermediário entre Ibaneis e Vorcaro obteve lucro de 2.100% em terreno no DF",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 4,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-23T22:00:15Z",
+   "link": "https://www.diariodocentrodomundo.com.br/empresario-aproximou-ibaneis-vorcaro-lucrou-terreno-publico-df/",
+   "editoria": "politica",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "vorcaro",
+    "lucro"
+   ],
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Lucro expressivo em terreno ligado a intermediário de Ibaneis.",
+    "soma": 4
    }
   },
   {
@@ -100,13 +339,13 @@
    "secoes": [
     "D-terra"
    ],
-   "veiculos": 3,
+   "veiculos": 4,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-23T14:09:20Z",
    "link": "https://mst.org.br/2026/12/23/comunidade-do-mst-com-mais-de-20-anos-de-luta-faz-marcha-para-cobrar-efetivacao-da-reforma-agraria-no-parana/",
    "editoria": "roca",
    "nota": 4,
-   "esquentou": false,
+   "esquentou": true,
    "lente": [
     "mst"
    ],
@@ -123,98 +362,71 @@
    }
   },
   {
-   "manchete": "Escolha de Trabuco para Fazenda é vista como ótima ou boa por 34%, diz Datafolha",
+   "manchete": "Wellington Dias será líder do governo no Senado",
    "secoes": [
     "B"
    ],
-   "veiculos": 26,
-   "veiculos_3h": 12,
-   "na_pauta_desde": "2026-12-23T10:07:30Z",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/escolha-de-trabuco-para-fazenda-e-vista-como-otima-ou-boa-por-34-diz-datafolha.shtml",
-   "editoria": "eleicoes",
+   "veiculos": 24,
+   "veiculos_3h": 13,
+   "na_pauta_desde": "2026-12-23T16:45:47Z",
+   "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/wellington-dias-lideranca-governo-senado-convite-lula.ghtml",
+   "editoria": "politica",
    "nota": 4,
-   "esquentou": false,
+   "esquentou": true,
    "lente": [],
    "ia": {
-    "editoria": "economia",
+    "editoria": "politica",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Avaliação de Trabuco para a Fazenda em pesquisa Datafolha.",
+    "motivo": "Wellington Dias será líder do governo no Senado.",
     "soma": 4
    }
   },
   {
-   "manchete": "Greve dos ônibus em Florianópolis tem reviravolta: motoristas suspendem paralisações até janeiro",
+   "manchete": "Trump recebe novo premiê de Israel nos EUA e diz que 'não há plano imediato em relação ao Irã'",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 40,
+   "veiculos_3h": 12,
+   "na_pauta_desde": "2026-12-22T22:11:08Z",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml",
+   "editoria": "america_latina",
+   "nota": 6,
+   "esquentou": true,
+   "lente": [
+    "trump"
+   ],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Geopolítica internacional, sem impacto direto imediato no bolso de quem trabalha.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Saiba quem é a deputada federal Jack Rocha, nova ministra da Igualdade Racial de Lula",
    "secoes": [
     "B",
     "C-nacional"
    ],
-   "veiculos": 10,
-   "veiculos_3h": 10,
-   "na_pauta_desde": "2026-12-23T18:08:47Z",
-   "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/23/greve-do-transporte-coletivo-em-uberaba-e-suspensa.ghtml",
-   "editoria": "economia",
+   "veiculos": 12,
+   "veiculos_3h": 12,
+   "na_pauta_desde": "2026-12-23T22:00:15Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-deputada-federal-jack-rocha-como-ministra-da-igualdade-racial.ghtml",
+   "editoria": "politica",
    "nota": 5,
-   "esquentou": true,
-   "lente": [
-    "greve"
-   ],
-   "ia": {
-    "editoria": "gerais",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Suspensão de greve de ônibus em Florianópolis após impasse.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Michelle Bolsonaro apoia Rogério Marinho na disputa pela liderança do Senado",
-   "secoes": [
-    "B",
-    "D-famosos"
-   ],
-   "veiculos": 27,
-   "veiculos_3h": 9,
-   "na_pauta_desde": "2026-12-23T16:08:04Z",
-   "link": "https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-apoia-rogerio-marinho-na-disputa-pela-lideranca-do-senado/",
-   "editoria": "eleicoes",
-   "nota": 6,
    "esquentou": false,
-   "lente": [
-    "bolsonar"
-   ],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Disputa interna na direita pelo comando do Senado.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Datafolha: Brasil está pior após Lula 3 para 39% e melhor para 36%",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 15,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-23T14:09:20Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/datafolha-brasil-esta-pior-apos-lula-3-para-39-e-melhor-para-36.shtml",
-   "editoria": "eleicoes",
-   "nota": 4,
-   "esquentou": true,
    "lente": [],
    "ia": {
     "editoria": "politica",
@@ -224,7 +436,60 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Datafolha traz avaliação sobre o governo Lula.",
+    "motivo": "Jack Rocha anunciada como ministra da Igualdade Racial.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Chefe de ONU está profundamente preocupado com escalada da \"retórica\" sobre Cuba",
+   "secoes": [
+    "B",
+    "C-internacional",
+    "D-america_latina"
+   ],
+   "veiculos": 8,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2026-12-23T20:08:11Z",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/23/chefe-da-onu-se-une-a-apelo-por-cuba-e-se-diz-profundamente-preocupado.ghtml",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "ONU preocupada com escalada retórica sobre Cuba.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Lula anuncia Reginaldo Lopes como ministro da Secretaria de Comunicação da Presidência; saiba quem é",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 7,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2026-12-23T22:00:15Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-como-ministro-da-secretaria-de-comunicacao-da-presidencia.ghtml",
+   "editoria": "politica",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Reginaldo Lopes anunciado como ministro da Secom.",
     "soma": 4
    }
   },
@@ -233,10 +498,10 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 19,
+   "veiculos": 20,
    "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-23T12:07:11Z",
-   "link": "https://www.diariodocentrodomundo.com.br/andre-mendonca-multa-lula-alckmin-propaganda-eleitoral/",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTkF1TF9DeEtlVVc5di1YVEVJX1dpelZkaWxjeGI1U1JsMG5YYWxDcl9qOWZsUGFsX2JRcXk5dW1uVjZDQlo5elhBbV9NMV8tMjVFRjFtRkEwSTV2Ym5tSjJUY2FLRFhaMmJQQ2VCNDdVd1lvaFJNQWZ6d1pZRDdYZHMydVhUeVIwTVFZTHRueXZWUUdLWGpEc0tyeWs5UTVqMDlURlRMbUFHYko1aTkwdUI3MEZsRDg0RmZxVXExUEE?oc=5",
    "editoria": "eleicoes",
    "nota": 5,
    "esquentou": true,
@@ -254,275 +519,57 @@
    }
   },
   {
-   "manchete": "Shell e Eneva fecham acordos para explorar petróleo e gás na Venezuela",
+   "manchete": "Defesa de Vorcaro pede a Mendonça que reveja prisão preventiva ainda durante o recesso do STF",
    "secoes": [
     "B",
-    "D-america_latina"
+    "C-nacional"
    ],
-   "veiculos": 16,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-23T00:07:17Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/eneva-fecha-acordo-com-pdvsa-para-explorar-petroleo-na-venezuela.shtml",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": true,
-   "lente": [],
+   "veiculos": 5,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-23T22:00:15Z",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVGhlalV5WkhZeTdTVUxvaTVpc3ZPMFJ3LThXSE0yZ1FlaDBOX2hyMlVoSXRpZ0EwMFNKZDZsVWJDVVVtMXhZZy1OZWFpdEdwMGZDUTBGcU5MNDA0Sm45ZVRPQ1BELWx0SFREMHFGbG01VG1UUzYyYWc2cWEtUFlFeGtJN0tHUUZPb1BqTjJpUFNhd1dqZHViYmZoLWJpSFFIUUJrR2JhVzM2aHRNQmtIZGFOVjRrSUxKa0s5WTdRZ2tCSFRBV01CWDI5NEM?oc=5",
+   "editoria": "politica",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "vorcaro"
+   ],
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "gerais",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Acordos petrolíferos na Venezuela envolvendo multinacionais.",
+    "motivo": "Defesa de Vorcaro tenta soltura no STF.",
     "soma": 4
    }
-  },
-  {
-   "manchete": "MST se reúne com o presidente Lula para discutir a Reforma Agrária",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 5,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-22T19:07:16Z",
-   "link": "https://vermelho.org.br/2026/12/23/lula-recebe-mst-e-projeta-novos-rumos-para-a-reforma-agraria/?utm_source=rss&utm_medium=rss&utm_campaign=lula-recebe-mst-e-projeta-novos-rumos-para-a-reforma-agraria",
-   "editoria": "roca",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "mst"
-   ],
-   "outras_manchetes": 1,
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "MST se reúne com Lula para discutir reforma agrária.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Mendonça manda soltar ex-diretor do INSS e dirigente da Conafer presos há mais de um ano",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-23T20:08:11Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/mendonca-manda-soltar-ex-diretor-do-inss-e-dirigente-da-conafer-presos-ha-mais-de-um-ano.shtml",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "inss"
-   ]
-  },
-  {
-   "manchete": "Shopping centers montam quebra-cabeça para organizar equipes no primeiro Natal sem escala 6x1",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-23T18:08:47Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/shopping-centers-montam-quebra-cabeca-para-organizar-equipes-no-primeiro-natal-sem-escala-6x1.shtml",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "6x1"
-   ]
-  },
-  {
-   "manchete": "Al menos 23 muertos por nueva avalancha de lodo en Perú por lluvias",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 6,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-22T22:11:08Z",
-   "link": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Gobierno declara “catástrofe climática” por temporal e inundaciones en todo el Paraguay - Política",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 5,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-23T14:09:20Z",
-   "link": "https://www.telesurtv.net/paraguay-catastrofe-climatica-inundaciones/",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Milei faz gesto de choro a parlamentares da oposição na Argentina",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-23T18:08:47Z",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/23/milei-choro-provocar-oposicao-parlamentares-sessao-camara-argentina.ghtml",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "milei"
-   ]
-  },
-  {
-   "manchete": "Pembrolizumabe: Saúde conclui negociação para ampliar acesso à imunoterapia de alto custo contra câncer no SUS",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-23T20:08:11Z",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWlYwNTYxOGVvdUY5Z3M2WmRCZ3ZMdzNUbHNJOV9hSW85Y0dWUUxGZnpRY1Z4Nm92SENYN2FpYVRxMWVkd0MtRmhkQUJKeUNTVENzWF9lYmloMGRoR2pOTFU3V3ZLUm5Kc2JpUUVNNDNtVTJJZ1NIOGJTbEVJUHVqUjV3MWNhUk1nZUdIWVJkUUVOWVBJd3NiSVVLT21UbGJZTHpLS2loMFJJUEUyWUhRejhEQW9yWnVZdERVemJwTktxb1NuRXNpX05JOThXQ0hPbWJjOFpMWUk5UUFGMmc?oc=5",
-   "editoria": "saude",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "sus"
-   ]
-  },
-  {
-   "manchete": "Maricá: Agricultura Familiar Ganha Destaque na Cesta Natal Para Todos",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 7,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-22T15:08:12Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkk3UU94MlljY01CaUtpUnFBeEY1RjZrejJycWFrQzJQcU9hbDNCR2pwYkhYMmkwajkxb04tNXRtMG5BWDJqS2M2X3JBUUljbEd5aTlfU250eFBOd05ramE3TnZVaEVjWmQ3RGhRd1Q1UUh5Mm1vN04yeV90OGd2VGE1UHFLZHhWSF9wNm96SU5NYmxWekRJS2pCcTViNHE3TWxrbnEzdnF1a2Q3OVE?oc=5",
-   "editoria": "roca",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Justiça determina que Alba instale imediatamente CPI para investigar ações do MST na Bahia",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-23T00:07:17Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDdkVzA1SDlyeG5oa3ozUnBZZTJ1OHJBQzBETjZnWXU0czcwV3pUMlIxRTRMYkRVb3F3V2F6dTJzdlRaVXVhaUxLdXYzSTZ6SkdXcEVzcDdobU9PaVUtZXRZX25PRHNXcHFRN2NCVzJROFJhdE5lcnB4dTM3UDNUZm9hS1kzaHdYbVppUXM0YVd6VElOdGVuMjBzaFdaNDRaaEYwbnB0dmZxYllvVGZicldXTDQ3SlF2c2FNTXA4X2o?oc=5",
-   "editoria": "roca",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "mst"
-   ]
-  },
-  {
-   "manchete": "Palmeira dos Índios fortalece ações de combate à fome e integra implementação do Protocolo Brasil Sem Fome",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-23T18:08:47Z",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNODBVWFQ2N1YwTGtEOXV4TTh5dXE2X3kwN3dET2ZtVkpIdDF6UU5zOVZ2eWFabVhIenFTWU1MeHNwVE5WZVhEZG9Uck1ZMjNfS1NlYVJwdlFFTWpvRmhGUHJ4Q3ZfWklzYkFqQzhPUUtudWlldHZJbWpHRkNYczdickV1UEstSXdweEw3TGlua0xNVUVZeUFlbDJWSWZfbjNBdkc4Z0hKNnFiZTZVbkFNUEZ3THBKT3RwTjgwU0lUZmdKdUxqaC15Qk5LRHdnRXgtOVNoWnJ4REwwVWJqaUxlQzBvTjE?oc=5",
-   "editoria": "roca",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "fome"
-   ]
   }
  ],
  "rebaixados": [
   {
-   "manchete": "El Niño na América do Sul: Paraguai declara catástrofe climática e coloca Exército nas ruas; 34 morrem no Peru",
-   "veiculos": 10,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-23T14:09:20Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "Tragédia com vítimas",
-    "motivo": "Impacto climático severo e crise humanitária na América do Sul.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Governo fecha acordo para comprar remédio de alto custo contra câncer com preço sigiloso",
-   "veiculos": 6,
-   "veiculos_3h": 6,
+   "manchete": "Conselho suspende pagamentos ao Banco do Brasil para reembolso de subvenção de juros para agricultores",
+   "veiculos": 2,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-23T20:08:11Z",
    "esquentou": false,
    "ia": {
-    "editoria": "saude",
+    "editoria": "roca",
     "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Compra de remédio de alto custo pelo governo federal.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Jefe de ONU profundamente preocupado por el aumento de la retórica sobre Cuba",
-   "veiculos": 6,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-23T20:08:11Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "ONU demonstra preocupação com retórica agressiva contra Cuba.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Brasil registra 3.379 casos de Mpox em 2026 e reforça vacinação e prevenção",
-   "veiculos": 13,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-22T16:58:37Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Casos de Mpox no Brasil e reforço na vacinação.",
+    "motivo": "Conselho suspende pagamentos de subvenção de juros a agricultores.",
     "soma": 3
    }
   },
   {
    "manchete": "PF investiga conversas de aliado de Hugo Motta com ex-presidente do INSS acusado de desvios",
-   "veiculos": 5,
-   "veiculos_3h": 5,
+   "veiculos": 4,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-23T20:08:11Z",
    "esquentou": false,
    "ia": {
@@ -538,10 +585,10 @@
    }
   },
   {
-   "manchete": "Enchentes no Paraguai levam governo a alertar para situação de catástrofe",
-   "veiculos": 6,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-23T16:08:04Z",
+   "manchete": "‘Prefiro morrer com um tiro a morrer de fome’, diz cidadã cubana em meio à ameaça americana",
+   "veiculos": 4,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-23T16:45:47Z",
    "esquentou": false,
    "ia": {
     "editoria": "america_latina",
@@ -551,50 +598,32 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Situação de emergência climática e enchentes no Paraguai.",
+    "motivo": "Crise social e ameaça externa em Cuba.",
     "soma": 3
    }
   },
   {
-   "manchete": "Conselho suspende pagamentos ao Banco do Brasil para reembolso de subvenção de juros para agricultores",
-   "veiculos": 2,
+   "manchete": "Milei faz gesto de choro a parlamentares da oposição na Argentina",
+   "veiculos": 5,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-23T20:08:11Z",
+   "na_pauta_desde": "2026-12-23T18:08:47Z",
    "esquentou": false,
    "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Conselho suspende pagamentos ao BB para subvenção de juros.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Wellington Dias será líder do governo no Senado",
-   "veiculos": 18,
-   "veiculos_3h": 14,
-   "na_pauta_desde": "2026-12-23T16:45:47Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "politica",
+    "editoria": "america_latina",
     "I": 1,
-    "V": 1,
+    "V": 2,
     "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Troca de cargos na articulação do governo no Senado.",
-    "soma": 2
+    "motivo": "Milei faz gesto de choro na oposição argentina.",
+    "soma": 3
    }
   },
   {
    "manchete": "Flávio diz que vai estar “sempre do lado do Eduardo” em atrito com Nikolas",
    "veiculos": 7,
-   "veiculos_3h": 6,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-23T20:08:11Z",
    "esquentou": false,
    "ia": {
@@ -610,84 +639,390 @@
    }
   },
   {
-   "manchete": "Instituto Federal oferece vagas em dois cursos de graduação gratuitos sem vestibular",
-   "veiculos": 5,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-23T20:08:11Z",
+   "manchete": "Operação mira 15 suspeitos de planejar ataques extremistas às vésperas de posse presidencial em Brasília",
+   "veiculos": 81,
+   "veiculos_3h": 42,
+   "na_pauta_desde": "2026-12-23T12:07:11Z",
    "esquentou": false,
    "ia": {
-    "editoria": "educacao",
-    "I": 1,
-    "V": 1,
+    "editoria": "politica",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "reels",
+    "repetido": true,
+    "risco": "Acusação de crime sem fonte oficial",
+    "motivo": "Operação contra planos de ataques extremistas na posse presidencial.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "PF abre inquérito após advogado bolsonarista sugerir atentado contra Lula",
+   "veiculos": 14,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-22T16:58:37Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": true,
+    "risco": "Ameaça a autoridade",
+    "motivo": "Já publicado anteriormente sobre advogado bolsonarista.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Polícia Federal indicia Paulo Guedes e dono do Grupo Onil por esquema de fraude em investimentos",
+   "veiculos": 21,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-23T16:08:04Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": true,
+    "risco": "",
+    "motivo": "PF indicia Paulo Guedes por fraude em investimentos.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Photos from Venezuela as the Teresa Carreño Theater marks 30 years of ‘The Nutcracker'",
+   "veiculos": 7,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2026-12-23T22:00:15Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "fora",
+    "I": 0,
+    "V": 0,
     "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Instituto Federal oferece vagas sem vestibular.",
-    "soma": 2
+    "motivo": "Conteúdo cultural da Venezuela sem impacto direto no Brasil.",
+    "soma": 0
+   }
+  },
+  {
+   "manchete": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+   "veiculos": 5,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-22T21:08:57Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "fora",
+    "I": 0,
+    "V": 0,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Crime internacional sem relação com a política brasileira.",
+    "soma": 0
    }
   }
  ],
- "obrigatorios": [],
+ "obrigatorios": [
+  {
+   "manchete": "Operação mira 15 suspeitos de planejar ataques extremistas às vésperas de posse presidencial em Brasília",
+   "secoes": [
+    "A",
+    "A",
+    "B"
+   ],
+   "veiculos": 81,
+   "veiculos_3h": 42,
+   "na_pauta_desde": "2026-12-23T12:07:11Z",
+   "link": "https://www.congressoemfoco.com.br/noticia/132756/posse-de-lula-policia-apreende-explosivos-com-suspeito-em-sp",
+   "editoria": "politica",
+   "nota": 6,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T16:42:41Z",
+    "legenda": "Yago Amâncio dos Reis, de 30 anos, foi preso em flagrante nesta quarta-feira (23), em Diadema, no ABC Paulista, suspeito de integrar uma rede extremista que pla",
+    "link": "https://www.instagram.com/p/DhTFQfMh_k0/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Obituário: 45 funerais nesta terça-feira (22/12); confira a lista",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-23T22:00:15Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb1ZFS0dfdlhLTzNKZFV2RzhFbXpSYXNzX213SzluLU5PX0pZaTl6dGxxUnpRT2FSYW9fblktbXZTaFIxdWJ6a3dtRkZWelc5WkZSOVlhbGxlRHVlc0pkRkdsZ2FPRGo1SFBHOVZCdFlvY1ZYVGxPbHdtVVNfQjczSmJfT1U5bnl1N09lWWhOZUpIZldvclRJcS1tQWh1Z2JSeEhyQnpwY05lX1JZdktWLWJLRms2RkVhUGN5S25KemZiRk1TaFFZZVo2TdIB0AFBVV95cUxOZHVObGpXelZsbVhLUk1yR2dtQWdsSHh4eTFBR2doRnhwNHh3U1V0QmtkeWNhUUJpX0hmQy1DZFJCWl9nbTZnQklfNUUxQTNhdUVrNlNRbU02MkxKM2dWRnhHQnJrWGU4eWVMYlducmNHeDUzQmpQNUdhRlVKTXNzNTRvSEU2QnVqLTlRWm1rZXJjaFhoa1FQT3BKaDY2Y0xLbG53NEt4enpycFZDMnlid2ZqMGo4MkhtNnV1OHMxRXkycDl3Wld0OVlVcW1UZU9G?oc=5",
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "luzmanifesto",
+    "quando": "2026-12-23T19:13:06Z",
+    "legenda": "A chamada “Dubai brasileira”, conhecida pelos arranha-céus, apartamentos milionários, carros de luxo e ostentação, chega ao fim do ano com 80% dos pontos monito",
+    "link": "https://www.instagram.com/p/DhTWhkyEdUf/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T13:44:47Z",
+    "legenda": "Um casal gay foi vítima de um ataque na noite da última quinta-feira (17), na Praça 19 de Dezembro, no Centro de Curitiba. Pedro Henrique, de 19 anos, e seu com",
+    "link": "https://www.instagram.com/reel/DhSwr47hTf-/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": null,
+   "nota": null,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T20:00:39Z",
+    "legenda": "SIGA estradadechaoproducoes NOVELA VERTICAL ANTIFASCISTA: O SOL DA LIBERDADE EPISÓDIO #07 Acompanhe a história e não perca os próximos episódios toda segunda, q",
+    "link": "https://www.instagram.com/reel/DhTb7T8nYz7/"
+   },
+   "triagem": "fora: entretenimento (novela)"
+  },
+  {
+   "manchete": "Lula deixa de fora de indulto natalino condenados por crimes organizado, financeiro e por atos golpistas",
+   "secoes": [
+    "A",
+    "B"
+   ],
+   "veiculos": 14,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-23T20:08:11Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-concede-indulto-e-deixa-de-fora-lideres-de-faccoes-e-condenados-por-atos-golpistas.ghtml",
+   "editoria": "gerais",
+   "nota": 4,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T21:18:59Z",
+    "legenda": "O presidente Luiz Inácio Lula da Silva (PT) concedeu, nesta quarta-feira (23), o indulto natalino de 2026. A medida, que permite o perdão de penas de pessoas co",
+    "link": "https://www.instagram.com/p/DhTk20bBvuK/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "PF abre inquérito após advogado bolsonarista sugerir atentado contra Lula",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 14,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-22T16:58:37Z",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNWxLMDI0eDhvbmpHZWhfREZGWnc2M3VuczFiTGtFc1JGOTJDWm9EM0NJdDdLTnFaa2NtUkN5NWJtaVhRdDZNZFgyU0Vfdy0tVVY0dFUxSENVdWZ1V09leXNWQlgtZzk4dWVIejNRLU1HRkg3eU5ES1RCcXQ2TmVRb1hfT084LWVCYjZkNUdieGFUZm5sZlFPRzluUVVGdFhwR05UZ0RYTWFpU0pFeVI0OXdmWDdsRS1YZTdrUzdWUVA?oc=5",
+   "editoria": "politica",
+   "nota": 7,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T17:58:52Z",
+    "legenda": "A Polícia Federal (PF) abriu, nesta terça-feira (22), um inquérito para investigar o advogado bolsonarista Matheus Diniz Sathler Garcia, que publicou um vídeo n",
+    "link": "https://www.instagram.com/p/DhTN_m3BBYa/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Lula fará pronunciamento em rede nacional na véspera de Natal",
+   "secoes": [
+    "A",
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-23T22:00:15Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOXFtRkpubGdBc2p3VVVoSVV5M21xbllkNFRXd1ROaHQ4RXIzMlNRbmcxSzZQa1lSMktuRTV6NmFQX21mNGwzNWtxenYtOTlHek5KMzB0Rjh6RUMyTC1xYndrbldzQkdOTW90QUtTSEJEYldUQllyRFNJbkY5aEpBclZzRE9kNHdsU0Jld2gxeklUSklvOTVreGZFR2d5VGFQWGVMMWw4MA?oc=5",
+   "editoria": "gerais",
+   "nota": 3,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T20:10:55Z",
+    "legenda": "O presidente Luiz Inácio Lula da Silva (PT) anunciou, nesta quarta-feira (23), mais dez nomes que integrarão a equipe ministerial de seu quarto mandato, com iní",
+    "link": "https://www.instagram.com/p/DhTdIEHsmuz/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T14:42:17Z",
+    "legenda": "🔥💭",
+    "link": "https://www.instagram.com/p/DhS3hdvhAJo/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Começa hoje a nova onda de calor sufocante com até 7°C acima da média que vai varrer o Natal e virar o ano no Brasil; veja mapa",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 8,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-23T12:07:11Z",
+   "link": "https://www.cartacapital.com.br/sociedade/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media/",
+   "editoria": "gerais",
+   "nota": 3,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T16:19:03Z",
+    "legenda": "EM ALTA 🌡️ São Paulo registrou nesta terça (22) a maior temperatura de 2026: 34,9°C no Mirante de Santana, na zona norte, segundo o Instituto Nacional de Meteor",
+    "link": "https://www.instagram.com/p/DhTCjBxhAuw/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Brasil inaugura primeira Casa da Mulher Brasileira de Fronteira em Foz do Iguaçu (PR)",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-23T22:00:15Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVmtaRDFyaFUtT0ZXSkYyZlppNXg0Y241OHBRMHp3aFBYRDhLcXVrbzllTEg0Ti1lYkY0UXVxSnVmVEYxZDZtQVlhamZsUGxOZms0Y21QdkN2UTIwd3duSWZvYjR2TjNyWXgxVVhsTjAyaloxWjE1UHVVT3pBSXNqWGl2aTluWkhUcjM1aGk1UzlWTW52dFk3aElfTTNPU2N0VlVhYU9rTXpwbkFsRl84cFRWTDNlbk5mRThld2dlYU1SVjVR?oc=5",
+   "editoria": "gerais",
+   "nota": 2,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T19:41:58Z",
+    "legenda": "A Itaipu Binacional, em parceria com o Ministério das Mulheres, Itaipu Parquetec, Governo do Paraná e Prefeitura de Foz do Iguaçu, inaugurou nessa terça-feira (",
+    "link": "https://www.instagram.com/p/DhTZ1ELJRvd/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T17:42:30Z",
+    "legenda": "FOTO HISTÓRICA 📷 Cartola e Dona Zica, na casa rosa e verde da Mangueira, Rio de Janeiro, 1974. Angenor de Oliveira, o Cartola (1908–1980), fundou a Estação Prim",
+    "link": "https://www.instagram.com/p/DhTMCZVBp-g/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T20:49:39Z",
+    "legenda": "BAGUNCINHA BFC 🎄 O Maior Encontro do Samba vai abrir o Réveillon do Rio! No sábado (26/12), a Praia de Copacabana recebe o Encontro de Natal: Zeca Pagodinho, Al",
+    "link": "https://www.instagram.com/p/DhThes0hG_Q/"
+   },
+   "triagem": "candidato"
+  }
+ ],
  "descartados_mais_quentes": [
   {
-   "manchete": "Carlos Bolsonaro acusa aliados de abandonar Flávio em meio a investigação",
-   "veiculos": 90,
+   "manchete": "As suspeitas em torno de Flávio Bolsonaro e Willer Tomaz",
+   "veiculos": 78,
    "veiculos_3h": 10,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
-   "veiculos": 86,
-   "veiculos_3h": 78,
+   "manchete": "Bombardeios russos contra a Ucrânia deixam 10 mortos antes da trégua de Natal",
+   "veiculos": 50,
+   "veiculos_3h": 16,
+   "motivo": "fora: crime ou tragedia (mortos)"
+  },
+  {
+   "manchete": "Veja quais são os nomes cotados por Trabuco para as secretarias da Fazenda",
+   "veiculos": 33,
+   "veiculos_3h": 13,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Trabuco levará a Lula nomes de Santoro e Pessôa para equipe na Fazenda",
-   "veiculos": 73,
-   "veiculos_3h": 51,
-   "motivo": "sem editoria"
+   "manchete": "Unesp oferece 461 vagas para Olimpíadas Científicas 2027; inscrições vão até janeiro",
+   "veiculos": 23,
+   "veiculos_3h": 4,
+   "motivo": "fora: esporte (olimpiad)"
   },
   {
-   "manchete": "Corregedor admite ação contra chapa Lula-Alckmin por suposto abuso de poder político e econômico",
-   "veiculos": 72,
-   "veiculos_3h": 9,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Muere Clint Eastwood a los 96 años: leyenda de Hollywood como actor y director",
-   "veiculos": 70,
+   "manchete": "Veja os melhores horários para pegar a estrada no Natal e no Ano-Novo em SP",
+   "veiculos": 22,
    "veiculos_3h": 7,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
+   "motivo": "sem editoria"
   },
   {
-   "manchete": "Brasil aceita embaixador dos EUA e países fecham acordo",
-   "veiculos": 52,
+   "manchete": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
+   "veiculos": 22,
    "veiculos_3h": 3,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Intensos bombardeios russos deixam mortos na Ucrânia horas antes da trégua de Natal",
-   "veiculos": 45,
-   "veiculos_3h": 14,
-   "motivo": "fora: crime ou tragedia (mortos)"
-  },
-  {
-   "manchete": "Lula deixa de fora de indulto natalino condenados por crimes organizado, financeiro e por atos golpistas",
-   "veiculos": 24,
-   "veiculos_3h": 24,
+   "manchete": "Tarcísio defende Deltan Dallagnol e diz que não há razão para cassar mandato",
+   "veiculos": 20,
+   "veiculos_3h": 7,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "MEIs terão dívidas previdenciárias perdoadas automaticamente a partir de janeiro de 2027",
-   "veiculos": 21,
-   "veiculos_3h": 8,
+   "manchete": "Malafaia defende Nikolas e diz que filhos de Bolsonaro “não seriam nada” sem o pai",
+   "veiculos": 19,
+   "veiculos_3h": 6,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+   "manchete": "Lula publica indulto que exclui Bolsonaro e demais condenados pelo 8/1",
    "veiculos": 18,
-   "veiculos_3h": 15,
+   "veiculos_3h": 9,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "A uma semana do fim do prazo, 239 mil ainda não sacaram abono salarial",
+   "veiculos": 13,
+   "veiculos_3h": 5,
    "motivo": "sem editoria"
   }
  ]
