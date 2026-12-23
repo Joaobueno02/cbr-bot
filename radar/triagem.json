@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-23T02:07:37Z",
- "pauta_quando": "2026-12-23T02:07:35Z",
+ "quando": "2026-12-23T02:36:35Z",
+ "pauta_quando": "2026-12-23T02:36:33Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,23 +9,24 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 16,
-  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
-  "pedidos_hoje": 4
+  "avaliados_agora": 6,
+  "falhas_antes": null,
+  "pedidos_hoje": 5
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 164,
- "novos_3h": 6,
+ "total_assuntos": 159,
+ "novos_3h": 7,
  "esquentaram": 2,
  "candidatos": [
   {
    "manchete": "Operação da PF contra bets mira escritórios de Flávio Bolsonaro e Willer Tomaz",
    "secoes": [
     "A",
+    "A",
     "B"
    ],
-   "veiculos": 120,
-   "veiculos_3h": 42,
+   "veiculos": 125,
+   "veiculos_3h": 37,
    "na_pauta_desde": "2026-12-22T11:08:51Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml",
    "editoria": "politica",
@@ -55,7 +56,7 @@
     "D-america_latina"
    ],
    "veiculos": 78,
-   "veiculos_3h": 11,
+   "veiculos_3h": 10,
    "na_pauta_desde": "2026-12-23T02:07:35Z",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/22/militares-dos-eua-realizam-exercicios-perto-da-baia-de-guantanamo-em-cuba.ghtml",
    "editoria": "america_latina",
@@ -75,12 +76,40 @@
    }
   },
   {
+   "manchete": "Mendonça autoriza PF a investigar Hugo Motta no caso Master",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 42,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-21T21:08:40Z",
+   "link": "https://www.gazetadopovo.com.br/cafe-com-a-gazeta/mendonca-autoriza-pf-a-investigar-hugo-motta-no-caso-master/",
+   "editoria": "politica",
+   "nota": 8,
+   "esquentou": false,
+   "lente": [
+    "inquerito",
+    "master"
+   ],
+   "ia": {
+    "editoria": "gerais",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Investigação contra presidente da Câmara mobiliza grande interesse e atinge o topo.",
+    "soma": 6
+   }
+  },
+  {
    "manchete": "Câmara dos deputados adia votação do marco legal da inteligência artificial para 2027",
    "secoes": [
     "A"
    ],
    "veiculos": 21,
-   "veiculos_3h": 0,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-22T21:08:57Z",
    "link": "https://www.congressoemfoco.com.br/noticia/132746/hugo-motta-confirma-votacao-do-marco-da-ia-em-fevereiro-de-2027",
    "editoria": "politica",
@@ -96,35 +125,6 @@
     "repetido": false,
     "risco": "",
     "motivo": "Câmara adia votação do marco legal da inteligência artificial.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "STF autoriza investigação sobre relação entre Hugo Motta e Daniel Vorcaro",
-   "secoes": [
-    "A",
-    "B"
-   ],
-   "veiculos": 39,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-21T21:08:40Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkd2cXBmM2hLdGpZbjVVclA4b2pIdnF1SGprem5ETU5HM0pYb0tPTGE1UHBQNkxnemFKU2xoX1lTVkNBcmxtZUM2ODBZMms5WjNmcG9McmJCNHBaUDlnYzJWZFBRbW5KUW84aWhNekJMbXJsZUc1WEx3dW1BT3lnTUxlQjNKSlp6Q1ZOOERBa000UUljZWtEcEoyX1JOYmZyNm5ZRThkRVRlUFVHVWJRRw?oc=5",
-   "editoria": "politica",
-   "nota": 8,
-   "esquentou": false,
-   "lente": [
-    "inquerito",
-    "vorcaro"
-   ],
-   "ia": {
-    "editoria": "politica",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "STF abre inquérito para investigar presidente da Câmara, Hugo Motta.",
     "soma": 5
    }
   },
@@ -161,12 +161,12 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 4,
-   "veiculos_3h": 2,
+   "veiculos": 6,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-23T02:07:35Z",
    "link": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/trump-vai-atacar-cuba.shtml",
    "editoria": "america_latina",
-   "nota": 4,
+   "nota": 6,
    "esquentou": false,
    "lente": [
     "trump"
@@ -184,27 +184,30 @@
    }
   },
   {
-   "manchete": "Cofre com R$ 110 mil é encontrado pela PF em hangar de Willer Tomaz",
+   "manchete": "Lula da Silva dejó afuera a Javier Milei e invitó a Victoria Villarruel a su asunción en Brasil",
    "secoes": [
-    "A"
+    "B",
+    "D-america_latina"
    ],
-   "veiculos": 4,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-22T15:08:12Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdlpON2k0WkxTSzR2UGxQVzhfR2RLQlI1OG14S3M4Q2lTeEI4Y0VRLUhFRzl4MW5qZC1vdy1KUnE3cVhFUTBJclZ1VjRzR2xoVkUwRVdkcm5NNmVvdzRqNHFMci1LdDlTS0dkbF9TU0dWSl8xWkQ3YnVwUFhRSjBpMmkwZFpYdGt5aXYyTy14eDhqRzdJSVBlbXNFNlBIQy1SZFU5d0dqT3ByQk5FUUVRVGpuSk1pQkVuRlE?oc=5",
-   "editoria": "politica",
-   "nota": 4,
+   "veiculos": 36,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-23T02:07:35Z",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOekZxVUNPc0NPNHNRNGJLajF4dXJDbWtMSmtNYy1ac3NBTWtyMmlqazN0TmU5RldEbWdvU0xDekczRkl0bFBRX2tIOC16bVVWLV9kdlN4ZTZDSG9rempNTURTRkNOTWY0bkR4ZHMxU3pBNERoUW5PYmJNdkxReWx1M3g4SjhDUGFlTEo4VklJNnZBNERqVkt3c3NGUnlhTFBGb1FxNS1QbFQ4Tl9ib1hOYjV0allJU1ZxOWFEWEtrWVNuVlZnck43U0t2MTFCSEczZlFYaFFR?oc=5",
+   "editoria": "america_latina",
+   "nota": 6,
    "esquentou": false,
-   "lente": [],
+   "lente": [
+    "milei"
+   ],
    "ia": {
-    "editoria": "politica",
+    "editoria": "america_latina",
     "I": 2,
     "V": 3,
     "P": 1,
     "formato": "feed",
     "repetido": false,
-    "risco": "investigação policial em andamento",
-    "motivo": "Apreensão de dinheiro vivo desgasta aliados bolsonaristas sob investigação da Polícia Federal.",
+    "risco": "",
+    "motivo": "Atrito diplomático entre Brasil e Argentina gera repercussão e polarização.",
     "soma": 5
    }
   },
@@ -240,10 +243,10 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 17,
+   "veiculos": 16,
    "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-22T17:17:31Z",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/videos-rj2/playlist/videos-rj2-de-terca-feira-22-de-dezembro-de-2026.ghtml",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdFSmVvMVREU0ZMSmlkU3VXWjhSNFE0MWpKS1lnZjRtNmZyWkpDX0JQTlczRkZneVp6TzFBcUI1OWc4bFpQaWpaVlhRSXA4TFpkMDg0d2NpeldsZ0wzNWdWdmY5VEZMV1lUQ1hqMTNCU09SRzNyM1ZGcHphcUhZb2pZZDYzRjhaRTljamZiYjRfck9DMjNFT3JEcjlITTNXT3VKbTdTa0JnUkxybS1KZXpOa1FjY3kz?oc=5",
    "editoria": "economia",
    "nota": 7,
    "esquentou": false,
@@ -269,9 +272,9 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 30,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-21T19:08:13Z",
+   "veiculos": 34,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2026-12-23T02:36:33Z",
    "link": "https://www.gazetadopovo.com.br/mundo/lula-esnoba-milei-convida-vice-desafeta-presidente-argentino-posse-diz-portal/",
    "editoria": "america_latina",
    "nota": 6,
@@ -292,12 +295,37 @@
    }
   },
   {
+   "manchete": "Marcos Pereira diz ter recusado convite de Lula para assumir ministério: \"Em respeito ao eleitor de centro-direita\"",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 40,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-22T16:58:37Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml",
+   "editoria": "eleicoes",
+   "nota": 4,
+   "esquentou": true,
+   "lente": [],
+   "ia": {
+    "editoria": "eleicoes",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Marcos Pereira recusa convite de Lula, movimentando alianças para 2026.",
+    "soma": 4
+   }
+  },
+  {
    "manchete": "Vorcaro autorizou repasses de pelo menos R$ 43,7 milhões a empresa de cunhada de Hugo Motta",
    "secoes": [
     "B"
    ],
-   "veiculos": 28,
-   "veiculos_3h": 3,
+   "veiculos": 27,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-22T11:08:51Z",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaXgtaVJTSm9nSWJ2QmFVSDBpOThrcDRoa1dNT29oTFJsLWVvUGI5aU8tazdKRWFEcV9BaHhHbHhSa1U1T0NKVElud25mdUxEUnRJSmVJRzlHVkZVNG1ES0pUMVI5bElLRnhJTkhjRzUxYjJxbkRPcGNpUkhFWVNtUEh2eExUMmFqTGZNWXR3NTZnNHZaN3c4dUlrYW5QRExJVjFnT2ZBUXhWX1NTd0ltMmZVeTNFZmVVMU1Xb1ZwaXAySmpUVVRqcUVWc1VlLVBZWW9Pby1RU3k4Zl9TTktsZk1SejUzZ9IB9AFBVV95cUxPX1VWMVBBWVdZazFyZnR4OGpzN1Q4c2t3UnpPT1dwZHg3UEhTVnVJQXQySC1YS01vN2RDU3pnV2l3V0RPdmViWnFDeS1BZThBWmtOSDJRM283Rl85Z0E1azNueGdoRnZncVVHaWxBc0J3T3BURVZBZjc3NnRCSU9jdGljWGpmN2dEeTVoMmdHaTZvZGNnLW8zajEzVGZueDItTjBVeGZyLU55LUtxby1MYTc5NmY5cEMyT3dCN2E2S3pYT1BwVi1KUUMtbExpWVNPME1jVXY4NXluSVFZQXRVVU9zVS1kbDRoVVl3LThVdFVrQlM2?oc=5",
    "editoria": "politica",
@@ -319,41 +347,16 @@
    }
   },
   {
-   "manchete": "Marcos Pereira diz ter recusado convite de Lula para assumir ministério: \"Em respeito ao eleitor de centro-direita\"",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 39,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-21T19:08:13Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml",
-   "editoria": "eleicoes",
-   "nota": 4,
-   "esquentou": true,
-   "lente": [],
-   "ia": {
-    "editoria": "eleicoes",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Marcos Pereira recusa convite de Lula, movimentando alianças para 2026.",
-    "soma": 4
-   }
-  },
-  {
    "manchete": "Reforma Tributária: quando começa a cobrança da CBS? Entenda a reviravolta no governo e no STF",
    "secoes": [
     "A"
    ],
-   "veiculos": 5,
+   "veiculos": 4,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-23T02:07:35Z",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3ladVlGSk5Ddmp1UWF3bC1DZktJNEFObF9KaG0xZ2NTZXJkbk9zdVRsVEhreWhSZXNzMkwyeFc4a0FWcVlhOFlNbmw0akRWbUs0T3E0RUVudUtReUhtVEhTUG5SaXFCeF80SjZpcE50LWdtWXNGdnhZb0RxQXp6X1ZzN0tRM0J1Y2lEUDB6MFIzSVZEUXNwTlBRSW9jaVM1bmtzVDlWSE1QTDZ2MDBqcFlPSlNGbXkwblhJWHlTU0x6Ujlxcjg3eHZWYmZZc0JrYUgtUDdKeTkxVFlRNUxpbHV6NEE4UdIB9AFBVV95cUxNb1lxTjJqWUJkcE5HemkzS004akdKdjk5bGtUWXBVOThWSXZfS2Uxa1lTXzhYYnFIRnliMlU2aUFOOTRfVUlackVOUllRdmU3ZUl4TEo5ZER3ZjFVOEt4YVhhRzAtRlg1aE5UZTZLRHExODRDNlZ3QTRhZVd3dE1wa2xlMFJQRmoyUGxvYWEyVXF3SnZybV9XUl9TakMyQ0xzcnRrV0traVJGVkdEdHFKSzRGdW13MGZERUhGQTVNcy1qaTBkYjlzTElQdmtvZEItMGdzMnViZ0hFUkRiTGxZLVFtVkNOWURuVFlFdHVMVV8yV2JC?oc=5",
    "editoria": "politica",
-   "nota": 5,
+   "nota": 4,
    "esquentou": false,
    "lente": [],
    "ia": {
@@ -373,8 +376,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 61,
-   "veiculos_3h": 22,
+   "veiculos": 42,
+   "veiculos_3h": 9,
    "na_pauta_desde": "2026-12-21T23:08:08Z",
    "link": "https://www.cartacapital.com.br/politica/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao/",
    "editoria": "eleicoes",
@@ -402,7 +405,7 @@
     "B"
    ],
    "veiculos": 15,
-   "veiculos_3h": 8,
+   "veiculos_3h": 7,
    "na_pauta_desde": "2026-12-23T00:07:17Z",
    "link": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
    "editoria": "economia",
@@ -420,6 +423,34 @@
     "repetido": false,
     "risco": "",
     "motivo": "Vazamento de dados do Pix afeta diretamente milhões de usuários.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Reajuste do salário mínimo deve gerar impacto de R$ 6,39 bilhões aos municípios",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 15,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-22T21:08:57Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkRPckRxampwSHZGaW5za1dxdUZaVzR4cWpYR0tfaFdVMXQ5aXFWNkRQdVJ3Vm9iQm9pcWV6Z1dLZnlKY0lSWDNWYXJWaWxtei1qM1I0bnJ3eU83SE1MZWJJb1laN2Z3TWRiTTBibi1oMkMxeUY1eFl2OTZfRnduZTJ5ZDNMalJUV3FKQmNjYjU0Wm9ZLU50Y1ktbW8yRzNJR2VV?oc=5",
+   "editoria": "economia",
+   "nota": 7,
+   "esquentou": false,
+   "lente": [
+    "salario",
+    "reajuste"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Impacto municipal do salário mínimo afeta gestões locais e orçamento.",
     "soma": 4
    }
   },
@@ -477,60 +508,42 @@
    }
   },
   {
-   "manchete": "Greve no transporte público na Capital: nova paralisação começou às 9h desta terça-feira",
+   "manchete": "Qual é a capital mais barata para viver no Brasil em 2027, segundo a cesta básica do Dieese e o custo da construção medido pelo IBGE",
    "secoes": [
-    "B"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-21T19:29:44Z",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRnIyUzQ3Vm1WZGU4dGtUc20wc2FpYWV6RXlQRUlTVkdkMF9ORkx3WXhKSjJ0VjUxLXlCbGpKNGZFRG1VT0hBMGdGZ3dETjY3OVhUTGRwUHVHakV6Q1pDMWg4RnRMNmlmYXU2Q0RESmdZTV8wRjJtTGRMLUtibkxYV0lUMi1wS182dVFFRHFJRTRGLWVjSENiNmJJWmktTzNiVEd0X1ZvS2xGNnFYMDdURHJhNE1wVDBjNm51OTgtS25kTlo1TjMzLUdMODM4ajdaSlFfcFZ2eU5HMXV4QUFFQ2NwWWYwZk53RFNPaldBeHRPYnZyQXVkVUYwNXJXVzQ10gGPAkFVX3lxTE1aU1NkOEgzcEZPZEJOdmktOFZzQUx4cHdrN18xSzQ0ektlajAzYmtVazJqZjhyQnA3M0k5eVJIa2R4MHczVzE3MHJtSUVWekdMMlN6OU5VR1BKVVp0RDlXU3M5cFVOR0E3MEdkenBrMmc2TUZ5TC1EWUdDaUpxaDdLVGZ2MVFzcmU4c0NrMHBjano2aG55NWJnVkQ0Z2IxblZTdDZMVTJHQlpoaVRsZXVES3BwY0hvNHBDR2Z3V1c1Qi1VdGVxbmpPV05CaG1hTTdWNVZGYTBmSkVha3M2d0ZueXZjWUxsOTFnM1MzbU9uc3A3T3FGREl3THZ5YW5mZHNmZVU3eDFQZFotUGwyNjg?oc=5",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "greve",
-    "transporte publico"
-   ]
-  },
-  {
-   "manchete": "Boulos denuncia ameaças dos EUA contra Cuba e alerta para risco de ‘novo Vietnã’",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 7,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-23T02:07:35Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVWdsTXJ3d19QcnU3bnM1WmxKUlpwZmFIRWwwYVJ5SVZQRTA2ZFhYNkxjZWRCSkdfQnljVDJOU0tHaE15V2dvOGtvOHNsZVBGUUJUWFc0MnRtU25EUjcyUWs2YzdrVFRzMGIxbHd6NXZYZkpUVG9tb2RRQ2RLaTFLVWVQUmlEMGNCazJYNTFFY2JDVjE4LURqbEhadVJ5c0Rza3VuQlhFV09pVlpRWklYU0RONnhvUEJJNmhxTw?oc=5",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Por que a gente sente menos fome quando está calor?",
-   "secoes": [
-    "C-nacional",
     "D-terra"
    ],
    "veiculos": 2,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-23T00:07:17Z",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CRG5HWWFUamljamc2VzFKQzdFMXdpNk9iWVdOR29ORFBIYkZNS3hkOThvUDM3bzl3RkNhb0Q0SGE2a0lVUlNGUzNIUExGZEF1NmtuV3Zobm4zS3NsZ2laazdlMEd3Qkl3bnM4?oc=5",
+   "na_pauta_desde": "2026-12-23T02:07:35Z",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWG9CcXBzX3VmSDRBU1ZKNjA5dmkteVg5MENCSGh4NHR3TDIzUGpCTTZzVTYxOHNiUnBDSjNOVkhaWndXOWkwOHlYSjdZMl8zampFVE5kWDhqa1d6eV9yMGZlUWowalVvQ3JsZWh1RkpxSjB1ZW1uVUNxNURxc3FOYkp4WGxXR0xxcW91VVQwX1BCbnpzREZEV1J4RktZVE5HdUlvcjdtRE5EZHdyWjltRmNOSGlkbkZ3SEtIX1BQNFU5UjRXT0VFV0RoYTlud3ZEUGlWWEdxd0NiUDhDZUFoT0dOcXd1Ty1HV0x2N0tVc0R2UnM5WjlmVDRR?oc=5",
    "editoria": "roca",
    "nota": 4,
    "esquentou": false,
    "lente": [
-    "fome"
+    "cesta basica"
    ]
+  },
+  {
+   "manchete": "Willer Tomaz processa Lula e pede indenização após ser chamado de 'grileiro'",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 6,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-22T16:58:37Z",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONENBTHpnMDRkb19GTV9hZzBpcXpQYVNXN0o4MWhTcTNNWnFNaUFxdWJtUFl2Q1hKMkllS1J3bHVzN25aNG5KTWVScExHb3Bmb0FHRkJwaVRxMzFQeEVISFhVT2ptSDlJSTl3YVBSMWpZUzZrdldmRTdLYUw1VGJBTVdWV3ZFOGFjcElUSlg3UHNMeGpRLXlMNC1kVXdBdzNrSlk3ZjJRejNiMnppeEVqNWRqNmFNY2N6Y0lXdHVpeHUyeDE2UzNYZHFhb2dzTmVsZV9R0gHiAUFVX3lxTE1SLXRYMG5OVzdsaG9ZSnZFTzItN0xPazk2eTdmM2dTalJhaWdITE85bFFmcHhfVnBhZ2lIOFBjdElzWEZVdGNERWpGRVZNM1M3cmo1c1BodmluQ2U3Vm9JcFpHU05wNzVsN2xwQmVZYmNpa2VqT0lkS3dsTW11M1FvMUJaMHhqaW5US1lEVDBIdU5RM1J3VXBOU0JkR1hORTVqSk5ScG9ERTdmWWdSSnc0VzRBZmNIUVVaY082T3lCLVUwNktEczNCeWRObEh5dGE4QjNveldIWS1HUDVScXRseVE?oc=5",
+   "editoria": "roca",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
   }
  ],
  "rebaixados": [
   {
    "manchete": "Elmano tem aprovação de 56% dos cearenses, mostra pesquisa Quaest",
-   "veiculos": 22,
+   "veiculos": 18,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-21T19:08:13Z",
+   "na_pauta_desde": "2026-12-23T02:36:33Z",
    "esquentou": false,
    "ia": {
     "editoria": "eleicoes",
@@ -541,42 +554,6 @@
     "repetido": false,
     "risco": "",
     "motivo": "Pesquisa de aprovação de governador no Ceará.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Veneziano defende continuidade das investigações sobre Vorcaro e bets",
-   "veiculos": 7,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-22T17:17:31Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Parlamentar defende investigações sobre Vorcaro e bets.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Baiana é a primeira surdocega congênita total a concluir mestrado na América Latina",
-   "veiculos": 12,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-22T21:08:57Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 1,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Baiana surdocega congênita conclui mestrado inédito na América Latina.",
     "soma": 3
    }
   },
@@ -599,9 +576,27 @@
    }
   },
   {
+   "manchete": "Quase metade da população acha que Brasil sai perdendo em crise com Argentina",
+   "veiculos": 4,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-23T02:36:33Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Pesquisa de opinião sobre crise externa tem apelo limitado.",
+    "soma": 2
+   }
+  },
+  {
    "manchete": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
-   "veiculos": 26,
-   "veiculos_3h": 4,
+   "veiculos": 24,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-22T21:08:57Z",
    "esquentou": false,
    "ia": {
@@ -617,57 +612,21 @@
    }
   },
   {
-   "manchete": "Venezuela concede à Shell licença para explorar gás natural em alto-mar",
-   "veiculos": 4,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-23T00:07:17Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "economia",
-    "I": 1,
-    "V": 0,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Venezuela concede licença de exploração de gás à Shell.",
-    "soma": 1
-   }
-  },
-  {
-   "manchete": "Com 72% de aprovação, Daniel Vilela é o segundo governador melhor avaliado do Brasil, diz Quaest",
-   "veiculos": 15,
+   "manchete": "Autor: Grupo Parlamentar Brasil-Cuba",
+   "veiculos": 12,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-21T19:08:13Z",
+   "na_pauta_desde": "2026-12-23T02:07:35Z",
    "esquentou": false,
    "ia": {
-    "editoria": "politica",
+    "editoria": "america_latina",
     "I": 1,
-    "V": 0,
-    "P": 1,
+    "V": 1,
+    "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Pesquisa de avaliação de governador em Goiás.",
-    "soma": 1
-   }
-  },
-  {
-   "manchete": "Gómez revela que Leila prometeu ajudar paraguaios por quebra de banco",
-   "veiculos": 10,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-22T21:08:57Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 1,
-    "V": 0,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Declaração sobre quebra de banco no Paraguai.",
-    "soma": 1
+    "motivo": "Atuação do Grupo Parlamentar Brasil-Cuba.",
+    "soma": 2
    }
   },
   {
@@ -689,25 +648,63 @@
    }
   },
   {
-   "manchete": "Lula invitó a Villarruel a su asunción y profundiza la distancia con Milei",
-   "veiculos": 37,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-23T02:07:35Z",
+   "manchete": "Extraditan de Venezuela a Erika “N” por feminicidio de exreina de Belleza de BC, Carolina Flores",
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-22T01:08:46Z",
    "esquentou": false,
    "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 1,
-    "P": 1,
+    "editoria": "fora",
+    "I": 0,
+    "V": 0,
+    "P": 0,
     "formato": "feed",
-    "repetido": true,
+    "repetido": false,
     "risco": "",
-    "motivo": "Mesmo fato do convite de Lula a Villarruel.",
-    "soma": 3
+    "motivo": "Caso de violência comum sem ligação política nacional.",
+    "soma": 0
+   }
+  },
+  {
+   "manchete": "Por que a gente sente menos fome quando está calor?",
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-23T00:07:17Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "fora",
+    "I": 0,
+    "V": 0,
+    "P": 0,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Curiosidade científica sem impacto político ou social direto.",
+    "soma": 0
    }
   }
  ],
  "obrigatorios": [
+  {
+   "manchete": "Morre o ator Richard Portnow, de ‘Família Soprano’, aos 79 anos",
+   "secoes": [
+    "A",
+    "B"
+   ],
+   "veiculos": 18,
+   "veiculos_3h": 17,
+   "na_pauta_desde": "2026-12-23T02:07:35Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/morre-clint-eastwood-astro-maior-do-cinema-americano-e-mundial-aos-95-anos.shtml",
+   "editoria": null,
+   "nota": null,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T01:52:31Z",
+    "legenda": "Um dos maiores nomes da história de Hollywood, o ator, diretor e produtor estadunidense Clint Eastwood morreu nesta terça-feira (22), aos 96 anos. A informação ",
+    "link": "https://www.instagram.com/p/DhRfK0xMRWk/"
+   },
+   "triagem": "fora: crime ou tragedia (morre)"
+  },
   {
    "manchete": "Personaje Latinoamericano: Luiz Inácio Lula Da Silva",
    "secoes": [
@@ -759,9 +756,9 @@
    "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
-    "quando": "2026-12-22T22:29:05Z",
+    "quando": "2026-12-23T01:33:04Z",
     "legenda": "🔥💭",
-    "link": "https://www.instagram.com/p/DhRIJnXhLak/"
+    "link": "https://www.instagram.com/p/DhRdNAKMW1U/"
    },
    "triagem": "candidato"
   },
@@ -797,9 +794,9 @@
    "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
-    "quando": "2026-12-23T00:32:45Z",
+    "quando": "2026-12-22T22:29:05Z",
     "legenda": "🔥💭",
-    "link": "https://www.instagram.com/p/DhRWTItMV0d/"
+    "link": "https://www.instagram.com/p/DhRIJnXhLak/"
    },
    "triagem": "candidato"
   },
@@ -835,6 +832,25 @@
    "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T00:32:45Z",
+    "legenda": "🔥💭",
+    "link": "https://www.instagram.com/p/DhRWTItMV0d/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
     "quando": "2026-12-22T23:05:09Z",
     "legenda": "Muito cuidado com quem tem cara de bobo, mas faz de tudo para aparecer. O BFC pede desculpas por ter entrevistado o Ruan, o “Operário do Lula”, e feito ele ganh",
     "link": "https://www.instagram.com/p/DhRMK-mh8YV/"
@@ -842,34 +858,14 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
-   "secoes": [
-    "A",
-    "B"
-   ],
-   "veiculos": 6,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-21T21:08:40Z",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
-   "editoria": "politica",
-   "nota": 5,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-23T00:21:04Z",
-    "legenda": "O Ministério Público do Rio de Janeiro denunciou, nesta terça-feira (22), quatro policiais militares do Batalhão de Operações Policiais Especiais (Bope) por sup",
-    "link": "https://www.instagram.com/p/DhRU5R4sF9E/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": "Cofre com R$ 110 mil é encontrado pela PF em hangar de Willer Tomaz",
+   "manchete": "PF encontra cofre com R$ 135 mil em dinheiro vivo no hangar de Willer Tomaz em aeroporto",
    "secoes": [
     "A"
    ],
-   "veiculos": 4,
+   "veiculos": 3,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-22T15:08:12Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdlpON2k0WkxTSzR2UGxQVzhfR2RLQlI1OG14S3M4Q2lTeEI4Y0VRLUhFRzl4MW5qZC1vdy1KUnE3cVhFUTBJclZ1VjRzR2xoVkUwRVdkcm5NNmVvdzRqNHFMci1LdDlTS0dkbF9TU0dWSl8xWkQ3YnVwUFhRSjBpMmkwZFpYdGt5aXYyTy14eDhqRzdJSVBlbXNFNlBIQy1SZFU5d0dqT3ByQk5FUUVRVGpuSk1pQkVuRlE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTVA4bDc1OGV4eDU3aDk1YnhEc1hnclBob09iTHd4bks1WTJKbW9uVjh1SzVZaG9DNHNpeDlOdVdFZnVDTVh2M1ZpY2tBOUtaeVBMcnJwNFlQb3FCQ0Q1bnZVOTFuakdVem1GNFdaSjdYajdvN2ZwTXcyT1Q1M2VabGtJWUJHeHl0Tl9QZ0t5T1lCdVl1NG5abFJ0cWdSNnczc0tLN2dZRUVJWHNaZDRjYlNlREdObUpv?oc=5",
    "editoria": "politica",
    "nota": 4,
    "parceiro": {
@@ -900,12 +896,32 @@
    "triagem": "candidato"
   },
   {
+   "manchete": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
+   "secoes": [
+    "A",
+    "B"
+   ],
+   "veiculos": 6,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-21T21:08:40Z",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
+   "editoria": "politica",
+   "nota": 5,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-23T00:21:04Z",
+    "legenda": "O Ministério Público do Rio de Janeiro denunciou, nesta terça-feira (22), quatro policiais militares do Batalhão de Operações Policiais Especiais (Bope) por sup",
+    "link": "https://www.instagram.com/p/DhRU5R4sF9E/"
+   },
+   "triagem": "candidato"
+  },
+  {
    "manchete": "Câmara dos deputados adia votação do marco legal da inteligência artificial para 2027",
    "secoes": [
     "A"
    ],
    "veiculos": 21,
-   "veiculos_3h": 0,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-22T21:08:57Z",
    "link": "https://www.congressoemfoco.com.br/noticia/132746/hugo-motta-confirma-votacao-do-marco-da-ia-em-fevereiro-de-2027",
    "editoria": "politica",
@@ -938,14 +954,14 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "Refúgio Biológico recebe harpia resgatada pelo Ibama no Acre",
+   "manchete": "Harpia resgatada no Acre recebe cuidados especiais em Foz do Iguaçu",
    "secoes": [
     "A"
    ],
    "veiculos": 2,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-22T22:11:08Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR1ZPakxHbFJWVVpzbzV2N28zY2FBNWkyRHpxZ0RORTF5ekxxSWYycnVKZzZ1TlhydzQ3RlZORDRRZGlqQmZwX1ZFbDM1LTBBUHduVUtKeHZHS2xaQWlOc1dscUpXa0tjdlgwcXFDcGVfS2w4NWFOS09EQXJRNHd6em50REN5UXdBLVFqSERxekxSQUJyXzJ3NWNQaw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGZqUk16OU93RDczY1lwSnItNnkxNUZSdm9qaklxSGN4TXJfeE5vTlE3NlVuNlN4OXU1MThzZFAwSkhrNnVrUHlJUWd2QkFfMVlxbVBmbXN3enpxUWpQVXZLakxJZmlpQWZBUzlYTHlhZE85c19NUl9XcUlXTnR5S0tnaHEybGE0ZUJpMEtRTkttS2NpVk5jc3M0RVRKV3NTUWhkRw?oc=5",
    "editoria": "gerais",
    "nota": 3,
    "parceiro": {
@@ -960,10 +976,11 @@
    "manchete": "Operação da PF contra bets mira escritórios de Flávio Bolsonaro e Willer Tomaz",
    "secoes": [
     "A",
+    "A",
     "B"
    ],
-   "veiculos": 120,
-   "veiculos_3h": 42,
+   "veiculos": 125,
+   "veiculos_3h": 37,
    "na_pauta_desde": "2026-12-22T11:08:51Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml",
    "editoria": "politica",
@@ -977,15 +994,14 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "STF autoriza investigação sobre relação entre Hugo Motta e Daniel Vorcaro",
+   "manchete": "Mendonça autoriza PF a investigar Hugo Motta no caso Master",
    "secoes": [
-    "A",
-    "B"
+    "A"
    ],
-   "veiculos": 39,
-   "veiculos_3h": 2,
+   "veiculos": 42,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-21T21:08:40Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkd2cXBmM2hLdGpZbjVVclA4b2pIdnF1SGprem5ETU5HM0pYb0tPTGE1UHBQNkxnemFKU2xoX1lTVkNBcmxtZUM2ODBZMms5WjNmcG9McmJCNHBaUDlnYzJWZFBRbW5KUW84aWhNekJMbXJsZUc1WEx3dW1BT3lnTUxlQjNKSlp6Q1ZOOERBa000UUljZWtEcEoyX1JOYmZyNm5ZRThkRVRlUFVHVWJRRw?oc=5",
+   "link": "https://www.gazetadopovo.com.br/cafe-com-a-gazeta/mendonca-autoriza-pf-a-investigar-hugo-motta-no-caso-master/",
    "editoria": "politica",
    "nota": 8,
    "parceiro": {
@@ -997,21 +1013,21 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "Motta quebra o silêncio e desafia investigação da PF no caso Banco Master",
+   "manchete": null,
    "secoes": [
     "A"
    ],
-   "veiculos": 5,
+   "veiculos": 0,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-23T02:07:35Z",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14NXBHSV9xM2JiTW81NmRrdGlwTnk5N1d6d1lTQlFSbVlEX3Q1NWVnRkFDX2l1Nmp6SlFGSnNWWnlNRFFQbWEySkhWbzVTVFlRSWdjaURXQmhGUDlvMkV5YzVyLVNjWHg1cXB1VGN5MUU3aGM?oc=5",
-   "editoria": "politica",
-   "nota": 8,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
-    "quando": "2026-12-22T11:59:51Z",
-    "legenda": "O senador Flávio Bolsonaro (PL-RJ) e o advogado Willer Tomaz estão entre os investigados pela Operação Aposta Fugaz, iniciada pela Polícia Federal nesta terça-f",
-    "link": "https://www.instagram.com/p/DhP_-jihiXd/"
+    "quando": "2026-12-23T02:06:47Z",
+    "legenda": "leonardoboffoficial 🔥💭",
+    "link": "https://www.instagram.com/p/DhRhCmEsV3s/"
    },
    "triagem": "candidato"
   },
@@ -1039,12 +1055,12 @@
    "secoes": [
     "A"
    ],
-   "veiculos": 5,
+   "veiculos": 4,
    "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-23T02:07:35Z",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3ladVlGSk5Ddmp1UWF3bC1DZktJNEFObF9KaG0xZ2NTZXJkbk9zdVRsVEhreWhSZXNzMkwyeFc4a0FWcVlhOFlNbmw0akRWbUs0T3E0RUVudUtReUhtVEhTUG5SaXFCeF80SjZpcE50LWdtWXNGdnhZb0RxQXp6X1ZzN0tRM0J1Y2lEUDB6MFIzSVZEUXNwTlBRSW9jaVM1bmtzVDlWSE1QTDZ2MDBqcFlPSlNGbXkwblhJWHlTU0x6Ujlxcjg3eHZWYmZZc0JrYUgtUDdKeTkxVFlRNUxpbHV6NEE4UdIB9AFBVV95cUxNb1lxTjJqWUJkcE5HemkzS004akdKdjk5bGtUWXBVOThWSXZfS2Uxa1lTXzhYYnFIRnliMlU2aUFOOTRfVUlackVOUllRdmU3ZUl4TEo5ZER3ZjFVOEt4YVhhRzAtRlg1aE5UZTZLRHExODRDNlZ3QTRhZVd3dE1wa2xlMFJQRmoyUGxvYWEyVXF3SnZybV9XUl9TakMyQ0xzcnRrV0traVJGVkdEdHFKSzRGdW13MGZERUhGQTVNcy1qaTBkYjlzTElQdmtvZEItMGdzMnViZ0hFUkRiTGxZLVFtVkNOWURuVFlFdHVMVV8yV2JC?oc=5",
    "editoria": "politica",
-   "nota": 5,
+   "nota": 4,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-22T14:29:25Z",
@@ -1133,8 +1149,8 @@
  "descartados_mais_quentes": [
   {
    "manchete": "O filho de Bolsonaro que Nikolas Ferreira menos tolera",
-   "veiculos": 49,
-   "veiculos_3h": 2,
+   "veiculos": 51,
+   "veiculos_3h": 6,
    "motivo": "sem editoria"
   },
   {
@@ -1144,51 +1160,51 @@
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Trump recebe novo premiê de Israel pela primeira vez, com Irã e Gaza na pauta",
+   "manchete": "Trump e Eisenkot, de Israel, terão 1ª reunião com Irã e Gaza na pauta",
    "veiculos": 36,
-   "veiculos_3h": 26,
+   "veiculos_3h": 27,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
+   "manchete": "Tarcísio termina mandato em 12º em ranking de aprovação dos governadores; Rafael Fonteles lidera",
+   "veiculos": 31,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Wagner rebate críticas e diz que Haddad teve ‘momento de ciúmes’",
    "veiculos": 28,
-   "veiculos_3h": 4,
-   "motivo": "fora: crime ou tragedia (mortos)"
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Corregedor admite ação contra chapa Lula-Alckmin por suposto abuso de poder político e econômico",
+   "veiculos": 25,
+   "veiculos_3h": 7,
+   "motivo": "sem editoria"
   },
   {
    "manchete": "OMS faz alerta sobre relações íntimas durante surtos de mpox",
-   "veiculos": 22,
-   "veiculos_3h": 6,
+   "veiculos": 23,
+   "veiculos_3h": 4,
    "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Em meio à repercussão de fala de Haddad, Jerônimo rejeita divisão regional: \"Não somos piores\"",
-   "veiculos": 20,
-   "veiculos_3h": 2,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "¿Culpables? Hoy, el veredicto de los 6 acusados por la muerte de Maradona",
-   "veiculos": 20,
-   "veiculos_3h": 1,
-   "motivo": "fora: crime ou tragedia (muerte)"
   },
   {
    "manchete": "Trabuco levará a Lula nomes de Santoro e Pessôa para equipe na Fazenda",
-   "veiculos": 18,
-   "veiculos_3h": 3,
+   "veiculos": 19,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Tribunal argentino condena membros da equipe médica de Diego Maradona por homicídio",
+   "manchete": "Morre o ator Richard Portnow, de ‘Família Soprano’, aos 79 anos",
    "veiculos": 18,
-   "veiculos_3h": 2,
-   "motivo": "fora: crime ou tragedia (homicidio)"
+   "veiculos_3h": 17,
+   "motivo": "fora: crime ou tragedia (morre)"
   },
   {
-   "manchete": "Malafaia defende Nikolas e critica filhos de Bolsonaro: \"Não seriam nada sem o pai\"",
-   "veiculos": 13,
-   "veiculos_3h": 5,
+   "manchete": "São Paulo pode ter recorde de temperatura do ano nesta terça-feira (22)",
+   "veiculos": 17,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   }
  ]
