@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-24T16:38:40Z",
- "pauta_quando": "2026-12-24T16:38:38Z",
+ "quando": "2026-12-24T16:52:19Z",
+ "pauta_quando": "2026-12-24T16:52:18Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,22 +9,22 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 12,
-  "falhas_antes": null,
-  "pedidos_hoje": 9
+  "avaliados_agora": 9,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 11
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 151,
- "novos_3h": 4,
- "esquentaram": 2,
+ "total_assuntos": 150,
+ "novos_3h": 5,
+ "esquentaram": 3,
  "candidatos": [
   {
    "manchete": "Lula oficializa salário mínimo de R$ 1.743 para 2027, com reajuste de 7,53%",
    "secoes": [
     "B"
    ],
-   "veiculos": 53,
-   "veiculos_3h": 28,
+   "veiculos": 81,
+   "veiculos_3h": 50,
    "na_pauta_desde": "2026-12-23T16:53:16Z",
    "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml",
    "editoria": "economia",
@@ -47,12 +47,65 @@
    }
   },
   {
+   "manchete": "Novo salário mínimo: o que R$ 122 a mais compram em Salvador?",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 23,
+   "veiculos_3h": 21,
+   "na_pauta_desde": "2026-12-23T16:53:16Z",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+   "editoria": "economia",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "salario"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 3,
+    "P": 3,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Impacto direto no bolso, alto interesse popular e muitos veículos cobrindo.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Paraguai declara catástrofe climática em todo o país após enchentes",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 35,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-23T14:09:20Z",
+   "link": "https://ladiaria.com.uy/mundo/articulo/2026/12/por-primera-vez-en-su-historia-paraguay-declaro-la-catastrofe-climatica-por-las-inundaciones-causadas-por-el-nino/",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 3,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Catástrofe climática em país vizinho com grande cobertura midiática.",
+    "soma": 5
+   }
+  },
+  {
    "manchete": "Governo fecha acordo para comprar remédio de alto custo contra câncer com preço sigiloso",
    "secoes": [
     "B"
    ],
    "veiculos": 34,
-   "veiculos_3h": 4,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-23T20:08:11Z",
    "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/governo-fecha-acordo-para-comprar-remedio-de-alto-custo-contra-cancer-com-preco-sigiloso.shtml",
    "editoria": "saude",
@@ -76,8 +129,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 29,
-   "veiculos_3h": 4,
+   "veiculos": 32,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-23T12:07:11Z",
    "link": "https://www.gazetadopovo.com.br/sem-rodeios/chapa-lula-alckmin-na-mira-do-tse/",
    "editoria": "eleicoes",
@@ -93,59 +146,6 @@
     "repetido": false,
     "risco": "",
     "motivo": "Ação no TSE contra chapa presidencial afeta o cenário eleitoral.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "INSS terá dois calendários de pagamento em janeiro de 2027; veja",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 9,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-23T16:08:04Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHlvZWFSSkdZTXFJZlAwLXIzN1FXRDVaXzV0Y0U3bkF6UFJIMzhISklQNDR6MGVzT044aFZFZVJVQXdHR1VfcnZXdmszdkEzdEZ0bGZ4VkwwSkVsYU81V3gyemNlNDVtYXZVeW1QT2d6cm12S1ZER2JrOV9GUzlMZGtfSnV3WjRUc09ET1BfWFY1b2lhUXNiTk5lY2xkaEQ2VW03SXJKbW5KZTTSAbABQVVfeXFMT1dYa0xXaktUY0RrT0QwQm96UlFBSDdwQVpGbGNqbXNzRnhHNGxVMFdiV1B5T2ZZMU1rTXVyNmVOMTUtZ2FIS2hWclVGdTFRVUZWYW9INUVpMS1USXJWWW9CVWROdGxwVmt1VlhnR2xUQjVTbjJvdVZ5TVFIcGZhU0Yyemh3OEMtZWt2SFdEdFM0U2lVVWZ3Q1lqc1JlRzRaZUkydVBRNzZ5Wm1iYzVrUG8?oc=5",
-   "editoria": "economia",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "inss"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Calendário do INSS afeta milhões de aposentados e pensionistas.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Filho de Maduro diz que houve traição na Venezuela para que ditador fosse capturado",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 5,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-24T16:38:38Z",
-   "link": "https://www.gazetadopovo.com.br/mundo/filho-maduro-diz-houve-traicao-venezuela-ditador-fosse-capturado/",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Declaração forte sobre crise política internacional e conflito na América Latina.",
     "soma": 5
    }
   },
@@ -210,7 +210,7 @@
     "B"
    ],
    "veiculos": 20,
-   "veiculos_3h": 5,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-23T22:00:15Z",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/camara-do-df-aprova-projeto-que-viabiliza-acordo-para-socorrer-brb-em-primeiro-turno.shtml",
    "editoria": "politica",
@@ -230,12 +230,40 @@
    }
   },
   {
+   "manchete": "MST se reúne com Lula e pede saída de ministra do Desenvolvimento Agrário",
+   "secoes": [
+    "B",
+    "D-terra"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-24T02:08:06Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mst-se-reune-com-lula-e-pede-saida-de-ministra-do-desenvolvimento-agrario.shtml",
+   "editoria": "roca",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "mst"
+   ],
+   "ia": {
+    "editoria": "roca",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Conflito relevante entre movimento social e governo federal.",
+    "soma": 4
+   }
+  },
+  {
    "manchete": "Saiba quem é a deputada federal Jack Rocha, nova ministra da Igualdade Racial de Lula",
    "secoes": [
     "B"
    ],
-   "veiculos": 24,
-   "veiculos_3h": 4,
+   "veiculos": 28,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-23T22:00:15Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-deputada-federal-jack-rocha-como-ministra-da-igualdade-racial.ghtml",
    "editoria": "politica",
@@ -255,34 +283,6 @@
    }
   },
   {
-   "manchete": "Contag defende ministra do Desenvolvimento Agrário e diz ser contra pasta ir para o MST",
-   "secoes": [
-    "B",
-    "D-terra"
-   ],
-   "veiculos": 6,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-24T02:08:06Z",
-   "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/contag-defende-ministra-do-desenvolvimento-agrario-e-diz-ser-contra-pasta-ir-para-o-mst.shtml",
-   "editoria": "roca",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "mst"
-   ],
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Debate sobre rumos da pasta e MST atinge movimentos sociais.",
-    "soma": 4
-   }
-  },
-  {
    "manchete": "Javier Milei Says Trump Will Help Argentina Take UK’s Falkland Islands",
    "secoes": [
     "B",
@@ -290,7 +290,7 @@
     "D-america_latina"
    ],
    "veiculos": 5,
-   "veiculos_3h": 4,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-24T12:08:56Z",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90ZTRNYjZGTVpvMVUtaTVfZ0paSDgtUHU2ZGJ0eWlQd19INWRxQjdUSWV2bUN4dGlwakd6OTJldk5pd3FRekxpejV2c1R0ZE4zUExPOEdyd3MwWnRxNFhZS3N5NWR6ZkxGMzJlbEZ3NXNNdHUtTi1Vaw?oc=5",
    "editoria": "america_latina",
@@ -313,28 +313,31 @@
    }
   },
   {
-   "manchete": "Presidente do Paraguai declara catástrofe climática devido a inundações",
+   "manchete": "Gonet pede que Fachin reassuma o comando do caso Master",
    "secoes": [
     "B",
-    "D-america_latina"
+    "C-nacional"
    ],
-   "veiculos": 27,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-23T14:09:20Z",
-   "link": "https://www.metropoles.com/sao-paulo/suzano-decreta-estado-de-emergencia-em-areas-afetadas-por-chuvas-intensas",
-   "editoria": "america_latina",
+   "veiculos": 8,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2026-12-24T16:38:38Z",
+   "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/gonet-pede-volta-imediata-de-fachin-ao-comando-do-caso-master.ghtm",
+   "editoria": "politica",
    "nota": 5,
    "esquentou": false,
-   "lente": [],
+   "lente": [
+    "master"
+   ],
+   "outras_manchetes": 1,
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "politica",
     "I": 2,
     "V": 2,
-    "P": 2,
-    "formato": "carrossel",
+    "P": 1,
+    "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Catástrofe climática em país vizinho mobiliza ampla cobertura internacional.",
+    "motivo": "Movimentação jurídica em caso de grande repercussão política.",
     "soma": 4
    }
   },
@@ -343,9 +346,9 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 9,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-23T10:07:30Z",
+   "veiculos": 8,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-24T16:52:18Z",
    "link": "https://www.diariodocentrodomundo.com.br/como-empresas-transformaram-o-natal-em-um-grande-negocio/",
    "editoria": "economia",
    "nota": 5,
@@ -362,6 +365,31 @@
     "repetido": false,
     "risco": "",
     "motivo": "Greve de transporte afeta trabalhadores; liminar de frota mínima.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Datafolha: maioria crê que Lula cumprirá parte das promessas de campanha",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 13,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-24T02:08:06Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-maioria-cre-que-lula-cumprira-parte-das-promessas-de-campanha.shtml",
+   "editoria": "eleicoes",
+   "nota": 5,
+   "esquentou": true,
+   "lente": [],
+   "ia": {
+    "editoria": "eleicoes",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Pesquisa de opinião sobre cumprimento de promessas de governo.",
     "soma": 4
    }
   },
@@ -394,16 +422,16 @@
    }
   },
   {
-   "manchete": "Datafolha: maioria crê que Lula cumprirá parte das promessas de campanha",
+   "manchete": "Rogério Marinho diz que ministros do STF atuam pela reeleição de Alcolumbre no Senado",
    "secoes": [
-    "B"
+    "D-famosos"
    ],
-   "veiculos": 11,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-24T02:08:06Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-maioria-cre-que-lula-cumprira-parte-das-promessas-de-campanha.shtml",
+   "veiculos": 19,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-23T16:08:04Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1JVOVdPVzA1WHJVdFF3RXFPWE1BM0V1QXgtNHBHNDI3UFVWYlZjT284N2VzdlZjMldwNEtmWmZqMk0wa1NFTmkxMHJ6VlJBZ3NQekNVaTJ1d2gxcDBLUTk4dWhUV2FvMmlUU3hkV3VzY0NrMEdKUTZ3bTIxVHNEMnJRckVYUDZ6dUdB?oc=5",
    "editoria": "eleicoes",
-   "nota": 4,
+   "nota": 5,
    "esquentou": false,
    "lente": [],
    "ia": {
@@ -414,34 +442,7 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Pesquisa sobre cumprimento de promessas gera debate político polarizado.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Mato Grosso do Sul aciona Força Nacional do SUS após chuvas deixarem 976 fora de casa",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-24T14:10:33Z",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY2p3OG9Ddm1JS0VWSHNEc0VaRGVzUlRNUXptRnYtNHhLTklTbmc5WWZwUmV3UDZCUU5QRzNNMFloREtiVUdxTHdjbUhUT3hETzNhZmo5cE1VY3BJZHUweFBkZXZBOWlhTUl4UlRVMGNSQ0toVnlsbU5KRWhjcG1HVzZKaFNRN2Q2ZTRFSTYwX3lFVWkyaTJuYmp6MHF2VjktMHc0Q1RSMHREZWsxbFZGQmFRWkJSSFNTYU80ZDM0cG9tRzRDVzhTWEZZOFlwWjhhUWdTczFoQQ?oc=5",
-   "editoria": "saude",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "sus"
-   ],
-   "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Acionamento do SUS em MS por chuvas atinge população vulnerável.",
+    "motivo": "Acusação de interferência do STF no Congresso pela oposição.",
     "soma": 4
    }
   },
@@ -450,9 +451,9 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 40,
-   "veiculos_3h": 14,
-   "na_pauta_desde": "2026-12-23T10:07:30Z",
+   "veiculos": 35,
+   "veiculos_3h": 13,
+   "na_pauta_desde": "2026-12-23T14:09:20Z",
    "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-expectativa-negativa-para-o-governo-lula-4-e-recorde.shtml",
    "editoria": "eleicoes",
    "nota": 4,
@@ -460,43 +461,43 @@
    "lente": []
   },
   {
-   "manchete": "Operação Ante Impetum mira rede extremista suspeita de planejar ataques no período da posse de Lula",
+   "manchete": "Planalto diz que segurança para a posse de Lula está garantida",
    "secoes": [
     "B"
    ],
-   "veiculos": 82,
-   "veiculos_3h": 13,
-   "na_pauta_desde": "2026-12-23T12:07:11Z",
-   "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-e-cobrado-apos-invasoes-a-supermercados-por-grupo-ligado-a-lula/",
-   "editoria": "politica",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "STF reage a ameaças e reforça compromisso com missão constitucional",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 14,
+   "veiculos": 20,
    "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-23T20:08:11Z",
-   "link": "https://www.diariodocentrodomundo.com.br/fachin-manda-recado-ao-stf-nao-e-lugar-para-terceiro-turno-das-eleicoes/",
+   "na_pauta_desde": "2026-12-23T12:07:11Z",
+   "link": "https://www.gazetadopovo.com.br/republica/gilmar-mendes-vincula-operacao-contra-ataques-em-brasilia-aos-atos-de-janeiro/",
    "editoria": "politica",
    "nota": 4,
    "esquentou": false,
    "lente": []
   },
   {
-   "manchete": "Gonet pede que caso Master volte para comando de Fachin",
+   "manchete": "Governo prorroga imposto de exportação de petróleo por dois meses",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-24T16:38:38Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-oficializa-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.shtml",
+   "editoria": "economia",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Celina diz que pediu a André Mendonça audiência com liquidante do Master",
    "secoes": [
     "B",
     "C-nacional"
    ],
-   "veiculos": 4,
-   "veiculos_3h": 4,
+   "veiculos": 3,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-24T16:38:38Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnFxUlhOc3hBc01oWDUxdEZqOEJUUVFTYy0ya08wRG9PT3V4bHl6Y0tpdXVNa3REeXRpWGpEbHFiNXNyLVRUcW0tM2JrUHlfMjlyRUVTMmZpZlgtYmphVG5LWEQ3U3N0UzhNbkVOWF9lRmJZU3o3R2FHVjh6VVJzdWhhQWgwVGZNc3V6OXh0cmJTSUt6RkdKSDdFSHBPMUlIVVdUTHlMMnhVOHFGcWVaUGxOSHl0eDVXX2laQzN3cw?oc=5",
    "editoria": "politica",
    "nota": 4,
    "esquentou": false,
@@ -507,38 +508,20 @@
  ],
  "rebaixados": [
   {
-   "manchete": "PGR se opõe à devolução de R$ 12,2 bilhões ao BRB no caso Master",
-   "veiculos": 7,
+   "manchete": "Filho de Maduro diz que houve traição na Venezuela para que ditador fosse capturado",
+   "veiculos": 5,
    "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-24T02:08:06Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Atuação da PGR em desdobramentos de caso financeiro de grande repercussão.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "João Azevêdo e outros senadores do PSB declaram apoio a reeleição de Davi Alcolumbre a presidente do Senado",
-   "veiculos": 19,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-23T16:08:04Z",
+   "na_pauta_desde": "2026-12-24T16:38:38Z",
    "esquentou": false,
    "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 1,
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 2,
     "P": 2,
     "formato": "feed",
     "repetido": false,
-    "risco": "",
-    "motivo": "Alianças para a disputa da presidência do Senado movimentam os bastidores.",
+    "risco": "Acusação sem comprovação oficial detalhada",
+    "motivo": "Declaração sensacionalista sobre bastidores políticos na Venezuela.",
     "soma": 3
    }
   },
@@ -598,7 +581,7 @@
   },
   {
    "manchete": "Secretaria inicia liberação de crédito com juros zero para impulsionar a agricultura familiar em MT",
-   "veiculos": 6,
+   "veiculos": 5,
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-24T00:09:22Z",
    "esquentou": true,
@@ -633,20 +616,20 @@
    }
   },
   {
-   "manchete": "Cleitinho promete usar SUS e abrir mão de plano de saúde vitalício: 'Vou cortar da própria carne'",
+   "manchete": "Cleitinho diz que vai usar o SUS durante mandato de governador: ‘Quero dar o exemplo’",
    "veiculos": 5,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-24T16:38:38Z",
-   "esquentou": false,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-24T14:10:33Z",
+   "esquentou": true,
    "ia": {
-    "editoria": "politica",
+    "editoria": "saude",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Declaração de parlamentar sem impacto direto significativo.",
+    "motivo": "Declaração de político sobre uso do SUS com apelo irônico.",
     "soma": 2
    }
   },
@@ -684,6 +667,24 @@
     "risco": "",
     "motivo": "Caso específico de internação por greve de fome sem amplo contexto político.",
     "soma": 2
+   }
+  },
+  {
+   "manchete": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
+   "veiculos": 67,
+   "veiculos_3h": 28,
+   "na_pauta_desde": "2026-12-23T20:08:11Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "reels",
+    "repetido": true,
+    "risco": "",
+    "motivo": "Posição do Brasil sobre Cuba já foi coberta recentemente.",
+    "soma": 6
    }
   }
  ],
@@ -730,63 +731,63 @@
  "descartados_mais_quentes": [
   {
    "manchete": "Trabuco anuncia nova equipe da Fazenda com Santoro, Pessôa e Salto",
-   "veiculos": 298,
-   "veiculos_3h": 162,
+   "veiculos": 262,
+   "veiculos_3h": 119,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia",
+   "veiculos": 96,
+   "veiculos_3h": 7,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Rússia ataca Ucrânia antes do cessar-fogo de Natal",
-   "veiculos": 55,
-   "veiculos_3h": 23,
+   "veiculos": 56,
+   "veiculos_3h": 20,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
    "manchete": "Bolsonaro pede aval de Moraes para receber visitas de Malafaia e padre",
    "veiculos": 38,
-   "veiculos_3h": 5,
+   "veiculos_3h": 4,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "EUA e China concordam com prorrogação de seis meses do pacto comercial de Busan, diz Bessent",
-   "veiculos": 37,
-   "veiculos_3h": 4,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
    "manchete": "Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos",
-   "veiculos": 21,
-   "veiculos_3h": 2,
+   "veiculos": 22,
+   "veiculos_3h": 3,
    "motivo": "fora: crime ou tragedia (mortos)"
   },
   {
-   "manchete": "Alerta en Brasil: Desarticulan red que planeaba ataques antes de la toma de posesión de Lula Da Silva",
-   "veiculos": 16,
+   "manchete": "Lula deixa de fora de indulto natalino condenados por crimes organizado, financeiro e por atos golpistas",
+   "veiculos": 15,
    "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Mendoza suspendió las PASO y así quedó el calendario de elecciones 2027",
    "veiculos": 15,
-   "veiculos_3h": 3,
+   "veiculos_3h": 2,
    "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Alerta en Brasil: Desarticulan red que planeaba ataques antes de la toma de posesión de Lula Da Silva",
+   "veiculos": 14,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Inmet emite alerta vermelho de onda de calor para 17 estados; veja as áreas afetadas",
+   "veiculos": 13,
+   "veiculos_3h": 6,
+   "motivo": "sem editoria"
   },
   {
    "manchete": "Em plena luz do dia, mísseis e drones atingem Kiev e deixam mortos na véspera da trégua de Natal",
    "veiculos": 12,
    "veiculos_3h": 4,
    "motivo": "fora: crime ou tragedia (mortos)"
-  },
-  {
-   "manchete": "Bombeiros resgatam última vítima de desabamento em Franco da Rocha",
-   "veiculos": 11,
-   "veiculos_3h": 6,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "La Asamblea General de la ONU aprueba el nombramiento de Catherine Pollard como secretaria general interina",
-   "veiculos": 11,
-   "veiculos_3h": 2,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
   }
  ]
 }
