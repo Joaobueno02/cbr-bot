@@ -21,7 +21,7 @@ class Classe(unittest.TestCase):
             "Foto: Ton Molina/Agência Senado": "oficial",
             "Foto: Agência Brasil (arquivo)": "oficial",
             "Foto: Reprodução/Agência Brasil": "oficial",
-            "Foto: Ricardo Stuckert/PR": "oficial",
+            "Foto: Ricardo Stuckert/PR": "sem_derivada",
             "Fulano · Foto: Wikimedia Commons": "aberta",
             "Foto: Fulano/Wikimedia (CC BY-SA 2.0)": "aberta",
             "Foto: Reprodução/g1": "veiculo",

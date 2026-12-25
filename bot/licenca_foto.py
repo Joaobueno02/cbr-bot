@@ -6,6 +6,7 @@ Uso: python bot/licenca_foto.py fila/<id>/post.json   (saída 1 se a classe esti
 Classes:
   agencia_paga  agência ou banco que vende a foto (Reuters, AFP, EFE, AP, Folhapress, Getty...)
   veiculo       foto de jornal, site ou TV
+  sem_derivada  Palácio do Planalto: pode usar inteira e com crédito, mas não cortar nem pôr texto em cima
   oficial       órgão público ou agência pública
   aberta        Wikimedia, Creative Commons, banco livre
   divulgacao    material de divulgação de quem aparece na foto
@@ -29,9 +30,10 @@ PADROES = (  # a ordem importa: "Presidência/AFP" é da AFP; "Agência Brasil" 
                      r"getty|shutterstock|depositphotos|istock|alamy|adobe stock|bloomberg|anadolu|zuma|xinhua|"
                      r"futura press|d\.?a\.? press|atopress"),
     ("aberta", r"wikimedia(?: commons)?|creative commons|cc|cc[ -]by[\w .-]*|cc0|dominio publico|pexels|unsplash|pixabay"),
+    ("sem_derivada", r"ricardo stuckert|planalto|palacio do planalto|pr|presidencia da republica"),
     ("oficial", r"agencia (?:brasil|senado|camara|petrobras|gov|cnj)|(?:camara|senado|supremo|tribunal|ministerio|"
                 r"secretaria|secom|governo|prefeitura|presidencia|palacio|casa branca|departamento de estado|cancilleria|"
-                r"policia|assembleia|banco central|us army|ricardo stuckert)\b.*|pr|planalto|stf|sco|tse|tre\w*|stj|cnj|"
+                r"policia|assembleia|banco central|us army)\b.*|stf|sco|tse|tre\w*|stj|cnj|"
                 r"pf|prf|mpf|mpt|mp\w{0,2}|tj\w{2}|trt\w*|ebc|bc|mec|mds|ibge|inpe|inss|fiocruz|butantan|embrapa|anvisa|"
                 r"al(?:esp|erj|mg|ba|ece|ep|rs)|pcdf|pm\w{2}|smcs|cmrj|vpr|ms|sasc|oms|onu"),
     ("divulgacao", r"divulgacao.*|imprensa .*"),
@@ -43,7 +45,7 @@ PADROES = (  # a ordem importa: "Presidência/AFP" é da AFP; "Agência Brasil" 
                 r"miami herald|daily .*|la politica online|meganoticias|noticias argentinas|telesur|avn|rios de noticias|"
                 r"cbn.*|pagina 12|istoe|radio .*|tv .*|jamildo|viva|br104|clickpb|bpmoney|the pillar|carta ?capital|intercept.*"),
 )
-GRAVIDADE = ("agencia_paga", "veiculo", "divulgacao", "oficial", "aberta", "a_conferir")
+GRAVIDADE = ("agencia_paga", "veiculo", "divulgacao", "sem_derivada", "oficial", "aberta", "a_conferir")
 
 
 def _norm(t: str) -> str:
@@ -80,7 +82,7 @@ def avaliar(post: dict, bloqueia=()) -> dict:
     return {"classes": sorted({k for _, k in pares}),
             "graves": [f"foto {k}: '{c or 'sem crédito'}'" for c, k in pares if k in bloqueia],
             "avisos": [f"foto {k}: '{c or 'sem crédito'}'" for c, k in pares
-                       if k not in bloqueia and k in ("agencia_paga", "veiculo", "a_conferir")]}
+                       if k not in bloqueia and k in ("agencia_paga", "veiculo", "sem_derivada", "a_conferir")]}
 
 
 def main(argv: list[str]) -> int:
