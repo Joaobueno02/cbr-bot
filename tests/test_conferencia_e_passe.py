@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "bot"))
 import experimento  # noqa: E402
 import passe  # noqa: E402
 import reabrir  # noqa: E402
-from conferir_apuracao import aspas, conferir, numeros  # noqa: E402
+from conferir_apuracao import aspas, conferir, numeros, sensivel  # noqa: E402
 
 POST = {
     "formato": "unico", "editoria": "economia", "chapeu": "No bolso", "foto_url": "https://x.test/f.jpg", "alt": "feira",
@@ -155,6 +155,35 @@ class Passe(unittest.TestCase):
         self.assertTrue(passe.post({**POST, "hashtags": ["#a"]}))
         self.assertTrue(passe.post({**POST, "revisao": {"aprovado": "false"}}))
         self.assertTrue(passe.post({**POST, "tipo_conteudo": "fofoca"}))
+
+
+class PublicadorConfere(unittest.TestCase):
+    """A trava do publicador, sem depender de a rodada ter rodado os scripts."""
+
+    def recusa(self, **k):
+        from bot import publicar
+        try:
+            publicar.conferir_texto({**copy.deepcopy(POST), **k})
+        except ValueError as e:
+            return str(e)
+        return ""
+
+    def test_post_bom_passa(self):
+        self.assertEqual(self.recusa(), "")
+
+    def test_numero_sem_apuracao_e_aprovado_entre_aspas_nao_passam(self):
+        self.assertIn("9.999", self.recusa(titulo="Cesta básica leva *R$ 9.999* do mínimo"))
+        self.assertIn("aprovado", self.recusa(revisao={"aprovado": "false"}))
+
+    def test_sensivel_exige_o_revisor_certo(self):
+        t = "PF indicia: deputado é investigado por fraude de *R$ 1.743*"
+        self.assertEqual(sensivel({**POST, "titulo": t}), ["acusação ou processo"])
+        self.assertIn("sem o revisor", self.recusa(titulo=t, revisao={"aprovado": True, "revisor": "noticia"}))
+        self.assertEqual(self.recusa(titulo=t, revisao={"aprovado": True, "revisor": "sensivel"}), "")
+
+    def test_nasce_desligada(self):
+        from bot import publicar
+        self.assertFalse(publicar.CONFIG.get("exigir_conferencia"))
 
 
 class Reabrir(unittest.TestCase):

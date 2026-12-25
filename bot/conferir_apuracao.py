@@ -45,6 +45,15 @@ HEDGE = re.compile(r"\b(suspeit\w+|acusad\w+|investigad\w+|apura\w*|investiga\w*
 NOME = re.compile(r"\b(artigos?|art\.?|lei|leis|emendas? constitucional|pec|pl|plp|adi|adpf|re|mp|decreto|resolucao|portaria|"
                   r"tema|ligue|disque|conadas?|n[oº.]*|dias?|as|ate|escala|agenda)\s*$")
 MES = r"(?:jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)"
+# post sensível: pede o revisor-sensivel-cbr. Lido do texto pronto, não da manchete que o porteiro viu.
+SENSIVEL = {
+    "acusação ou processo": re.compile(r"\b(indiciad\w+|denunciad[oa]s?|reus?|propina\w*|lavagem de dinheiro|corrupcao|quadrilha|"
+                                       r"fraud\w+|desvi(o|ou|aram) (de|do|da|r\$)|prisao (preventiva|de)|pres[oa]s? (por|pela|em)|"
+                                       r"condenad[oa]s?|acusad[oa]s? de|investigad[oa]s? por|assedio|estupr\w+|miliciano?s?)\b"),
+    "morte ou violência": re.compile(r"\b(mortes? d[eoa]|morto a|mort[oa]s (em|por|a)|assassinat\w+|assassinad\w+|feminicidio|chacina)\b"),
+    "menor de idade": re.compile(r"\b(adolescentes? de \d+|menina de \d+|menino de \d+|menor de idade|crianca de \d+)\b"),
+    "pesquisa eleitoral": re.compile(r"\b(datafolha|quaest|atlasintel|ipec|intencao de voto|margem de erro)\b"),
+}
 OPINIAO = re.compile(r"\b(a cbr|pra nos|para nos|repudi\w+|solidari\w+|defendemos|nao aceitamos)\b")
 
 
@@ -133,6 +142,12 @@ def _aspa_na_base(aspa: str, base: str) -> bool:
         return True
     tri = [" ".join(a[i:i + 3]) for i in range(max(1, len(a) - 2))]
     return sum(t in b for t in tri) / len(tri) >= 0.6
+
+
+def sensivel(post: dict) -> list[str]:
+    """Por que o post é sensível; vazio se não for. Errata sempre é."""
+    t = norm(" . ".join(textos(post).values()))
+    return (["errata"] if post.get("corrige") else []) + [k for k, rx in SENSIVEL.items() if rx.search(t)]
 
 
 def conferir(post: dict) -> dict:
@@ -237,13 +252,16 @@ def main() -> int:
         print(f"GRAVE  post.json ilegível: {e}")
         return 1
     r = conferir(post)
+    s = sensivel(post)
     if a.json:
-        print(json.dumps(r, ensure_ascii=False))
+        print(json.dumps({**r, "sensivel": s}, ensure_ascii=False))
     else:
         for g in r["graves"]:
             print("GRAVE ", g)
         for v in r["avisos"]:
             print("aviso ", v)
+        if s:
+            print(f"SENSÍVEL ({', '.join(s)}): use o revisor-sensivel-cbr")
         if not r["graves"] and not r["avisos"]:
             print("texto confere com a apuração")
     return 1 if r["graves"] else 0
