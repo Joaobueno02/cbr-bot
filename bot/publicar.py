@@ -90,6 +90,14 @@ def esperar_container(cid: str, limite: int = 180) -> None:
     raise ErroAPI("container não ficou pronto a tempo")
 
 
+def conferir_licenca(post: dict) -> None:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from licenca_foto import avaliar
+    graves = avaliar(post, CONFIG["licenca_foto_bloqueia"])["graves"]
+    if graves:
+        raise ValueError("licença da foto: " + "; ".join(graves[:3]))
+
+
 def legenda_final(post: dict) -> str:
     tags = post.get("hashtags", [])
     if len(tags) != 5:
@@ -467,6 +475,8 @@ def processar(arq: Path, estado: dict) -> None:
         if not post.get("render", {}).get("artes"):
             raise ValueError("post sem arte renderizada")
         legenda = legenda_final(post)
+        if CONFIG.get("licenca_foto_bloqueia"):  # desligado enquanto a chave não existir no config.json
+            conferir_licenca(post)
 
         # intervalo mínimo entre publicações (a Meta marcou como possível spam publicar em sequência)
         ultimo = estado.get("ultima_publicacao")
