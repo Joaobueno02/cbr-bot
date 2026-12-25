@@ -13,8 +13,9 @@ Grave a versão aberta em `apuracao` e o link em `fonte_primaria`. Atribua na le
 ## Acesso a sites (27/10/2026)
 
 - Pode abrir qualquer portal de `bot/fontes.json` e os sites oficiais acima, sem pedir licença ao João.
-- Só abra link que apareceu na sessão: saída do WebSearch, `radar/pre_apuracao.json`, `radar/atual.json` ou `bot/cruzar.py`. Nunca monte, adivinhe ou edite um endereço.
-- O link que o WebSearch devolve costuma abrir mais que o do radar. Procure por ele primeiro.
+- Radar e `cruzar.py` servem para achar a manchete, não o link. Nunca monte, adivinhe ou edite um endereço.
+- **Só link devolvido pelo WebSearch abre sem pedir permissão.** Link tirado do radar, do `cruzar.py` ou de arquivo pede, ninguém responde e a leitura cai. Antes de abrir, busque a manchete com `allowed_domains` no veículo (um ou dois domínios por busca) e abra o link que a busca devolver.
+- Testado em 25/12/2026: a busca devolve Agência Brasil, Metrópoles, CNN Brasil, CartaCapital e Gazeta do Povo. Não devolve g1 nem Folha, e recusa Poder360. Nesses três, vá direto a outro veículo com a mesma notícia.
 - Bloqueou, pediu aprovação ou falhou: não insista, troque de veículo e anote o domínio. `news.google.com` não abre, e é o que mais aparece no radar: use a manchete dele para buscar o link direto.
 
 ## Descarte cedo (27/10/2026)
