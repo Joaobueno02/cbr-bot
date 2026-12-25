@@ -10,4 +10,9 @@ updates:
     directory: /
     schedule: {interval: monthly}
     groups: {bibliotecas: {patterns: ["*"]}}
+    # estas desenham a arte ou recortam foto: só trocar comparando antes e depois
+    ignore:
+      - dependency-name: playwright
+      - dependency-name: rembg
+      - dependency-name: opencv-python-headless
     cooldown: {default-days: 7}
