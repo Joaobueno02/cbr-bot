@@ -93,6 +93,9 @@ def main() -> None:
     linha = registrar(a.tipo, a.candidatos, a.publicados, a.descartados_antes, a.descartados_depois,
                       [s.strip() for s in a.sites.split(",") if s.strip()], _bool(a.ia_ok), a.obs, a.descarte)
     print("registrado:", json.dumps(linha, ensure_ascii=False))
+    if a.tipo == "completa":  # a curta já pede no bot/rodada_curta.py
+        from pedir_radar import pedir
+        pedir()
 
 
 if __name__ == "__main__":
