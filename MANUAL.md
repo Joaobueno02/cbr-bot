@@ -519,8 +519,12 @@ com até 10 palavras, e rode `python bot/conferir_titulo.py fila/<id>/post.json`
 
 ## 5. Foto
 
-- Prioridade é **qualidade impecável e relação direta com o tema**. Pode vir de qualquer
-  fonte (agências oficiais, veículos, Flickr do governo, Wikimedia), sempre com crédito.
+- Prioridade é **qualidade impecável e relação direta com o tema**, sempre com crédito.
+- **Licença (regra do João, 25/12/2026; vale acima do resto desta seção, inclusive da busca em ondas).** Fonte: órgão
+  oficial, agência pública, Flickr do governo, Wikimedia com licença livre ou divulgação. Foto de agência paga (Reuters,
+  AFP, EFE, AP, Folhapress e parecidas) não entra, mesmo quando um jornal republica. Foto de jornal só sem alternativa.
+  Copie o crédito como está na origem. Rode `python bot/licenca_foto.py fila/<id>/post.json` antes do render: `GRAVE`
+  pede outra foto, e o publicador recusa o post.
 - Largura mínima 1080 px; prefira 1600 px ou mais. Use a URL do arquivo de imagem em si
   (termina em .jpg/.png/.webp ou é o link direto da imagem), não a da página.
 - Nada de foto com texto, logo ou marca d'água de outro veículo, print de TV, montagem ou

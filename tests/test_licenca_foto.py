@@ -56,7 +56,7 @@ class Publicador(Base):
     def rodar(self, credito, chave):
         self.post["credito_foto"] = credito
         p.salvar_post(self.arq, self.post)
-        with patch.dict(p.CONFIG, {"licenca_foto_bloqueia": chave} if chave else {}):
+        with patch.dict(p.CONFIG, {"licenca_foto_bloqueia": chave or []}):
             p.processar(self.arq, self.estado)
         return self.arq.read_text(encoding="utf-8")
 
