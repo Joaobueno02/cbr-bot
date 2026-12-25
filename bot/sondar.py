@@ -68,11 +68,17 @@ def recorte(im: Image.Image, area: tuple[int, int], pos: tuple[float, float]) ->
     return g.crop((x, y, x + w, y + h)), round(escala, 2)
 
 
-def avaliar(im: Image.Image, pasta: Path, i: int, pos: tuple[float, float]) -> dict:
-    """Nitidez, ampliação e prévia dos recortes de feed e story, para escolher a foto antes do render."""
+def avaliar(im: Image.Image, pasta: Path, i: int, pos: tuple[float, float] | None) -> dict:
+    """Nitidez, ampliação, rostos e prévia dos recortes de feed e story, para escolher a foto antes do render.
+    Sem posição no pedido, a prévia usa a que o bot/rosto.py sugere, ou o meio da foto."""
+    from rosto import avaliar as ver_rostos
+    r = ver_rostos(im, AREAS, pos)
+    pos = r.pop("_usar", None) or pos or (0.5, 0.5)
     av = {"nitidez": nitidez(im), "ampliacao": {}, "previas": {}, "avisos": []}
     if av["nitidez"] < LIMITE_NITIDEZ:
         av["avisos"].append(f"pouca nitidez ({av['nitidez']}): confira se está borrada")
+    av["avisos"] += r.pop("avisos", [])
+    av.update(r)
     for nome, area in AREAS.items():
         prev, escala = recorte(im, area, pos)
         av["ampliacao"][nome] = escala
@@ -240,7 +246,7 @@ def sondar(pasta: Path) -> None:
     (pasta / "candidatas").mkdir(exist_ok=True)
     saida = []
     grandes = int(pedido.get("grande", 0) or 0)   # opcional: guarda também as N maiores em até 1600 px
-    pos = posicao(pedido.get("foto_posicao"))
+    pos = posicao(pedido["foto_posicao"]) if pedido.get("foto_posicao") else None
     for i, m in enumerate(resultados[:15], start=1):
         im = m.pop("_im").convert("RGB")
         if im.width >= 1000:
