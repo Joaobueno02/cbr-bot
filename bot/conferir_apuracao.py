@@ -174,7 +174,7 @@ def conferir(post: dict) -> dict:
         for n in filter(relevante, numeros(tx.get(campo, ""))):
             if not tem(n, b_tudo, x_tudo):
                 graves.append(f"{campo}: o número '{n[3]}' não aparece em lugar nenhum da apuração")
-            elif not primaria and not tem(n, b_comum, x_comum):
+            elif campo != "slides" and not primaria and not tem(n, b_comum, x_comum):
                 avisos.append(f"{campo}: '{n[3]}' não está em em_comum; título e subtítulo só usam o que as versões confirmam")
     for par in [p for p in corpo.split("\n") if p.strip()]:
         for n in filter(relevante, numeros(par)):
