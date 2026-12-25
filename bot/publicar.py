@@ -474,6 +474,19 @@ def publicar_story(arq: Path, post: dict) -> None:
         salvar_post(arq, post)
 
 
+def conferir_texto(post: dict) -> None:
+    """Última conferência, no robô: não depende de a rodada ter rodado os scripts."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from conferir_apuracao import conferir, sensivel
+    from passe import post as formato
+    erros = formato(post) + conferir(post)["graves"]
+    motivos = sensivel(post)
+    if motivos and (post.get("revisao") or {}).get("revisor") != "sensivel":
+        erros.append(f"post sensível ({', '.join(motivos)}) sem o revisor-sensivel-cbr")
+    if erros:
+        raise ValueError("conferência do texto: " + "; ".join(erros[:3]))
+
+
 def processar(arq: Path, estado: dict) -> None:
     post = json.loads(arq.read_text(encoding="utf-8"))
     pasta = arq.parent.name
@@ -497,6 +510,8 @@ def processar(arq: Path, estado: dict) -> None:
             ap = post.get("apuracao") or {}
             if len(ap.get("versoes", [])) < 2 and not ap.get("fonte_primaria"):
                 raise ValueError("apuração sem comparação de duas versões da notícia (ou fonte primária)")
+        if CONFIG.get("exigir_conferencia"):  # desligada por padrão; ver bot/passe.py e bot/conferir_apuracao.py
+            conferir_texto(post)
         if not post.get("render", {}).get("artes"):
             raise ValueError("post sem arte renderizada")
         legenda = legenda_final(post)
