@@ -16,3 +16,15 @@ O robô procura no Flickr do Senado, do STF e do TSE e no Banco de Imagens da C�
 - Leia a `legenda`: confirme que é a pessoa e a ocasião certas.
 - `aviso_credito` pede para conferir o nome do fotógrafo.
 - Foto do Palácio do Planalto não serve para a arte: a licença não permite cortar nem pôr texto em cima.
+
+## Quem votou o quê
+
+`radar/votos/indice.json` lista as votações nominais do plenário da Câmara e do Senado dos últimos 60 dias, da mais nova para a mais antiga. O arquivo de cada uma traz o total, a contagem por partido e o voto de cada parlamentar. Atualiza uma vez por dia, às 22h.
+
+Serve como fonte oficial de número e de voto. Antes de usar:
+
+- Leia `o_que_se_votou`: "Sim" pode ser contra o trabalhador, conforme o texto votado. O sentido do voto você confirma na notícia, nunca só pelo arquivo.
+- `total_confere: false` quer dizer que a contagem não bate com a da Câmara: não use o número.
+- Quem está em "outros" não votou contra. Não escreva que faltou ou fugiu sem fonte.
+- Use o partido do arquivo, que é o do dia do voto.
+- Lista de nomes de quem votou contra uma pauta é post sensível: precisa do `revisor-sensivel-cbr` e do ok do João na primeira vez.
