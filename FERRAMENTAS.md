@@ -17,6 +17,13 @@ O robô procura no Flickr do Senado, do STF e do TSE e no Banco de Imagens da C�
 - `aviso_credito` pede para conferir o nome do fotógrafo.
 - Foto do Palácio do Planalto não serve para a arte: a licença não permite cortar nem pôr texto em cima.
 
+## Corte pelo rosto
+
+Quando a foto tem rosto, a `avaliacao` do `fotos.json` traz `rostos` e `posicao_sugerida`, e as prévias já saem nesse corte. Copie o valor para `foto_posicao` (no feed quadrado, use `posicao_sugerida_quadrado`).
+
+- Aviso de "rosto cortado" ou "marca em cima do rosto" na posição sugerida: troque de foto antes do render.
+- A ferramenta só acha rosto. Ela não sabe quem é a pessoa e pode errar com máscara, perfil ou foto de grupo: confira a prévia.
+
 ## Quem votou o quê
 
 `radar/votos/indice.json` lista as votações nominais do plenário da Câmara e do Senado dos últimos 60 dias, da mais nova para a mais antiga. O arquivo de cada uma traz o total, a contagem por partido e o voto de cada parlamentar. Atualiza uma vez por dia, às 22h.
