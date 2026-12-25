@@ -156,6 +156,11 @@ class Passe(unittest.TestCase):
         self.assertTrue(passe.post({**POST, "revisao": {"aprovado": "false"}}))
         self.assertTrue(passe.post({**POST, "tipo_conteudo": "fofoca"}))
 
+    def test_serie(self):
+        self.assertTrue(passe.post({**POST, "tipo_conteudo": "placar"}))
+        self.assertTrue(passe.post({**POST, "tipo_conteudo": "placar", "serie": {"nome": "Placar", "numero": "1"}}))
+        self.assertEqual(passe.post({**POST, "tipo_conteudo": "placar", "serie": {"nome": "Placar", "numero": 1}}), [])
+
 
 class PublicadorConfere(unittest.TestCase):
     """A trava do publicador, sem depender de a rodada ter rodado os scripts."""

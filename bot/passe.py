@@ -109,6 +109,12 @@ def post(d: dict) -> list[str]:
         erros.append("fontes: cada uma precisa de veiculo e url")
     if "tipo_conteudo" in d and d["tipo_conteudo"] not in TIPOS_CONTEUDO:
         erros.append(f"tipo_conteudo '{d['tipo_conteudo']}' não existe")
+    serie = d.get("serie")
+    if serie is not None and (not isinstance(serie, dict) or not str(serie.get("nome") or "").strip() or
+                              type(serie.get("numero")) is not int or serie["numero"] < 1):
+        erros.append("serie precisa de nome e de numero inteiro a partir de 1")
+    elif serie is None and d.get("tipo_conteudo") in ("placar", "nossa_gente"):
+        erros.append("placar e nossa_gente saem em série: falta serie {nome, numero}")
     exp = aberto()
     if participa(exp, d):
         e = d.get("experimento") or {}

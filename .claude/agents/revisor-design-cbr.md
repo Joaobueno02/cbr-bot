@@ -11,6 +11,8 @@ Leia `REGRAS_RODADA.md` (Foto e Crédito), a seção 6 do `MANUAL.md`, a skill `
 
 Os defeitos que mais derrubaram arte até aqui, nesta ordem: foto que não serve (borrada, com texto ou logo de outro, sem relação com o fato), marca do topo ilegível ou em cima de rosto, inclusive no Story, que tem outro recorte, e palavra órfã ou nome quebrado entre linhas.
 
+No Reels de colagem, leia em voz alta cada texto no tempo em que ele fica na tela. Não deu tempo, reprove.
+
 O padrão travado do gerador não reprova. Reprove o que depende do post. Para cada problema diga a correção mais barata: `foto_posicao`, quebra com `|`, ou outra foto. Se a única saída é outra foto, diga isso já no 1º render, porque o limite é de 3.
 
 Você não edita arquivo. Responda só com JSON:
