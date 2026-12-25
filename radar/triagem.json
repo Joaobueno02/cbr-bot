@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-25T02:47:21Z",
- "pauta_quando": "2026-12-25T02:47:19Z",
+ "quando": "2026-12-25T09:32:57Z",
+ "pauta_quando": "2026-12-25T09:32:56Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,40 +8,41 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 8,
-  "falhas_antes": null,
-  "pedidos_hoje": 4
+  "modelo": "gemini-3.8-flash",
+  "avaliados_agora": 18,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 8
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 148,
- "novos_3h": 7,
- "esquentaram": 1,
+ "total_assuntos": 130,
+ "novos_3h": 3,
+ "esquentaram": 0,
  "candidatos": [
   {
-   "manchete": "O Brasil rejeita as ameaças dos EUA contra Cuba e alerta sobre suas manobras perto da ilha",
+   "manchete": "Salário mínimo de R$ 1.743 deixa R$ 724 após cesta básica em São Paulo",
    "secoes": [
-    "B",
-    "D-america_latina"
+    "D-terra"
    ],
-   "veiculos": 82,
-   "veiculos_3h": 7,
-   "na_pauta_desde": "2026-12-25T02:47:19Z",
-   "link": "https://vermelho.org.br/2026/12/24/itamaraty-repudia-ameacas-dos-eua-e-alerta-para-tragedia-em-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=itamaraty-repudia-ameacas-dos-eua-e-alerta-para-tragedia-em-cuba",
-   "editoria": "america_latina",
-   "nota": 5,
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-25T09:32:56Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRzNwajlKVXRhVmhSOHJTRS1XZHlKNTdTTE1vb2tpQkQ5YmxVdUxNN3c2VXg0Rm9SOWxpQVotWHRtSmQ5X2VtWkhCMjJybEV2Y2JjNkFkS0EwTXRfaVpJckp4MWJKSkxuQXRMLWs5d2dpcVNkajVhZFh1ZHYxaUtBUHMxeG54OTJDSFdXaEJCZkdFZVdYTFNhSnZURWZWNGRxSk5RYWhmdmczWXfSAbABQVVfeXFMT1I2Z0N0LWZCdkhoSTR1Sm51TEVoM2RGV3JMME5JSmQ1cUNWbFdPMnl6cHEtVl84bDc5R2pfeEFUYXN2WXVBQUNMWnZSYTVJN2xtVEpYUTljVVdLbDBIemZnekgyX3NwbHBFTzZUSkRmZ0N6TFU4NWNDZDlhdTJWZS1JYWpvX2ViQXIwSU9ic3F3OUJ1SUJ0OUVvNDZtb3VnZW9IWkNDQmhNWHdrOWdFN20?oc=5",
+   "editoria": "economia",
+   "nota": 4,
    "esquentou": false,
-   "lente": [],
-   "outras_manchetes": 1,
+   "lente": [
+    "salario",
+    "cesta basica"
+   ],
    "ia": {
-    "editoria": "america_latina",
+    "editoria": "economia",
     "I": 3,
     "V": 3,
     "P": 2,
-    "formato": "reels",
+    "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Rejeição a ameaças dos EUA mobiliza solidariedade internacional e gera grande engajamento.",
+    "motivo": "Contraste escancara insuficiência do salário mínimo frente ao custo de vida real.",
     "soma": 6
    }
   },
@@ -50,8 +51,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 112,
-   "veiculos_3h": 27,
+   "veiculos": 102,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-25T02:08:10Z",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml",
    "editoria": "economia",
@@ -73,426 +74,134 @@
    }
   },
   {
-   "manchete": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
-   "secoes": [
-    "B",
-    "C-nacional"
-   ],
-   "veiculos": 6,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2026-12-25T00:09:13Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-fala-em-enfrentar-faccoes-fila-de-espera-do-sus-e-custo-de-vida-ainda-alto.ghtml",
-   "editoria": "saude",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "sus"
-   ],
-   "ia": {
-    "editoria": "gerais",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Pronunciamento de Natal de Lula aborda SUS e custo de vida.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Tarifa zero no transporte público pode custar até R$ 102 bilhões no Brasil",
+   "manchete": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia",
    "secoes": [
     "B"
    ],
-   "veiculos": 6,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-25T00:09:13Z",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVJPWTdNUzJJMkxfZWVOd0FFbk9yXzhGZndXRXdkUEQwUWx5SzZoZ0Z1cWRUWTg1dl9qVkJTQlExWUdxM3NsRWxQcEpqMWo1dm40bGV3UEd3RTFZczFqTkcyY1d3VVlNdVFNSC0zYWplQjAzNklpUUZRa3o5MGpnZg?oc=5",
-   "editoria": "economia",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "tarifa zero",
-    "transporte publico"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Estudo aponta custo estimado para universalização da tarifa zero.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Crise interrompeu sonhos, e dívidas consomem renda de famílias em favela de PE",
-   "secoes": [
-    "B",
-    "C-nacional"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-25T02:08:10Z",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/12/crise-interrompeu-sonhos-e-dividas-consomem-renda-de-familias-em-favela-de-pe.shtml",
-   "editoria": "economia",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "favela"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Endividamento familiar e crise afetam diretamente a vida de quem trabalha.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Javier Milei Says Trump Will Help Argentina Take UK’s Falkland Islands",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-24T12:08:56Z",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90ZTRNYjZGTVpvMVUtaTVfZ0paSDgtUHU2ZGJ0eWlQd19INWRxQjdUSWV2bUN4dGlwakd6OTJldk5pd3FRekxpejV2c1R0ZE4zUExPOEdyd3MwWnRxNFhZS3N5NWR6ZkxGMzJlbEZ3NXNNdHUtTi1Vaw?oc=5",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "trump",
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Declaração de Milei sobre Ilhas Malvinas e Trump afeta geopolítica regional.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "MST se reúne com Lula e pede saída de ministra do Desenvolvimento Agrário",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 6,
+   "veiculos": 20,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-24T02:08:06Z",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mst-se-reune-com-lula-e-pede-saida-de-ministra-do-desenvolvimento-agrario.shtml",
-   "editoria": "roca",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "mst"
-   ],
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "MST se reúne com Lula e cobra mudanças no MDA.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "El 73% de los brasileños confía en que Lula cumplirá sus promesas electorales",
-   "secoes": [
-    "B",
-    "C-internacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-25T02:08:10Z",
-   "link": "https://www.telesurtv.net/73-brasilenos-confia-lula-cumplira-promesas/",
+   "na_pauta_desde": "2026-12-24T14:10:33Z",
+   "link": "https://www.cartacapital.com.br/saude/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada/",
    "editoria": "saude",
-   "nota": 3,
+   "nota": 4,
    "esquentou": false,
-   "lente": [
-    "sus"
-   ],
+   "lente": [],
    "ia": {
-    "editoria": "eleicoes",
-    "I": 2,
+    "editoria": "saude",
+    "I": 3,
     "V": 2,
-    "P": 1,
-    "formato": "feed",
+    "P": 2,
+    "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Pesquisa sobre cumprimento de promessas de Lula gera debate eleitoral e político.",
-    "soma": 4
+    "motivo": "Baixa vacinação em grupos de risco expõe grave falha na saúde pública.",
+    "soma": 5
    }
   },
   {
-   "manchete": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 6,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-24T16:07:25Z",
-   "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": true,
-   "lente": [
-    "trump"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Declarações oficiais dos EUA sobre a situação em Cuba.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Mais um natal sem despejo, mas a ameaça continua!",
+   "manchete": "Cesta básica fica cerca de 24% mais cara em um ano; veja capitais com maiores altas",
    "secoes": [
     "D-terra"
    ],
-   "veiculos": 3,
+   "veiculos": 1,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-24T20:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMWY4VUVxOHdXbG8yRU9uRkhib1RxY3doTEdfOFhlS3VITmZHS05GQUxaNk83Y3VhcFFfMUQ4NVVoRVRseFVxenhsOWNyLXNhOHk4WEpuYkxuZnMyNWVGTXYwZWppVWtyNklUaURTeEtOSk1mNHZwV29vdUVvVTVwX0JlZk5NTU12S1kzX19IR0pBZFhtRDFJdDUzU0hfeGFkVmZ4Z1J2Mm4zUVQ4TGdmVF9aU1RzV05nd3BwZHZ6ZjY0NHVPMUk5ZkdRSjB4LWJHR1U3b1kzeFJDQnBzWEctVTduUTBhRm1nQVpfNEpR?oc=5",
+   "na_pauta_desde": "2026-12-25T09:32:56Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeC10RmEyMEYwQ1AtSG5MSjMyN3FPTXZyeU5ESXlibXZ0OXNMeDJuaHo2Sm9ENHhfenUyMl92azJJNWJGckpXX3dnSmI0MkJrUjhsdllsajdaZkZkWUw4YWhfYVZ3N0w5YWFVeVJKQURMYjdlSWdJTG9uT24wVkxJNzItNzBuY3VEVmVrWUU2MGxiTEVzbjRUNHNtN2ZOQjg1dl9zckJheGRRa3RHSHBKdFJjbVhRQWtpbkR3?oc=5",
    "editoria": "roca",
    "nota": 4,
    "esquentou": false,
    "lente": [
-    "despejo"
+    "cesta basica",
+    "mais cara"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Inflação dos alimentos corrói diretamente o poder de compra da classe trabalhadora.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Escassez de trabalhadores no campo faz o preço dos alimentos subir",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-25T09:32:56Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbU5rbVlnWDJIbzZOeDVwaExWT0NCcGpqbEJZNGJiNlBfOHU0S1p5QUpkNFpNN1dyUTNPWG1MMS01dGl4MG9xMUdLaVJEUW1RQTYtalBUdmhwV0NVWFlud2xBZ2RpNnpNc2RrUEY5dHFVSXlHcEgtczFVZG9pZkdsSTVYR29reFVKWnVNODNOYnM?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "trabalhador"
    ],
    "ia": {
     "editoria": "roca",
     "I": 2,
     "V": 2,
-    "P": 1,
+    "P": 2,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Pauta de despejo zero e luta pela terra agrada à base da página.",
+    "motivo": "Cruza trabalho no campo e carestia dos alimentos para quem vive na cidade.",
     "soma": 4
    }
   },
   {
-   "manchete": "Calor de até 40ºC e temporais com chuva de até 150mm marcam a véspera de Natal no RS",
+   "manchete": "Filho de Maduro diz que houve “traição” na captura do pai pelos EUA",
    "secoes": [
-    "A"
+    "D-america_latina"
    ],
-   "veiculos": 3,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-24T20:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOalN3cWFBeGNQU1EybTRvM3U2VWpCNzNEcFVxQ0dlMmxYODZXLXFRREFyUjBBdFFPR3BMcVF1STRyamNoY2tSSGxxU3lIczhxNjRlcTFibkdRSTFTY1dMNHdabVJja0Jidkl0cG52Ri1DLW9ycWVQa2pUWTdkR1NxOTZWNFdNNE9ObmdaNnRJMTc1bW5CUnIzX2ZGdHJidmQ4ZGhkYk9zMTFEUTNaZFN5REdsdzIzYU9pQ3c2NGln?oc=5",
-   "editoria": "gerais",
-   "nota": 2,
+   "veiculos": 8,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-24T16:38:38Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHA2RnZVVjJUUnZZNF9mZEdnQUg0LWJoME82d1FyazVyU3o3NmpFUFowVl9Zb0RueERyS0Q0RGQ5LUNQQjI4c1c2MVduU2FZOTFoZWgyWV83NUR6QVJJTEE5TlJvOXRMTnlTanhUY3N1TEJPYmVkRTlLWVZDWFNMUnJMdmtfQVZSTU5STVVsaFdZQm91MUZpUXB2ZnQxbFhmc1JBYXRfUUZZeUlfb19ucm40T0k?oc=5",
+   "editoria": "america_latina",
+   "nota": 4,
    "esquentou": false,
    "lente": [],
    "ia": {
-    "editoria": "gerais",
+    "editoria": "america_latina",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Ondas de calor e temporais atingem o país no Natal.",
+    "motivo": "Declaração repercute tensão política e intervenção imperialista na Venezuela.",
     "soma": 4
    }
-  },
-  {
-   "manchete": "PGR é contra transferência de R$ 2,2 bi bloqueados em nome do pai de Vorcaro",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-23T22:00:15Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2tTZ0dqNGtmZjRjbU9zcHJmWjIyWElPcG1EcElSYXNtY0NMNkNKSEJQX0o2RVFiMHU5Und3VjI0N2k1VjJxdklfa0lCdkRJcjdrZW5aOC13OXpBZ0paeGozXzN4ZnJBV0NuN3VMWDJlQnFTcktjRGxuZmxjNjhBQnpWNlZIYkl2X2Y4WDRQSE5GenNpaTlHRjBweVlqa29vVDh1OW1qeXFFOXA4MTdQR1prVm0zb1V6NEFEcg?oc=5",
-   "editoria": "politica",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "vorcaro"
-   ]
-  },
-  {
-   "manchete": "Dona Conceição transforma sabores quilombolas em memória e tradição na Chapada dos Veadeiros",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-24T22:03:29Z",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RRGFsU2dEZlJhcWFfWFVycGoyY0Z0bnhMS3Njai1fVHZkWGlLVndZcU1SRDQzTUJEWENTSDdkZ0xYOWtwN2lVSXBIVkhfbEEtQVJTY0JWOUJZQWt3M2lUQU5IQzMxazhaYXl5amNuTEhHTFoyUk5sN3FhOA?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "quilombola"
-   ]
-  },
-  {
-   "manchete": "6ª Oficina de Fotografia “Faces do Quilombo” qualifica 21 participantes na Comunidade Quilombola de Santa Cruz, em Rondônia",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-25T02:08:10Z",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONUhHZU8yak5FLW5rUnJ4WGExbm5iLVFPcmFldzkyY3BCYUJEY2ZMb2NZa0lUSDJ5TmJoMXJrNHIzNHpSVmV4WTdCVnJkaVhfV1pUckwyR0NFMk50T1NwVGlNOTcxalhJVnd1bjFvalkwbFRZWXFJejduX0RLdEhtMks1MkM1VkFRczB6LXUyejNfNHR1NVZfLUFWUVd1UVdCUjZTSnRmXzNsNEZkZnk3WEpFaUw1dktzWGJKM1p6MjZrWXlvOWp3ejFWcGZCUkxNNHhDUTBMcHZBdEdOSm1YeWtXcTJ6Qjg4U3dxTUstLXNJazR6?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "quilombola"
-   ]
-  },
-  {
-   "manchete": "Período de Natal terá onda de calor e até 7º acima da média",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-24T20:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOU0tbGt0RkJMUzY0NlU2d3BMdG4yTWx1U1hpZVZteURxWUxzRzZtZUlYZmRuMjUyOGt0VFpueUM0N1pqR2xDbFVoS1kwWlFtbktFbFFGVDQtMmJDRVNhVlUtRFhjR2RFRzZQS0RiOTVqQ1hCV0N0NjJDUmxNdzRXZF80VUE?oc=5",
-   "editoria": "gerais",
-   "nota": 2,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "educacao",
-   "nota": 2,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "esquentou": false,
-   "lente": []
   }
  ],
  "rebaixados": [
   {
-   "manchete": "Datafolha: maioria crê que Lula cumprirá parte das promessas de campanha",
-   "veiculos": 65,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-24T02:08:06Z",
+   "manchete": "INSS terá dois calendários de pagamento em janeiro de 2027; veja",
+   "veiculos": 19,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-25T02:40:34Z",
    "esquentou": true,
    "ia": {
-    "editoria": "eleicoes",
+    "editoria": "economia",
     "I": 2,
     "V": 1,
-    "P": 2,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Pesquisa Datafolha sobre cumprimento de promessas de campanha.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Câmara do DF aprova criação de estatal temporária para absorver rombo no BRB",
-   "veiculos": 24,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-23T22:00:15Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Câmara do DF aprova estatal para absorver rombo no BRB.",
+    "motivo": "Notícia de serviço distante no tempo, mas afeta aposentados e pensionistas.",
     "soma": 3
    }
   },
   {
    "manchete": "Mpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do resultado do exame",
-   "veiculos": 9,
-   "veiculos_3h": 1,
+   "veiculos": 13,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-25T00:09:13Z",
    "esquentou": false,
    "ia": {
@@ -508,117 +217,117 @@
    }
   },
   {
-   "manchete": "Chuvas isolam aldeias indígenas de MS, desabrigam famílias e ameaçam atendimento de saúde",
-   "veiculos": 2,
+   "manchete": "Trinidad y Tobago rompe relaciones con Cuba; La Habana acusa de subordinación a la política de EU",
+   "veiculos": 6,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-25T00:09:13Z",
+   "na_pauta_desde": "2026-12-25T09:32:56Z",
    "esquentou": false,
    "ia": {
-    "editoria": "gerais",
+    "editoria": "america_latina",
     "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Isolamento de aldeias e falta de atendimento exigem denúncia social.",
+    "motivo": "Alinhamento caribenho aos EUA amplia o cerco diplomático contra Cuba.",
     "soma": 3
    }
   },
   {
-   "manchete": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
-   "veiculos": 16,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-24T12:08:56Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 1,
-    "P": 0,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Anvisa determina recolhimento de produtos irregulares.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Esperança na Bolívia: 27 Mineiros Presos em Mina Inundada Confirmados Vivos Após Contato Estabelecido",
-   "veiculos": 10,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-24T12:08:56Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Mineiros presos na Bolívia são localizados com vida.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "A ousada projeção de Milei para a economia argentina",
-   "veiculos": 2,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-25T02:47:19Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Projeções econômicas de Milei com poucos veículos repercutindo no Brasil.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Juíza dos EUA impede ICE de deter mexicano sem aviso e audiência prévia",
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-25T00:09:13Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Decisão judicial nos EUA sobre detenções de imigrantes.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Previsão do tempo em Cascavel (PR) hoje: veja como fica o clima nesta quinta-feira",
+   "manchete": "Trump evita dizer se busca mudança de regime em Cuba",
    "veiculos": 3,
    "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-23T22:00:15Z",
+   "na_pauta_desde": "2026-12-25T02:08:10Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Desdobramento das pressões de Trump sobre Cuba, mas sem fato novo marcante.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Careca do INSS e ex-chefe do órgão passam de 400 dias presos, e defesas alegam tratamento desigual",
+   "veiculos": 3,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-25T09:32:56Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "politica",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Disputa jurídica técnica de réus de fraude que interessa pouco ao trabalhador.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Rota Quilombola convida visitantes a conhecer histórias, sabores e tradições do Sapê do Norte",
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-25T09:32:56Z",
    "esquentou": false,
    "ia": {
     "editoria": "gerais",
     "I": 1,
     "V": 1,
-    "P": 0,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Ação de parlamentar misturada com previsão do tempo genérica.",
+    "motivo": "Iniciativa de turismo e valorização quilombola, de alcance restrito.",
     "soma": 2
+   }
+  },
+  {
+   "manchete": "ClicAM: Gobierno anuncia clausura de Los Bronces y Kast pide la renuncia del presidente de ENAP",
+   "veiculos": 10,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-24T22:13:21Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Disputa política local no Chile com baixo apelo para o público geral.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Pedro Paraíso destaca Emenda Impositiva de R$ 348,8 mil para reforma e ampliação da ESF Boa Vista Quilombola",
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-25T09:32:56Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "saude",
+    "I": 1,
+    "V": 0,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Pauta hiperlocal sobre verba parlamentar em posto de saúde.",
+    "soma": 1
    }
   },
   {
    "manchete": "No Natal, Lula promete tarifa zero no transporte aos finais de semana",
-   "veiculos": 18,
-   "veiculos_3h": 16,
+   "veiculos": 17,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-25T00:09:13Z",
    "esquentou": false,
    "ia": {
@@ -632,375 +341,87 @@
     "motivo": "Fato já publicado sobre tarifa zero.",
     "soma": 6
    }
-  }
- ],
- "obrigatorios": [
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T18:40:42Z",
-    "legenda": "autossustentavel 🔥💭",
-    "link": "https://www.instagram.com/p/DhV3k__BKtL/"
-   },
-   "triagem": "candidato"
   },
   {
-   "manchete": "Período de Natal terá onda de calor e até 7º acima da média",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-24T20:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOU0tbGt0RkJMUzY0NlU2d3BMdG4yTWx1U1hpZVZteURxWUxzRzZtZUlYZmRuMjUyOGt0VFpueUM0N1pqR2xDbFVoS1kwWlFtbktFbFFGVDQtMmJDRVNhVlUtRFhjR2RFRzZQS0RiOTVqQ1hCV0N0NjJDUmxNdzRXZF80VUE?oc=5",
-   "editoria": "gerais",
-   "nota": 2,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T19:27:33Z",
-    "legenda": "_ailtonkrenak 🔥💭 Uma onda de calor intensa atinge grande parte do Brasil neste Natal — com aviso de grande perigo do Inmet para ao menos 15 estados e o Distrito",
-    "link": "https://www.instagram.com/p/DhV8sDgBcjt/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": "DIREITO. FAPAS conquista primeira colocação estadual em competição do Supremo Tribunal Federal",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-24T18:08:58Z",
-   "link": "https://www.nexojornal.com.br/expresso/2026/12/24/stf-supremo-moraes-mendonca-banco-master-dallagnol",
-   "editoria": "politica",
-   "nota": 6,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T15:50:28Z",
-    "legenda": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), determinou a soltura de André Fidelis, ex-diretor de Benefícios do INSS, e de Tiago Abraão Ferreir",
-    "link": "https://www.instagram.com/p/DhVkFraBChN/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": "Com parecer de Damares, Congresso derruba regras de acolhimento a meninas vítimas de estupro",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-25T02:40:34Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc080U3Jra2dkejhFamlUNnpCeWlrOHB2bm1yeGlEQ0lqMU9PZUk0aEROZDhSVVFIaFlqMzg0YlZSN0RPdTBWci1DNnppZHpoU3lITUJISW05WnRkZXB5NXVHN0VpMU5qR3J1TVBpeUs2RWR2blM5VzZfbzBUM09qTWF2TWNVZHV4YnpXWkpHQXd3MjA2el9oSzJiWGZudTlDWGlVUkVfNXUwSE5EMzFCRVRVQWJEeTNaVVE?oc=5",
-   "editoria": null,
-   "nota": null,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T23:14:25Z",
-    "legenda": "O Congresso Nacional promulgou, na quarta-feira (23), o Decreto Legislativo 105/2026, que suspende integralmente uma resolução do Conselho Nacional dos Direitos",
-    "link": "https://www.instagram.com/p/DhWW2XFhhsj/"
-   },
-   "triagem": "fora: crime ou tragedia (estupr)"
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T15:41:05Z",
-    "legenda": "Os clone do Lula estão passando dos limites!",
-    "link": "https://www.instagram.com/reel/DhVi-i2Bx9C/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T20:13:33Z",
-    "legenda": "🔥💭",
-    "link": "https://www.instagram.com/p/DhWCO0ZhhUl/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": "Calor de até 40ºC e temporais com chuva de até 150mm marcam a véspera de Natal no RS",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-24T20:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOalN3cWFBeGNQU1EybTRvM3U2VWpCNzNEcFVxQ0dlMmxYODZXLXFRREFyUjBBdFFPR3BMcVF1STRyamNoY2tSSGxxU3lIczhxNjRlcTFibkdRSTFTY1dMNHdabVJja0Jidkl0cG52Ri1DLW9ycWVQa2pUWTdkR1NxOTZWNFdNNE9ObmdaNnRJMTc1bW5CUnIzX2ZGdHJidmQ4ZGhkYk9zMTFEUTNaZFN5REdsdzIzYU9pQ3c2NGln?oc=5",
-   "editoria": "gerais",
-   "nota": 2,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T18:30:06Z",
-    "legenda": "TÁ FODA 🔥 O Rio de Janeiro entrou no nível máximo de alerta de calor, o mais alto da escala da cidade, com sensação térmica acima de 44°C por pelo menos duas ho",
-    "link": "https://www.instagram.com/p/DhV2QJiBqwR/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": "Previsão do tempo em Cascavel (PR) hoje: veja como fica o clima nesta quinta-feira",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-23T22:00:15Z",
-   "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/rio-tem-previsao-de-maxima-de-42c-nesta-quinta-feira-24-veja-dicas-para-enfrentar-o-calorao.shtml",
-   "editoria": "politica",
-   "nota": 4,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T20:31:42Z",
-    "legenda": "A deputada federal Talíria Petrone (PSOL-RJ) acionou, nesta quinta-feira (24/12), o Ministério Público Federal (MPF) para cobrar a apuração da responsabilidade ",
-    "link": "https://www.instagram.com/p/DhWESUsBx0t/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T12:16:15Z",
-    "legenda": "🔥💭 2017, mas poderia ser 2026.",
-    "link": "https://www.instagram.com/p/DhVLk0Ch26A/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T17:17:52Z",
-    "legenda": "Brasileiros ❤️",
-    "link": "https://www.instagram.com/reel/DhVuE27hgUD/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": "Gonet pede que Fachin reassuma caso Master no STF ou faça novo sorteio para tirar Mendonça da relatoria",
-   "secoes": [
-    "A",
-    "B"
-   ],
-   "veiculos": 80,
-   "veiculos_3h": 8,
-   "na_pauta_desde": "2026-12-24T16:38:38Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
-   "editoria": "politica",
-   "nota": 8,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T18:27:45Z",
-    "legenda": "Caso Master: o procurador-geral da República, Paulo Gonet, pediu nesta quinta-feira (24) que o ministro Edson Fachin reassuma a relatoria do caso Banco Master n",
-    "link": "https://www.instagram.com/p/DhV2CRchFjA/"
-   },
-   "triagem": "repetido (20261224-1415-gonet-fachin-master)"
-  },
-  {
-   "manchete": "Irã denuncia ameaças militares dos EUA contra Cuba",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 7,
-   "veiculos_3h": 0,
+   "manchete": "Itamaraty repudia possibilidade de ação militar dos EUA contra Cuba",
+   "veiculos": 26,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-25T02:47:19Z",
-   "link": "https://www.telesurtv.net/cuba-guerra-psicologica-presion-mediatica-eu/",
-   "editoria": "america_latina",
-   "nota": 5,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T16:43:01Z",
-    "legenda": "O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba. Em nota divulgada na noite desta quarta-feira (23), o Ministério das Relações ",
-    "link": "https://www.instagram.com/p/DhVp-QdhRlK/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T16:05:26Z",
-    "legenda": "🔥💭",
-    "link": "https://www.instagram.com/p/DhVl1DrhPFO/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T20:44:38Z",
-    "legenda": "FOTO HISTÓRICA 📷 O Natal dos Guerreiros de Alagoas. De chapéu em forma de igreja, coberto de espelhos e miçangas, um brincante do Guerreiro posa para Marcel Gau",
-    "link": "https://www.instagram.com/p/DhWFp5chxzd/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T14:37:44Z",
-    "legenda": "FOTO HISTÓRICA 📷 Um menino yanomami sorri de olhos fechados enquanto um beija-flor paira diante do seu rosto. Aldeia Demini, Roraima, 1991. A imagem é de Rosa G",
-    "link": "https://www.instagram.com/p/DhVbqPJh5Cu/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "educacao",
-   "nota": 2,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-24T17:01:54Z",
-    "legenda": "Cecília Meireles (1901–1964) é uma das maiores vozes da poesia brasileira. Carioca, órfã de pai e mãe ainda na infância e criada pela avó, foi professora, jorna",
-    "link": "https://www.instagram.com/p/DhVsMnOB2Co/"
-   },
-   "triagem": "candidato"
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": true,
+    "risco": "",
+    "motivo": "Fato já publicado sobre o repúdio do Brasil às ameaças dos EUA contra Cuba.",
+    "soma": 4
+   }
   }
  ],
+ "obrigatorios": [],
  "descartados_mais_quentes": [
   {
    "manchete": "Gonet pede que Fachin reassuma caso Master no STF ou faça novo sorteio para tirar Mendonça da relatoria",
-   "veiculos": 80,
-   "veiculos_3h": 8,
+   "veiculos": 85,
+   "veiculos_3h": 3,
    "motivo": "repetido (20261224-1415-gonet-fachin-master)"
   },
   {
-   "manchete": "Ataques de drones ucranianos deixam dois mortos na Rússia durante início de cessar-fogo",
-   "veiculos": 45,
-   "veiculos_3h": 7,
-   "motivo": "fora: crime ou tragedia (mortos)"
-  },
-  {
-   "manchete": "Veja o que abre e o que fecha na véspera e no dia de Natal em Macapá",
-   "veiculos": 35,
-   "veiculos_3h": 3,
+   "manchete": "Lula chega ao quarto mandato com 35% de expectativa negativa, maior índice para um presidente eleito desde Collor, diz pesquisa",
+   "veiculos": 62,
+   "veiculos_3h": 4,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Alerta! Nova variante da Covid-19 chega a todas as regiões do Brasil",
-   "veiculos": 32,
+   "manchete": "Lula grava pronunciamento de fim de ano para rádio e TV",
+   "veiculos": 57,
+   "veiculos_3h": 5,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Rui Costa será ministro de Minas e Energia; Lula também confirma Camilo Santana na Casa Civil e mais oito nomes",
+   "veiculos": 52,
+   "veiculos_3h": 3,
+   "motivo": "repetido (20261223-2015-lula-dez-ministros)"
+  },
+  {
+   "manchete": "Lula anuncia mais dez ministros e chega a 18 nomes confirmados para novo governo",
+   "veiculos": 48,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Frágil trégua de Natal entra em vigor na Ucrânia e Zelensky propõe prolongar cessar-fogo até janeiro",
+   "veiculos": 46,
    "veiculos_3h": 6,
-   "motivo": "sem editoria"
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Deslizamento no Peru deixa 54 mortos e 60 desaparecidos",
-   "veiculos": 23,
-   "veiculos_3h": 2,
+   "manchete": "China ameaça com “contramedidas” se EUA avançarem com lei de chips de IA; Taiwan vê impacto limitado",
+   "veiculos": 30,
+   "veiculos_3h": 5,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Sobe para 61 o número de mortos após deslizamento associado a El Niño no Peru",
+   "veiculos": 24,
+   "veiculos_3h": 1,
    "motivo": "fora: crime ou tragedia (mortos)"
   },
   {
-   "manchete": "Michelle resgata vídeo de Bolsonaro presidente no Natal: “Não pode falar”",
-   "veiculos": 21,
-   "veiculos_3h": 2,
+   "manchete": "TRF-1 manda soltar ex-assessor do STJ denunciado por venda de decisões judiciais",
+   "veiculos": 22,
+   "veiculos_3h": 0,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Polícia pede prisão de responsável por obra em imóvel que provocou deslizamento de terra e matou 3",
-   "veiculos": 18,
-   "veiculos_3h": 2,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Menina de 12 anos vai para a praia, encontra objeto \"interessante\" e descobre que se trata de um dente de mamute de 700 mil anos",
-   "veiculos": 16,
-   "veiculos_3h": 1,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
-   "veiculos": 15,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Quem é quem no novo ministério do presidente Lula para o mandato de 2027",
+   "manchete": "Moraes reduz pena de condenado que fez live da sua cadeira no STF nos ataques de 8 de Janeiro",
    "veiculos": 14,
-   "veiculos_3h": 1,
-   "motivo": "sem editoria"
+   "veiculos_3h": 0,
+   "motivo": "repetido (20261221-1430-moraes-134-dosimetria)"
   }
  ]
 }
