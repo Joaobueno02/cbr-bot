@@ -1,0 +1,126 @@
+"""Conferência da apuração e formato das entregas. Sem rede, sem fila real."""
+import copy
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "bot"))
+import passe  # noqa: E402
+from conferir_apuracao import aspas, conferir, numeros  # noqa: E402
+
+POST = {
+    "formato": "unico", "editoria": "economia", "chapeu": "No bolso", "foto_url": "https://x.test/f.jpg", "alt": "feira",
+    "titulo": "Cesta básica de SP leva *R$ 1.018* do novo mínimo de R$ 1.743",
+    "subtitulo": "Decreto sobe o piso em 7,5%",
+    "legenda": "O mínimo de R$ 1.743 vale a partir de 1º de janeiro, alta de 7,53%.\n\n"
+               "Pra nós, o aumento é conquista e tem que continuar.\n\n"
+               "Segundo O Povo, a cesta de Fortaleza custa R$ 879,88. \"A comida subiu mais que o salário\", disse Maria Silva.\n\n"
+               "Manda pra quem faz a feira.\n\nFontes: Dieese, O Povo (dez/2026).",
+    "hashtags": ["#a", "#b", "#c", "#d", "#ComunaBrasileira"],
+    "fontes": [{"veiculo": "Dieese", "url": "https://dieese.test/1"}, {"veiculo": "O Povo", "url": "https://opovo.test/2"}],
+    "apuracao": {
+        "versoes": [{"veiculo": "Dieese", "url": "https://dieese.test/1", "resumo": "cesta de SP a R$ 1.018,49"},
+                    {"veiculo": "O Povo", "url": "https://opovo.test/2",
+                     "resumo": "Fortaleza R$ 879,88; Maria Silva: a comida subiu mais que o salário"}],
+        "em_comum": ["mínimo de R$ 1.743, alta de 7,53%", "cesta de SP: R$ 1.018,49"],
+        "divergencias": [], "so_numa_versao": ["Fortaleza R$ 879,88"], "fonte_primaria": None},
+}
+
+
+class Conferencia(unittest.TestCase):
+    def setUp(self):
+        self.p = copy.deepcopy(POST)
+
+    def graves(self):
+        return " | ".join(conferir(self.p)["graves"])
+
+    def avisos(self):
+        return " | ".join(conferir(self.p)["avisos"])
+
+    def test_post_certo_passa_limpo(self):
+        self.assertEqual(conferir(self.p), {"graves": [], "avisos": []})
+
+    def test_numero_inventado_no_titulo_e_grave(self):
+        self.p["titulo"] = "Cesta básica de SP leva *R$ 1.108* do mínimo"
+        self.assertIn("R$ 1.108", self.graves())
+
+    def test_porcentagem_inventada_na_legenda_e_grave(self):
+        self.p["legenda"] = self.p["legenda"].replace("7,53%", "9,53%")
+        self.assertIn("9,53%", self.graves())
+
+    def test_arredondar_pode_trocar_a_ordem_de_grandeza_nao(self):
+        self.p["apuracao"]["em_comum"].append("fraude de R$ 708,4 milhões")
+        self.p["titulo"] = "Fraude de *R$ 708 milhões* no INSS"
+        self.assertEqual(self.graves(), "")
+        self.p["titulo"] = "Fraude de *R$ 708 bilhões* no INSS"
+        self.assertIn("708 bilhões", self.graves())
+
+    def test_dado_de_uma_versao_so_no_titulo_avisa(self):
+        self.p["titulo"] = "Cesta de Fortaleza chega a *R$ 879,88*"
+        self.assertIn("em_comum", self.avisos())
+
+    def test_uma_versao_so_sem_segundo_quem_avisa(self):
+        self.p["legenda"] = self.p["legenda"].replace("Segundo O Povo, a", "A").replace(", disse Maria Silva", "")
+        self.assertIn("segundo quem", self.avisos())
+
+    def test_aspa_que_ninguem_registrou_avisa(self):
+        self.p["legenda"] = self.p["legenda"].replace("A comida subiu mais que o salário", "Ninguém aguenta mais pagar isso")
+        self.assertIn("não está registrada", self.avisos())
+
+    def test_crime_como_fato_no_titulo_e_grave_e_com_fase_passa(self):
+        self.p["titulo"] = "Deputado desviou *R$ 1.743* da merenda"
+        self.assertIn("afirma crime", self.graves())
+        self.p["titulo"] = "PF apura se deputado desviou *R$ 1.743* da merenda"
+        self.assertNotIn("afirma crime", self.graves())
+
+    def test_uma_fonte_so_sem_primaria_e_grave(self):
+        self.p["apuracao"]["versoes"].pop()
+        self.assertIn("menos de 2 versões", self.graves())
+
+    def test_posicionamento_tarde_avisa(self):
+        self.p["legenda"] = "Um.\nDois.\nTrês.\nPra nós, é conquista.\nFontes: Dieese, O Povo."
+        self.assertIn("4º parágrafo", self.avisos())
+
+    def test_escala_dia_e_lei_nao_sao_dado(self):
+        nomes = [n[3] for n in numeros("fim da 6x1 no dia 16, Emenda Constitucional 143, ligue 180, 13º salário") if not n[5]]
+        self.assertEqual(nomes, [])
+
+    def test_aspas_retas_nao_pegam_o_texto_do_meio(self):
+        self.assertEqual(aspas('Ele falou em "paz" e depois saiu da sala com pressa dizendo "não volto aqui nunca mais".'),
+                         ["não volto aqui nunca mais"])
+
+    def test_post_vazio_nao_quebra(self):
+        self.assertTrue(conferir({})["graves"])
+
+
+class Passe(unittest.TestCase):
+    def test_aprovado_entre_aspas_nao_vale(self):
+        self.assertTrue(passe.revisao({"aprovado": "false", "problemas": [], "correcoes": [], "nao_conferido": []}))
+        self.assertTrue(passe.revisao({"aprovado": "true", "problemas": [], "correcoes": [], "nao_conferido": []}))
+
+    def test_revisao_certa_e_reprovacao_sem_motivo(self):
+        ok = {"aprovado": True, "problemas": [], "correcoes": [], "nao_conferido": []}
+        self.assertEqual(passe.revisao(ok), [])
+        self.assertTrue(passe.revisao({**ok, "aprovado": False}))
+
+    def test_json_dentro_de_texto_e_lido_e_texto_solto_nao(self):
+        self.assertEqual(passe.ler('Segue:\n```json\n{"aprovado": true}\n```'), {"aprovado": True})
+        with self.assertRaises(ValueError):
+            passe.ler("Aprovado, pode publicar!")
+
+    def test_porteiro(self):
+        d = {"manchete": "Governo publica novo salário mínimo", "destino": "apurar", "motivo": "afeta milhões", "sensivel": False}
+        self.assertEqual(passe.porteiro({"decisoes": [d]}), [])
+        self.assertEqual(passe.porteiro({"decisoes": []}), [])
+        self.assertTrue(passe.porteiro({"decisoes": [d, d, d]}))
+        self.assertTrue(passe.porteiro({"decisoes": [{**d, "destino": "adiar"}]}))
+        self.assertTrue(passe.porteiro({"decisoes": [{**d, "sensivel": "não"}]}))
+
+    def test_post(self):
+        self.assertEqual(passe.post(POST), [])
+        self.assertTrue(passe.post({**POST, "hashtags": ["#a"]}))
+        self.assertTrue(passe.post({**POST, "revisao": {"aprovado": "false"}}))
+
+
+if __name__ == "__main__":
+    unittest.main()
