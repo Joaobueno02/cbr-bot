@@ -23,27 +23,39 @@ permissions:
 jobs:
   manutencao:
     runs-on: ubuntu-latest
+    # Segredos ficam no ambiente "producao". Em Settings > Environments, só a main pode usar.
+    environment:
+      name: producao
+      deployment: false
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Qual tarefa
         id: t
+        env:
+          HORARIO: ${{ github.event.schedule }}
+          PEDIDO: ${{ github.event.inputs.tarefa }}
         run: |
-          case "${{ github.event.schedule }}" in
+          case "$HORARIO" in
             "40 9 * * *")  echo "tarefa=saude" >> "$GITHUB_OUTPUT" ;;
             "40 10 * * 1") echo "tarefa=relatorio" >> "$GITHUB_OUTPUT" ;;
             "15 6 1 * *")  echo "tarefa=historico" >> "$GITHUB_OUTPUT" ;;
             "45 1 * * *")  echo "tarefa=benchmark" >> "$GITHUB_OUTPUT" ;;
-            *)             echo "tarefa=${{ github.event.inputs.tarefa }}" >> "$GITHUB_OUTPUT" ;;
+            *)
+              # só aceita uma tarefa conhecida: o texto do pedido não vira comando nem saída livre
+              case "$PEDIDO" in
+                saude|relatorio|historico|benchmark|movimentos|collabs|musicas) echo "tarefa=$PEDIDO" >> "$GITHUB_OUTPUT" ;;
+                *) echo "tarefa desconhecida"; exit 1 ;;
+              esac ;;
           esac
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
 
       - name: Dependências
-        run: pip install requests pillow
+        run: pip install -r requirements-leve.txt
 
       - name: Saúde e limpeza
         if: steps.t.outputs.tarefa == 'saude'
@@ -99,20 +111,19 @@ jobs:
           [ -z "$(git diff --cached --name-only)" ] && { echo "nada mudou"; exit 0; }
           [ -n "$arquivos" ] && python bot/checar_vazamento.py $arquivos
           git commit -m "bot: manutenção $(date -u +%FT%TZ)"
-          for i in 1 2 3; do
-            git pull --rebase origin main && git push && exit 0
-            sleep 5
-          done
-          exit 1
+          bash bot/empurrar.sh
 
       - name: Compactar histórico (um commit só com o estado atual)
         if: steps.t.outputs.tarefa == 'historico'
         run: |
           git config user.name "cbr-bot"
           git config user.email "cbr-bot@users.noreply.github.com"
-          git fetch --depth 1 origin main
-          git reset --hard origin/main
-          git checkout --orphan compacto
-          git add -A
-          git commit -m "Histórico compactado em $(date -u +%F) (estado atual preservado)"
-          git push --force origin compacto:main
+          # só troca a main se ela continuar igual à que foi compactada; se chegou commit, refaz
+          for i in 1 2 3 4 5; do
+            git fetch --depth 1 origin main
+            base=$(git rev-parse FETCH_HEAD)
+            novo=$(git commit-tree "$base^{tree}" -m "Histórico compactado em $(date -u +%F) (estado atual preservado)")
+            git push --force-with-lease="main:$base" origin "$novo:refs/heads/main" && exit 0
+            sleep 10
+          done
+          exit 1
