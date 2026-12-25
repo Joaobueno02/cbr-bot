@@ -27,4 +27,12 @@ Serve como fonte oficial de número e de voto. Antes de usar:
 - `total_confere: false` quer dizer que a contagem não bate com a da Câmara: não use o número.
 - Quem está em "outros" não votou contra. Não escreva que faltou ou fugiu sem fonte.
 - Use o partido do arquivo, que é o do dia do voto.
-- Lista de nomes de quem votou contra uma pauta é post sensível: precisa do `revisor-sensivel-cbr` e do ok do João na primeira vez.
+- Lista com nome de quem votou contra uma pauta é post sensível: passe pelo `revisor-sensivel-cbr`.
+
+## Números de bolso
+
+`radar/dados.json` traz direto da fonte o salário mínimo necessário (DIEESE), o desemprego (IBGE), a Selic e a inflação (Banco Central), com o número anterior, e a agenda do IBGE dos próximos 15 dias. Quando sai número novo, o `rodada_curta.py` mostra "número novo".
+
+- É pauta nossa: arte com o número e o que ele muda no bolso, sem copiar gráfico de ninguém.
+- Abra a página do órgão ou uma notícia que cite o número antes de publicar, e use como `fonte_primaria`. Se os dois não baterem, não publique.
+- DIEESE não é órgão oficial: atribua ("segundo o DIEESE") e busque mais uma versão.

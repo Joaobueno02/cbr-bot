@@ -72,6 +72,15 @@ def iso(dt: datetime) -> str:
     return dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def em_portugues(valor, unidade: str) -> str:
+    """8556.34 e "R$" -> "R$ 8.556,34"; 5.1 e "%" -> "5,1%"."""
+    if valor is None:
+        return "sem registro"
+    if unidade == "R$":
+        return "R$ " + f"{valor:,.2f}".translate(str.maketrans(",.", ".,"))
+    return f"{valor:g}".replace(".", ",") + unidade
+
+
 def ler(caminho: Path):
     try:
         return json.loads(caminho.read_text(encoding="utf-8"))
@@ -124,6 +133,12 @@ def main() -> None:
     for e in itens or []:
         if e.get("status") == "aguardando" and (e.get("quando") or "9999") <= iso(agora):
             motivos.append(f"acompanhamento vencido: {str(e.get('evento'))[:90]}")
+
+    # 3b. número novo do DIEESE, do IBGE ou do Banco Central (bot/dados_bolso.py)
+    for n in ((ler(RAIZ / "radar/dados.json") or {}).get("numeros") or {}).values():
+        if (n.get("novo_desde") or "") >= corte:
+            motivos.append(f"número novo: {n['nome']}, {em_portugues(n['valor'], n['unidade'])}, {n['periodo']} ({n['fonte']}); "
+                           f"antes {em_portugues(n.get('anterior'), n['unidade'])}")
 
     # 4. triagem
     t = ler(RAIZ / "radar/triagem.json")
