@@ -1,10 +1,7 @@
 name: Teste de conexão (só leitura)
 
 on:
-  workflow_dispatch:
-  push:
-    paths:
-      - ".github/workflows/teste-conexao.yml"
+  workflow_dispatch:   # só à mão: com gatilho de push, qualquer branch rodava isto com o token
 
 permissions:
   contents: write
@@ -12,8 +9,12 @@ permissions:
 jobs:
   teste:
     runs-on: ubuntu-latest
+    # Segredos ficam no ambiente "producao". Em Settings > Environments, só a main pode usar.
+    environment:
+      name: producao
+      deployment: false
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Ler dados da conta (token só no cabeçalho, só campos escolhidos)
         env:

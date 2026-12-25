@@ -20,19 +20,24 @@ permissions:
 jobs:
   alertas:
     runs-on: ubuntu-latest
+    # Segredos ficam no ambiente "producao". Em Settings > Environments, só a main pode usar.
+    environment:
+      name: producao
+      deployment: false
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
-      - run: pip install requests
+      - run: pip install -r requirements-leve.txt
       - name: Conferir e avisar
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TESTE: ${{ github.event.inputs.teste }}
         run: |
-          if [ "${{ github.event.inputs.teste }}" = "true" ]; then python bot/alertas.py --teste; else python bot/alertas.py; fi
+          if [ "$TESTE" = "true" ]; then python bot/alertas.py --teste; else python bot/alertas.py; fi
       - name: Medir posts com 24 h e 72 h de vida
         if: github.event.inputs.teste != 'true'
         env:
@@ -50,8 +55,4 @@ jobs:
           python bot/checar_vazamento.py $(git diff --cached --name-only)
           if [ -n "$NTFY_TOPIC" ] && grep -rqF "$NTFY_TOPIC" registro radar/; then echo "tópico vazaria"; exit 1; fi
           git commit -m "alertas $(date -u +%FT%TZ)"
-          for i in 1 2 3; do
-            git pull --rebase origin main && git push && exit 0
-            sleep 5
-          done
-          exit 1
+          bash bot/empurrar.sh

@@ -19,9 +19,13 @@ permissions:
 jobs:
   pipeline:
     runs-on: ubuntu-latest
+    # Segredos ficam no ambiente "producao". Em Settings > Environments, só a main pode usar.
+    environment:
+      name: producao
+      deployment: false
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Ver o que há na fila
         id: fila
@@ -35,7 +39,7 @@ jobs:
           echo "algo=$(( r + p + s ))" >> "$GITHUB_OUTPUT"
           echo "renderizar: $r · publicar: $p · sondar: $s"
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         if: steps.fila.outputs.algo != '0'
         with:
           python-version: "3.12"
@@ -51,12 +55,12 @@ jobs:
 
       - name: Cache do Chromium e do modelo de recorte
         if: steps.fila.outputs.renderizar != '0'
-        uses: actions/cache@v4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         with:
           path: |
             ~/.cache/ms-playwright
             ~/.u2net
-          key: render-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+          key: render-${{ runner.os }}-${{ hashFiles('requirements*.txt') }}
 
       - name: Instalar Chromium e ffmpeg
         if: steps.fila.outputs.renderizar != '0'
@@ -66,7 +70,9 @@ jobs:
 
       - name: Renderizar artes
         if: steps.fila.outputs.renderizar != '0'
-        run: python bot/render.py
+        run: |
+          python bot/limpar_posicao.py
+          python bot/render.py
 
       - name: Conferir design (medidas para o revisor de design)
         if: steps.fila.outputs.renderizar != '0'
@@ -87,6 +93,7 @@ jobs:
         if: steps.fila.outputs.algo != '0'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          PUBLICAR: ${{ steps.fila.outputs.publicar }}
         run: |
           git config user.name "cbr-bot"
           git config user.email "cbr-bot@users.noreply.github.com"
@@ -100,7 +107,7 @@ jobs:
               git push && exit 0
             elif git status | grep -q "rebase in progress"; then
               git rebase --abort
-              if [ "${{ steps.fila.outputs.publicar }}" = "0" ]; then
+              if [ "$PUBLICAR" = "0" ]; then
                 # o post.json mudou durante o render (correção empurrada pela rodada): o push novo
                 # já disparou outro run, que refaz o render; este resultado pode ser descartado
                 echo "post mudou durante o render; o próximo run refaz"

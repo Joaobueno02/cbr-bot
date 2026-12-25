@@ -1,0 +1,13 @@
+# Uma vez por mês, no máximo um PR para as ações e um para as bibliotecas.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: {interval: monthly}
+    groups: {acoes: {patterns: ["*"]}}
+    cooldown: {default-days: 7}
+  - package-ecosystem: pip
+    directory: /
+    schedule: {interval: monthly}
+    groups: {bibliotecas: {patterns: ["*"]}}
+    cooldown: {default-days: 7}
