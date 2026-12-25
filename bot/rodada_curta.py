@@ -199,6 +199,8 @@ def main() -> None:
         print(o)
     if not motivos:
         print("Triagem sem candidatos novos e sem pendências: encerre a rodada sem ler o manual nem buscar na web.")
+        from pedir_radar import pedir
+        pedir()
 
 
 if __name__ == "__main__":
