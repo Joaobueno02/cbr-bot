@@ -1,0 +1,13 @@
+name: Sonda de rede (temporária)
+on:
+  push:
+    branches: [claude/sonda-rede]
+permissions:
+  contents: read
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd tmp-sonda && bash sonda.sh

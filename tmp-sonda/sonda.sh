@@ -1,0 +1,1 @@
+while read -r u; do ( c=$(curl -sSgL -m 25 -r 0-200000 -A "Mozilla/5.0 (compatible; cbr-bot)" -o /tmp/o$(echo "$u"|md5sum|cut -c1-8) -w '%{http_code} %{size_download} %{content_type}' "$u" 2>&1 | tr '\n' ' '); echo "$c | $u" ) & done < urls.txt; wait
