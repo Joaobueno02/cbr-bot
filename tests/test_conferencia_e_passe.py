@@ -1,14 +1,18 @@
 """Conferência da apuração e formato das entregas. Sem rede, sem fila real."""
 import copy
+import json
 import sys
+import tempfile
 import unittest
 from collections import Counter
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "bot"))
 import experimento  # noqa: E402
 import passe  # noqa: E402
+import reabrir  # noqa: E402
 from conferir_apuracao import aspas, conferir, numeros  # noqa: E402
 
 POST = {
@@ -92,6 +96,19 @@ class Conferencia(unittest.TestCase):
         self.assertEqual(aspas('Ele falou em "paz" e depois saiu da sala com pressa dizendo "não volto aqui nunca mais".'),
                          ["não volto aqui nunca mais"])
 
+    def test_fonte_primaria_nao_libera_dado_de_outra_versao(self):
+        self.p["apuracao"]["fonte_primaria"] = "https://dieese.test/1"
+        self.p["titulo"] = "Cesta de Fortaleza chega a *R$ 879,88*"
+        self.assertIn("em_comum", self.avisos())
+        self.p["apuracao"]["fonte_primaria"] = "https://opovo.test/2"
+        self.assertNotIn("titulo", self.avisos())
+
+    def test_slide_do_carrossel_tambem_e_conferido(self):
+        self.p["slides"] = [{"titulo": "Cesta a *R$ 1.018*"}, {"titulo": "O aumento", "texto": 'Foi "uma vergonha para todo o país", disse ele.'},
+                            {"titulo": "Subiu *99,9%*"}]
+        self.assertIn("99,9%", self.graves())
+        self.assertIn("uma vergonha", self.avisos())
+
     def test_post_vazio_nao_quebra(self):
         self.assertTrue(conferir({})["graves"])
 
@@ -119,11 +136,42 @@ class Passe(unittest.TestCase):
         self.assertTrue(passe.porteiro({"decisoes": [{**d, "destino": "adiar"}]}))
         self.assertTrue(passe.porteiro({"decisoes": [{**d, "sensivel": "não"}]}))
 
+    def test_porteiro_precisa_responder_todos_os_itens(self):
+        with tempfile.TemporaryDirectory() as t:
+            f = Path(t) / "p.json"
+            f.write_text(json.dumps({"decisoes": [{"manchete": "Governo publica novo mínimo", "destino": "descartar",
+                                                   "motivo": "já saiu hoje", "sensivel": False}]}), encoding="utf-8")
+            self.assertEqual(passe.main(["porteiro", str(f), "1"]), 0)
+            self.assertEqual(passe.main(["porteiro", str(f), "19"]), 1)
+
+    def test_capa_de_carrossel_sem_foto(self):
+        c = {**POST, "formato": "carrossel", "slides": [{"titulo": "Capa", "foto_url": "https://x.test/f.jpg", "alt": "x"}] + [{"titulo": "a"}] * 3}
+        self.assertEqual(passe.post(c), [])
+        c["slides"] = [{"titulo": "Capa"}] * 4
+        self.assertTrue(passe.post(c))
+
     def test_post(self):
         self.assertEqual(passe.post(POST), [])
         self.assertTrue(passe.post({**POST, "hashtags": ["#a"]}))
         self.assertTrue(passe.post({**POST, "revisao": {"aprovado": "false"}}))
         self.assertTrue(passe.post({**POST, "tipo_conteudo": "fofoca"}))
+
+
+class Reabrir(unittest.TestCase):
+    def test_so_o_que_caiu_por_arte_ou_acesso_e_ainda_nao_voltou(self):
+        casos = {"20261220-0900-arte": {"motivo": "arte: marca ilegível"},
+                 "20261220-0901-acesso": {"motivo_descarte": "as fontes não abriram", "revisao": {"aprovado": False}},
+                 "20261220-0902-texto": {"motivo": "revisor reprovou o texto na 2ª passada"},
+                 "20261220-0903-arte-e-texto": {"motivo": "limite de renders", "revisao": {"aprovado": False}},
+                 "20261220-0904-voltou": {"motivo": "arte"}, "20261220-1000-voltou": {"status": "publicado"},
+                 "20261218-0900-velho": {"motivo": "arte"}}
+        with tempfile.TemporaryDirectory() as t:
+            for i, p in casos.items():
+                f = Path(t) / "fila" / i / "post.json"
+                f.parent.mkdir(parents=True)
+                f.write_text(json.dumps({"status": "descartado", **p}), encoding="utf-8")
+            r = reabrir.candidatos(Path(t), datetime(2026, 12, 20, 18, tzinfo=timezone.utc))
+        self.assertEqual([(i, k) for i, k, _ in r], [("20261220-0900-arte", "arte"), ("20261220-0901-acesso", "acesso")])
 
 
 class Experimento(unittest.TestCase):

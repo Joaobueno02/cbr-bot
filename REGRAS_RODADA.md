@@ -15,7 +15,7 @@ Grave a versão aberta em `apuracao` e o link em `fonte_primaria`. Atribua na le
 - Pode abrir qualquer portal de `bot/fontes.json` e os sites oficiais acima, sem pedir licença ao João.
 - Só abra link que apareceu na sessão: saída do WebSearch, `radar/pre_apuracao.json`, `radar/atual.json` ou `bot/cruzar.py`. Nunca monte, adivinhe ou edite um endereço.
 - O link que o WebSearch devolve costuma abrir mais que o do radar. Procure por ele primeiro.
-- Bloqueou, pediu aprovação ou falhou: não insista, troque de veículo e anote o domínio. `news.google.com` não abre.
+- Bloqueou, pediu aprovação ou falhou: não insista, troque de veículo e anote o domínio. `news.google.com` não abre, e é o que mais aparece no radar: use a manchete dele para buscar o link direto.
 
 ## Descarte cedo (27/10/2026)
 
@@ -23,7 +23,7 @@ Decida se a pauta sai antes de escrever o `post.json` e antes de qualquer render
 
 ## Foto (27/10/2026)
 
-Escolha pela `avaliacao` do `fotos.json` antes do primeiro render: fora a candidata com aviso de ampliação, e confira as prévias `candidatas/NN-feed.jpg` e `NN-story.jpg`.
+Para medir candidatas, grave `fila/<id>/sondar.json` com `{"status": "sondar", "urls": [...]}` e faça push: o robô baixa, mede e devolve `fotos.json`. Escolha pela `avaliacao` do `fotos.json` antes do primeiro render: fora a candidata com aviso de ampliação, e confira as prévias `candidatas/NN-feed.jpg` e `NN-story.jpg`.
 
 ## Texto feito para ser enviado (29/10/2026)
 

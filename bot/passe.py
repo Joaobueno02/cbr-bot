@@ -3,7 +3,8 @@
 Quem recebe só trabalha com entrega válida. Entrega ilegível ou incompleta conta como NÃO APROVADA:
 na dúvida o post não sai. (Ex.: "aprovado": "false", entre aspas, passaria por verdadeiro no publicador.)
 
-Uso: python bot/passe.py porteiro saida.json      python bot/passe.py revisao saida.json
+Uso: python bot/passe.py porteiro saida.json [quantos itens o script listou]
+         python bot/passe.py revisao saida.json
      python bot/passe.py post fila/<id>/post.json
 Sai com 0 se a entrega vale e com 1 se não vale. Só biblioteca padrão.
 """
@@ -90,6 +91,8 @@ def post(d: dict) -> list[str]:
     if d.get("formato") == "carrossel":
         if not isinstance(d.get("slides"), list) or not 4 <= len(d["slides"]) <= 8:
             erros.append("carrossel precisa de 4 a 8 slides")
+        elif not all(str(d["slides"][0].get(c) or "").strip() for c in ("titulo", "foto_url", "alt")):
+            erros.append("a capa do carrossel precisa de titulo, foto_url e alt")
     else:
         if not d.get("arte_manual"):  # arte feita pelo João não tem foto nem texto para o gerador
             for campo, minimo in (("titulo", 15), ("chapeu", 1), ("foto_url", 1), ("alt", 1)):
@@ -121,11 +124,14 @@ TIPOS = {"porteiro": porteiro, "revisao": revisao, "post": post}
 
 
 def main(argv: list[str]) -> int:
-    if len(argv) != 2 or argv[0] not in TIPOS:
+    if len(argv) not in (2, 3) or argv[0] not in TIPOS or (len(argv) == 3 and not argv[2].isdigit()):
         print(__doc__)
         return 1
     try:
-        erros = TIPOS[argv[0]](ler(Path(argv[1]).read_text(encoding="utf-8")))
+        d = ler(Path(argv[1]).read_text(encoding="utf-8"))
+        erros = TIPOS[argv[0]](d)
+        if argv[0] == "porteiro" and not erros and len(argv) == 3 and len(d["decisoes"]) < int(argv[2]):
+            erros = [f"{len(d['decisoes'])} decisões para {argv[2]} itens listados: todo item precisa de destino"]
     except (OSError, ValueError) as e:
         erros = [f"ilegível: {e}"]
     for e in erros:

@@ -147,7 +147,11 @@ def conferir(post: dict) -> dict:
 
     tudo = _junta(ap)
     comum = _junta([ap.get("em_comum"), ap.get("conta_nossa"), ap.get("divergencias")])
-    primaria = bool(ap.get("fonte_primaria"))
+    # o que está na fonte primária vale como confirmado; ter uma fonte primária não confirma o resto
+    url_p = str(ap.get("fonte_primaria") or "").rstrip("/")
+    da_primaria = [v for v in versoes if url_p and str(v.get("url", "")).rstrip("/") == url_p]
+    comum += " . " + _junta(da_primaria)
+    primaria = bool(url_p) and not da_primaria and len(versoes) < 2
     b_tudo, b_comum = numeros(tudo), numeros(comum)
     x_tudo, x_comum = extenso(tudo), extenso(comum)
     tx = textos(post)
@@ -170,7 +174,7 @@ def conferir(post: dict) -> dict:
         for n in filter(relevante, numeros(tx.get(campo, ""))):
             if not tem(n, b_tudo, x_tudo):
                 graves.append(f"{campo}: o número '{n[3]}' não aparece em lugar nenhum da apuração")
-            elif campo != "slides" and not primaria and not tem(n, b_comum, x_comum):
+            elif not primaria and not tem(n, b_comum, x_comum):
                 avisos.append(f"{campo}: '{n[3]}' não está em em_comum; título e subtítulo só usam o que as versões confirmam")
     for par in [p for p in corpo.split("\n") if p.strip()]:
         for n in filter(relevante, numeros(par)):
@@ -183,7 +187,7 @@ def conferir(post: dict) -> dict:
                               f"({par.strip()[:60]}...)")
 
     # 2. aspas
-    for campo in ("titulo", "subtitulo", "legenda"):
+    for campo in ("titulo", "subtitulo", "slides", "legenda"):
         for a in aspas(corpo if campo == "legenda" else tx.get(campo, "")):
             if not _aspa_na_base(a, tudo):
                 avisos.append(f"{campo}: a aspa \"{a[:70]}\" não está registrada na apuração; confira a fala na fonte e "
