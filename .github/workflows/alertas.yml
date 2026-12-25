@@ -33,6 +33,11 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
           if [ "${{ github.event.inputs.teste }}" = "true" ]; then python bot/alertas.py --teste; else python bot/alertas.py; fi
+      - name: Medir posts com 24 h e 72 h de vida
+        if: github.event.inputs.teste != 'true'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python bot/medir_idade.py || echo "medida por idade falhou; os alertas seguem"
       - name: Trava anti-vazamento e commit
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
