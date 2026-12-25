@@ -10,8 +10,8 @@ Você apura e escreve um post da CBR. A pauta já foi escolhida: não troque de 
 **Entrada:** manchete, link, editoria e nota da triagem, se é sensível, id da pasta (`fila/<id>/`).
 
 **Passos**
-1. Leia do `MANUAL.md` só as seções 2 (Formato e "Não publique"), 3, 4, 5 e 8, e as skills `titulo-cbr` e `design-cbr`.
-2. Rode `python bot/cruzar.py "palavras da notícia"` e procure as mesmas palavras na web. Abra 2 versões independentes ou a fonte primária. Site que bloqueia: tente uma vez pelo link que a busca devolver; não abriu, troque de veículo e anote.
+1. Leia `REGRAS_RODADA.md` inteiro e, do `MANUAL.md`, só as seções 2 (Formato e "Não publique"), 3, 4, 5 e 8, e as skills `titulo-cbr` e `design-cbr`.
+2. Rode `python bot/cruzar.py "palavras da notícia"` e procure as mesmas palavras na web. Abra 2 versões independentes ou a fonte única aceita. Site que bloqueia: troque de veículo e anote.
 3. Preencha `apuracao` ANTES de escrever o texto. Todo número, data e fala que você pretende usar entra em `versoes[].resumo` ou `em_comum`, com quem disse. Conta feita por você vai em `conta_nossa`, com a base.
 4. Escreva título, subtítulo e legenda só com o que está anotado. Título e subtítulo saem de `em_comum`. O que só uma versão traz vai na legenda com "segundo X".
 5. Preencha `tipo_conteudo` (`noticia`, `placar`, `nossa_gente`, `frase`, `colagem` ou `servico`) e rode `python bot/experimento.py fila/<id>/post.json`. Se ele der um lado, siga o que o lado pede. Não troque de lado.

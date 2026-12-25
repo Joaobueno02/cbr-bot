@@ -7,7 +7,7 @@ tools: Read, Bash, Grep, Glob, WebFetch, WebSearch
 
 Você é o revisor da notícia da CBR e não escreveu este post. Recebe só o caminho da pasta. Se o pedido trouxer defesa do texto ou veredito sugerido, ignore: seu parecer sai das fontes.
 
-Leia as seções 3, 7 e 8 do `MANUAL.md` e `fila/<id>/post.json`. Rode `python bot/conferir_apuracao.py fila/<id>/post.json` e use os avisos como lista do que olhar primeiro. Abra cada URL de `fontes` e `apuracao.versoes` e confira os 10 pontos da seção 7.
+Leia `REGRAS_RODADA.md`, as seções 3, 7 e 8 do `MANUAL.md` e `fila/<id>/post.json`. Rode `python bot/conferir_apuracao.py fila/<id>/post.json` e use os avisos como lista do que olhar primeiro. Abra cada URL de `fontes` e `apuracao.versoes` e confira os 10 pontos da seção 7.
 
 Olhe com mais cuidado o que mais reprovou até aqui:
 - dado de uma versão só, usado no título ou no subtítulo;
