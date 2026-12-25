@@ -1,0 +1,176 @@
+"""Busca de foto com licença clara em órgão oficial (escolha do João, 25/12/2026).
+
+Como a rodada usa: em fila/<id>/sondar.json, junto ou no lugar de "urls":
+    {"status": "sondar", "oficial": "Davi Alcolumbre", "urls": []}
+O bot/sondar.py chama buscar(), mede cada foto e devolve no fotos.json, com "credito", "licenca" e "legenda".
+
+Fontes: Flickr do Senado, do STF e do TSE (as 20 mais novas de cada, mais as marcadas com o nome) e o Banco de Imagens da
+Câmara (as mais novas). É foto recente: para assunto antigo, use o Wikimedia Commons.
+O Palácio do Planalto fica de fora: a licença proíbe obra derivada, e a arte corta a foto e põe texto em cima.
+A licença é lida na página da própria foto. Sem licença livre, a foto não entra.
+"""
+from __future__ import annotations
+
+import contextlib
+import html
+import json
+import re
+import unicodedata
+from html.parser import HTMLParser
+
+FLICKR = {  # nome no crédito -> conta no Flickr
+    "Agência Senado": "49143546@N06",
+    "STF": "192203401@N04",
+    "TSE": "144801833@N06",
+}
+FEED = "https://www.flickr.com/services/feeds/photos_public.gne?id={conta}&format=json&nojsoncallback=1"
+CAMARA = "https://www.camara.leg.br/banco-imagens"
+MAX_POR_FONTE = 4
+VAZIAS = {"de", "da", "do", "das", "dos", "e", "a", "o", "em", "no", "na", "com", "para"}
+LIVRES = (  # o que aparece no link de licença da página -> como citar
+    (r"creativecommons\.org/licenses/(by(?:-sa)?)/([\d.]+)", None),
+    (r"creativecommons\.org/publicdomain/zero", "CC0"),
+    (r"creativecommons\.org/publicdomain/mark", "domínio público"),
+    (r"usa\.gov/copyright|flickr\.com/commons/usage", "domínio público"),
+)
+
+
+def normal(t: str) -> str:
+    t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", t).split())
+
+
+def combina(busca: str, texto: str) -> bool:
+    """Todas as palavras da busca aparecem no texto (sem acento, palavra inteira)."""
+    palavras = [p for p in normal(busca).split() if p not in VAZIAS]
+    achadas = set(normal(texto).split())
+    return bool(palavras) and all(p in achadas for p in palavras)
+
+
+def licenca(pagina: str) -> str | None:
+    """Licença livre citada na página da foto; None quando não há ou quando proíbe derivada ou uso comercial."""
+    achadas = set()
+    for m in re.finditer(r"https?:[\\/]+(?:www\.)?creativecommons\.org[\\/]+licenses[\\/]+([a-z-]+)[\\/]+([\d.]+)", pagina):
+        if m[1] not in ("by", "by-sa"):
+            return None
+        achadas.add(f"CC {m[1].upper()} {m[2]}")
+    if achadas:
+        return sorted(achadas)[0]
+    for padrao, nome in LIVRES[1:]:
+        if re.search(padrao, pagina.replace("\\/", "/")):
+            return nome
+    return None
+
+
+def tamanhos_flickr(pagina: str, foto_id: str) -> list[str]:
+    """Endereços da mesma foto na página, do maior para o menor. Cada tamanho tem um código próprio: não dá para adivinhar."""
+    ordem = "okh"  # original, 2048 e 1600; o "b" (1024) é o último recurso
+    urls = {}
+    for m in re.finditer(rf"live\.staticflickr\.com/(\d+)/{re.escape(foto_id)}_([0-9a-f]+)_([a-z0-9]+)\.(jpg|png)",
+                         pagina.replace("\\/", "/")):
+        urls.setdefault(m[3], f"https://live.staticflickr.com/{m[1]}/{foto_id}_{m[2]}_{m[3]}.{m[4]}")
+    grandes = [urls[t] for t in ("6k", "5k", "4k", "3k", *ordem) if t in urls]
+    return grandes or [urls[t] for t in ("b",) if t in urls]
+
+
+def credito_flickr(descricao: str, orgao: str) -> str:
+    texto = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(descricao or "")))
+    m = re.search(r"(?:Foto|Fotografia|Crédito)s?\s*:\s*([^/\n:.;]{3,60})\s*/", texto)
+    autor = " ".join(m[1].split()) if m else ""
+    return f"Foto: {autor}/{orgao}" if autor else f"Foto: {orgao}"
+
+
+def do_flickr(busca: str, orgao: str, conta: str, pegar) -> list[dict]:
+    base = FEED.format(conta=conta)
+    junto = normal(busca).replace(" ", "")
+    saida, vistos = [], set()
+    for url, filtrar in ((base, True), (f"{base}&tags={junto}", False)):
+        r = pegar(url)
+        for item in json.loads(r.text).get("items", []):
+            texto = " ".join((item.get("title", ""), re.sub(r"<[^>]+>", " ", html.unescape(item.get("description", ""))),
+                              item.get("tags", "")))
+            m = re.search(r"/photos/[^/]+/(\d+)", item.get("link", ""))
+            if not m or m[1] in vistos or (filtrar and not combina(busca, texto)):
+                continue
+            vistos.add(m[1])
+            pagina = pegar(item["link"]).text
+            lic = licenca(pagina)
+            urls = tamanhos_flickr(pagina, m[1])
+            if not lic or not urls:
+                continue
+            credito = credito_flickr(item.get("description", ""), orgao)
+            if lic.startswith("CC BY"):
+                credito += f" ({lic})"
+            saida.append({"urls": urls, "credito": credito, "licenca": lic, "pagina": item["link"],
+                          "legenda": item.get("title", "")[:200], "feita_em": item.get("date_taken", "")[:10]})
+            if len(saida) >= MAX_POR_FONTE:
+                return saida
+    return saida
+
+
+class _Galeria(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.fotos: list[tuple[str, str]] = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag != "img":
+            return
+        for chave in ("src", "data-src", "data-original"):
+            if "/bancoimagem/banco/" in (a.get(chave) or ""):
+                self.fotos.append((a[chave], a.get("alt") or a.get("title") or ""))
+                return
+
+
+def da_camara(busca: str, pegar) -> list[dict]:
+    """As mais novas do Banco de Imagens. O arquivo grande é o mesmo endereço sem o "PEQ" do fim."""
+    from urllib.parse import urljoin
+    g = _Galeria()
+    g.feed(pegar(CAMARA).text)
+    saida, vistos = [], set()
+    for src, legenda in g.fotos:
+        if src in vistos or not combina(busca, legenda):
+            continue
+        vistos.add(src)
+        pequena = urljoin(CAMARA, src)
+        grande = re.sub(r"PEQ(?=\.\w+$)", "", pequena)
+        m = re.search(r"img(\d{4})(\d{2})(\d{2})", src)
+        saida.append({"urls": [grande, pequena], "credito": "Foto: Câmara dos Deputados", "licenca": "CC BY", "pagina": CAMARA,
+                      "legenda": legenda[:200], "feita_em": "-".join(m.groups()) if m else "", "autor_no_arquivo": True})
+        if len(saida) >= MAX_POR_FONTE:
+            break
+    return saida
+
+
+def autor_no_arquivo(im) -> str:
+    """Nome do fotógrafo gravado no próprio JPEG (EXIF Artist ou IPTC By-line), se houver."""
+    try:
+        nome = im.getexif().get(315)
+        if not nome:
+            from PIL import IptcImagePlugin
+            nome = (IptcImagePlugin.getiptcinfo(im) or {}).get((2, 80))
+        if isinstance(nome, list):
+            nome = nome[0]
+        if isinstance(nome, bytes):
+            nome = nome.decode("utf-8", "ignore")
+        elif isinstance(nome, str):  # o Pillow lê como latin-1 o que muitas câmeras gravam em UTF-8
+            with contextlib.suppress(UnicodeError):
+                nome = nome.encode("latin-1").decode("utf-8")
+    except Exception:
+        return ""
+    nome = " ".join(str(nome or "").replace("\x00", "").split("/")[0].split())
+    return nome if re.fullmatch(r"[A-Za-zÀ-ÿ'.\- ]{4,50}", nome) else ""
+
+
+def buscar(busca: str, pegar) -> tuple[list[dict], list[str]]:
+    """Fotos e erros. Uma fonte fora do ar não atrapalha as outras."""
+    fotos, erros = [], []
+    fontes = [(orgao, lambda o=orgao, c=conta: do_flickr(busca, o, c, pegar)) for orgao, conta in FLICKR.items()]
+    fontes.append(("Banco de Imagens da Câmara", lambda: da_camara(busca, pegar)))
+    for nome, funcao in fontes:
+        try:
+            fotos += funcao()
+        except Exception as e:
+            erros.append(f"{nome}: {type(e).__name__}")
+    return fotos, erros

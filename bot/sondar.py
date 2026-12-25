@@ -12,6 +12,9 @@ Versão maior (pedido do João, 24/11/2026): quando a imagem achada é pequena p
 tenta sozinho o endereço da mesma foto sem o redimensionamento (WordPress "-1068x712", Drupal "styles/<estilo>/public",
 Thumbor "/fit-in/800x600/", parâmetros "w=", "width=", "resize=") e fica com a maior que abrir. A avaliação mede também
 a ampliação no feed quadrado (1080x1080), com prévia NN-quadrado.jpg.
+
+Foto oficial (25/12/2026): com "oficial": "palavras" no pedido, procura também no Flickr do Senado, do STF e do TSE e no
+Banco de Imagens da Câmara (bot/foto_oficial.py). Essas candidatas trazem "credito" e "licenca" prontos.
 """
 from __future__ import annotations
 
@@ -104,6 +107,9 @@ def variantes_maiores(url: str) -> list[str]:
     # Parâmetros de tamanho na query: troca por 2000 ou tira
     q = parse_qsl(partes.query, keep_blank_values=True)
     tam = {"w", "width", "h", "height", "resize", "fit", "size", "quality", "crop", "ims", "imwidth"}
+    # Banco de Imagens da Câmara: img<número>PEQ.jpg -> img<número>.jpg
+    if "/bancoimagem/banco/" in caminho:
+        add(urlunsplit(partes._replace(path=re.sub(r"PEQ(?=\.\w+$)", "", caminho))))
     if any(k.lower() in tam for k, _ in q):
         grande = [(k, "2000" if k.lower() in ("w", "width", "imwidth") else v) for k, v in q
                   if k.lower() not in ("h", "height", "resize", "fit", "crop", "size", "ims")]
@@ -206,7 +212,31 @@ def sondar(pasta: Path) -> None:
                 resultados.append(m)
             if n >= MAX_POR_PAGINA:
                 break
-    resultados.sort(key=lambda m: -(m["largura"] * m["altura"]))
+    if pedido.get("oficial"):
+        from foto_oficial import autor_no_arquivo, buscar
+
+        def pegar(u: str):
+            r = requests.get(u, headers={"User-Agent": UA}, timeout=30)
+            r.raise_for_status()
+            return r
+        oficiais, falhas = buscar(str(pedido["oficial"]), pegar)
+        erros += falhas
+        for f in oficiais:
+            m = next((x for x in (medir(u, f["pagina"]) for u in f["urls"] if u not in vistos) if x), None)
+            if not m:
+                continue
+            vistos.add(m["url"])
+            if f.pop("autor_no_arquivo", False):
+                autor = autor_no_arquivo(m["_im"])
+                if autor:
+                    f["credito"] = f["credito"].replace("Foto: ", f"Foto: {autor}/", 1)
+                else:
+                    f["aviso_credito"] = "a Câmara pede o nome do fotógrafo, e o arquivo não traz: confira na página"
+            f.pop("urls")
+            m.update(f, origem="oficial")
+            resultados.append(m)
+    # foto oficial vem primeiro: tem licença conferida
+    resultados.sort(key=lambda m: (m.get("origem") != "oficial", -(m["largura"] * m["altura"])))
     (pasta / "candidatas").mkdir(exist_ok=True)
     saida = []
     grandes = int(pedido.get("grande", 0) or 0)   # opcional: guarda também as N maiores em até 1600 px
