@@ -2,9 +2,12 @@
 import copy
 import sys
 import unittest
+from collections import Counter
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "bot"))
+import experimento  # noqa: E402
 import passe  # noqa: E402
 from conferir_apuracao import aspas, conferir, numeros  # noqa: E402
 
@@ -120,6 +123,28 @@ class Passe(unittest.TestCase):
         self.assertEqual(passe.post(POST), [])
         self.assertTrue(passe.post({**POST, "hashtags": ["#a"]}))
         self.assertTrue(passe.post({**POST, "revisao": {"aprovado": "false"}}))
+        self.assertTrue(passe.post({**POST, "tipo_conteudo": "fofoca"}))
+
+
+class Experimento(unittest.TestCase):
+    EXP = {"id": "t1", "lados": {"a": "como hoje", "b": "novo"}, "editorias": ["economia"]}
+
+    def test_com_experimento_aberto_post_sem_lado_e_barrado(self):
+        with patch.object(passe, "aberto", return_value=self.EXP):
+            self.assertIn("de que lado", " ".join(passe.post(POST)))
+            self.assertTrue(passe.post({**POST, "experimento": {"id": "t1", "lado": "c"}}))
+            self.assertEqual(passe.post({**POST, "experimento": {"id": "t1", "lado": "b"}}), [])
+            self.assertEqual(passe.post({**POST, "editoria": "politica"}), [])
+
+    def test_lados_ficam_equilibrados(self):
+        posts = []
+        for i in range(61):
+            posts.append({"experimento": {"id": "t1", "lado": experimento.escolher(self.EXP, f"pasta-{i}", posts)}})
+        n = Counter(p["experimento"]["lado"] for p in posts)
+        self.assertLessEqual(abs(n["a"] - n["b"]), 1)
+
+    def test_repositorio_nasce_sem_experimento_aberto(self):
+        self.assertIsNone(experimento.aberto())
 
 
 if __name__ == "__main__":

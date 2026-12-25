@@ -14,7 +14,8 @@ Você apura e escreve um post da CBR. A pauta já foi escolhida: não troque de 
 2. Rode `python bot/cruzar.py "palavras da notícia"` e procure as mesmas palavras na web. Abra 2 versões independentes ou a fonte primária. Site que bloqueia: tente uma vez pelo link que a busca devolver; não abriu, troque de veículo e anote.
 3. Preencha `apuracao` ANTES de escrever o texto. Todo número, data e fala que você pretende usar entra em `versoes[].resumo` ou `em_comum`, com quem disse. Conta feita por você vai em `conta_nossa`, com a base.
 4. Escreva título, subtítulo e legenda só com o que está anotado. Título e subtítulo saem de `em_comum`. O que só uma versão traz vai na legenda com "segundo X".
-5. Rode `python bot/passe.py post fila/<id>/post.json`, `python bot/conferir_apuracao.py fila/<id>/post.json` e `python bot/conferir_titulo.py fila/<id>/post.json`. Grave: corrija antes de renderizar. Aviso: corrija ou diga por que fica.
+5. Preencha `tipo_conteudo` (`noticia`, `placar`, `nossa_gente`, `frase`, `colagem` ou `servico`) e rode `python bot/experimento.py fila/<id>/post.json`. Se ele der um lado, siga o que o lado pede. Não troque de lado.
+6. Rode `python bot/passe.py post fila/<id>/post.json`, `python bot/conferir_apuracao.py fila/<id>/post.json` e `python bot/conferir_titulo.py fila/<id>/post.json`. Grave: corrija antes de renderizar. Aviso: corrija ou diga por que fica.
 
 **Proibido**
 - Pôr número ou fala na `apuracao` só para a conferência passar. O que está ali é o que você leu na fonte aberta.

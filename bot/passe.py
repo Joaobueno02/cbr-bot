@@ -14,6 +14,10 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from experimento import aberto, participa  # noqa: E402
+
+TIPOS_CONTEUDO = {"noticia", "placar", "nossa_gente", "frase", "colagem", "servico"}
 EDITORIAS = {"eleicoes", "politica", "economia", "educacao", "saude", "gerais", "america_latina", "roca"}
 FORMATOS = {"unico", "quadrado", "carrossel"}
 DESTINOS = {"apurar", "adiar", "descartar"}
@@ -100,6 +104,13 @@ def post(d: dict) -> list[str]:
     if not isinstance(f, list) or not f or any(not isinstance(x, dict) or not x.get("veiculo") or
                                                not str(x.get("url", "")).startswith("http") for x in f):
         erros.append("fontes: cada uma precisa de veiculo e url")
+    if "tipo_conteudo" in d and d["tipo_conteudo"] not in TIPOS_CONTEUDO:
+        erros.append(f"tipo_conteudo '{d['tipo_conteudo']}' não existe")
+    exp = aberto()
+    if participa(exp, d):
+        e = d.get("experimento") or {}
+        if e.get("id") != exp["id"] or e.get("lado") not in exp["lados"]:
+            erros.append(f"experimento {exp['id']} aberto e o post não diz de que lado está (rode bot/experimento.py)")
     for campo in ("revisao", "revisao_design"):
         if campo in d and not isinstance((d.get(campo) or {}).get("aprovado"), bool):
             erros.append(f"{campo}.aprovado precisa ser true ou false, sem aspas")
