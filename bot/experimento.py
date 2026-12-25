@@ -1,7 +1,7 @@
 """Marca de que lado do experimento cada post está, antes de renderizar.
 
 O experimento aberto fica em experimento.json, só com código, lados e o que fazer em cada lado:
-  {"aberto": {"id": "t1", "lados": {"a": "como hoje", "b": "..."}, "editorias": ["politica"]}}
+  {"aberto": {"id": "t1", "lados": {"a": "como hoje", "b": "..."}, "editorias": ["politica"], "metrica": "reach"}}
 Hipótese, métrica e resultado ficam no cérebro, que é privado. Sem experimento aberto, não faz nada.
 
 Quem escolhe o lado é este script, nunca quem escreve o post: senão a pauta boa cai sempre do mesmo lado.
