@@ -80,7 +80,7 @@ def credito_flickr(descricao: str, orgao: str) -> str:
     return f"Foto: {autor}/{orgao}" if autor else f"Foto: {orgao}"
 
 
-def do_flickr(busca: str, orgao: str, conta: str, pegar) -> list[dict]:
+def do_flickr(busca: str, orgao: str, conta: str, pegar, contas: dict) -> list[dict]:
     base = FEED.format(conta=conta)
     junto = normal(busca).replace(" ", "")
     saida, vistos = [], set()
@@ -90,13 +90,18 @@ def do_flickr(busca: str, orgao: str, conta: str, pegar) -> list[dict]:
             texto = " ".join((item.get("title", ""), re.sub(r"<[^>]+>", " ", html.unescape(item.get("description", ""))),
                               item.get("tags", "")))
             m = re.search(r"/photos/[^/]+/(\d+)", item.get("link", ""))
-            if not m or m[1] in vistos or (filtrar and not combina(busca, texto)):
+            if not m or m[1] in vistos:
+                continue
+            contas["vistas"] += 1
+            if filtrar and not combina(busca, texto):
                 continue
             vistos.add(m[1])
+            contas["combinam"] += 1
             pagina = pegar(item["link"]).text
             lic = licenca(pagina)
             urls = tamanhos_flickr(pagina, m[1])
             if not lic or not urls:
+                contas["sem licença livre" if not lic else "sem arquivo grande"] += 1
                 continue
             credito = credito_flickr(item.get("description", ""), orgao)
             if lic.startswith("CC BY"):
@@ -109,30 +114,47 @@ def do_flickr(busca: str, orgao: str, conta: str, pegar) -> list[dict]:
 
 
 class _Galeria(HTMLParser):
+    """Fotos com a legenda e o título do evento em que estão ("Plenário – Sessão Deliberativa")."""
     def __init__(self):
         super().__init__()
-        self.fotos: list[tuple[str, str]] = []
+        self.fotos: list[tuple[str, str, str]] = []
+        self.evento, self._no_titulo = "", False
+
+    def handle_data(self, dado):
+        if self._no_titulo:
+            self.evento += dado
+
+    def handle_endtag(self, tag):
+        if re.fullmatch(r"h[1-6]", tag):
+            self._no_titulo = False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if re.fullmatch(r"h[1-6]", tag):
+            self.evento, self._no_titulo = "", True
         if tag != "img":
             return
         for chave in ("src", "data-src", "data-original"):
             if "/bancoimagem/banco/" in (a.get(chave) or ""):
-                self.fotos.append((a[chave], a.get("alt") or a.get("title") or ""))
+                self.fotos.append((a[chave], a.get("alt") or a.get("title") or "", " ".join(self.evento.split())))
                 return
 
 
-def da_camara(busca: str, pegar) -> list[dict]:
+def da_camara(busca: str, pegar, contas: dict) -> list[dict]:
     """As mais novas do Banco de Imagens. O arquivo grande é o mesmo endereço sem o "PEQ" do fim."""
     from urllib.parse import urljoin
     g = _Galeria()
     g.feed(pegar(CAMARA).text)
     saida, vistos = [], set()
-    for src, legenda in g.fotos:
-        if src in vistos or not combina(busca, legenda):
+    for src, legenda, evento in g.fotos:
+        if src in vistos:
+            continue
+        contas["vistas"] += 1
+        if not combina(busca, f"{evento} {legenda}"):
             continue
         vistos.add(src)
+        contas["combinam"] += 1
+        legenda = f"{evento}: {legenda}" if evento else legenda
         pequena = urljoin(CAMARA, src)
         grande = re.sub(r"PEQ(?=\.\w+$)", "", pequena)
         m = re.search(r"img(\d{4})(\d{2})(\d{2})", src)
@@ -163,14 +185,17 @@ def autor_no_arquivo(im) -> str:
     return nome if re.fullmatch(r"[A-Za-zÀ-ÿ'.\- ]{4,50}", nome) else ""
 
 
-def buscar(busca: str, pegar) -> tuple[list[dict], list[str]]:
-    """Fotos e erros. Uma fonte fora do ar não atrapalha as outras."""
-    fotos, erros = [], []
-    fontes = [(orgao, lambda o=orgao, c=conta: do_flickr(busca, o, c, pegar)) for orgao, conta in FLICKR.items()]
-    fontes.append(("Banco de Imagens da Câmara", lambda: da_camara(busca, pegar)))
+def buscar(busca: str, pegar) -> tuple[list[dict], list[str], dict]:
+    """Fotos, erros e o que cada fonte tinha (para saber por que não veio nada). Uma fonte fora do ar não atrapalha as outras."""
+    from collections import Counter
+    fotos, erros, resumo = [], [], {}
+    fontes = [(orgao, lambda n, o=orgao, c=conta: do_flickr(busca, o, c, pegar, n)) for orgao, conta in FLICKR.items()]
+    fontes.append(("Banco de Imagens da Câmara", lambda n: da_camara(busca, pegar, n)))
     for nome, funcao in fontes:
+        n = Counter(vistas=0, combinam=0)
         try:
-            fotos += funcao()
+            fotos += funcao(n)
         except Exception as e:
             erros.append(f"{nome}: {type(e).__name__}")
-    return fotos, erros
+        resumo[nome] = dict(n)
+    return fotos, erros, resumo
