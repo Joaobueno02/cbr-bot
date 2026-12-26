@@ -27,12 +27,10 @@ FEED = "https://www.flickr.com/services/feeds/photos_public.gne?id={conta}&forma
 CAMARA = "https://www.camara.leg.br/banco-imagens"
 MAX_POR_FONTE = 4
 VAZIAS = {"de", "da", "do", "das", "dos", "e", "a", "o", "em", "no", "na", "com", "para"}
-LIVRES = (  # o que aparece no link de licença da página -> como citar
-    (r"creativecommons\.org/licenses/(by(?:-sa)?)/([\d.]+)", None),
-    (r"creativecommons\.org/publicdomain/zero", "CC0"),
-    (r"creativecommons\.org/publicdomain/mark", "domínio público"),
-    (r"usa\.gov/copyright|flickr\.com/commons/usage", "domínio público"),
-)
+NUMEROS = {  # código de licença do Flickr -> endereço equivalente
+    "4": "licenses/by/2.0", "5": "licenses/by-sa/2.0", "7": "commons/usage", "8": "usa.gov/copyright",
+    "9": "publicdomain/zero/1.0", "10": "publicdomain/mark/1.0", "11": "licenses/by/4.0", "12": "licenses/by-sa/4.0",
+}
 
 
 def normal(t: str) -> str:
@@ -47,19 +45,30 @@ def combina(busca: str, texto: str) -> bool:
     return bool(palavras) and all(p in achadas for p in palavras)
 
 
-def licenca(pagina: str) -> str | None:
-    """Licença livre citada na página da foto; None quando não há ou quando proíbe derivada ou uso comercial."""
-    achadas = set()
-    for m in re.finditer(r"https?:[\\/]+(?:www\.)?creativecommons\.org[\\/]+licenses[\\/]+([a-z-]+)[\\/]+([\d.]+)", pagina):
-        if m[1] not in ("by", "by-sa"):
-            return None
-        achadas.add(f"CC {m[1].upper()} {m[2]}")
+def _nome_licenca(endereco: str) -> str | None:
+    m = re.search(r"licenses/([a-z-]+)/([\d.]+)", endereco)
+    if m:   # nc proíbe uso comercial e nd proíbe cortar e pôr texto: ficam de fora
+        return f"CC {m[1].upper()} {m[2]}" if m[1] in ("by", "by-sa") else None
+    if "publicdomain/zero" in endereco:
+        return "CC0"
+    return "domínio público" if re.search(r"publicdomain/mark|usa\.gov/copyright|commons/usage", endereco) else None
+
+
+def licencas_na_pagina(pagina: str) -> set[str]:
+    """Endereços de licença nos links da página. O código da página lista todas as licenças que existem no Flickr, então só
+    valem os links de verdade e, na falta deles, o número de licença da foto, se for um só."""
+    achadas = {re.sub(r"/deed.*$|/$", "", e) for e in re.findall(
+        r'<a\b[^>]*\bhref="(?:https?:)?//(?:www\.)?((?:creativecommons\.org/|usa\.gov/copyright|flickr\.com/commons/usage)[^"]*)"', pagina)}
     if achadas:
-        return sorted(achadas)[0]
-    for padrao, nome in LIVRES[1:]:
-        if re.search(padrao, pagina.replace("\\/", "/")):
-            return nome
-    return None
+        return achadas
+    numeros = set(re.findall(r'"license"\s*:\s*"?(\d+)"?', pagina))
+    return {NUMEROS.get(n, f"flickr-{n}") for n in numeros}
+
+
+def licenca(pagina: str) -> str | None:
+    """Nome da licença livre da foto; None quando não há, quando não é livre ou quando a página cita mais de uma."""
+    achadas = licencas_na_pagina(pagina)
+    return _nome_licenca(next(iter(achadas))) if len(achadas) == 1 else None
 
 
 def tamanhos_flickr(pagina: str, foto_id: str) -> list[str]:
@@ -102,6 +111,8 @@ def do_flickr(busca: str, orgao: str, conta: str, pegar, contas: dict) -> list[d
             urls = tamanhos_flickr(pagina, m[1])
             if not lic or not urls:
                 contas["sem licença livre" if not lic else "sem arquivo grande"] += 1
+                if not lic:   # o que a página trouxe, para conferir depois
+                    contas["licenças vistas: " + (", ".join(sorted(licencas_na_pagina(pagina))[:4]) or "nenhuma")] += 1
                 continue
             credito = credito_flickr(item.get("description", ""), orgao)
             if lic.startswith("CC BY"):
