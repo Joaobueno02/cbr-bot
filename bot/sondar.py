@@ -218,6 +218,7 @@ def sondar(pasta: Path) -> None:
                 resultados.append(m)
             if n >= MAX_POR_PAGINA:
                 break
+    busca_oficial = None
     if pedido.get("oficial"):
         from foto_oficial import autor_no_arquivo, buscar
 
@@ -225,7 +226,7 @@ def sondar(pasta: Path) -> None:
             r = requests.get(u, headers={"User-Agent": UA}, timeout=30)
             r.raise_for_status()
             return r
-        oficiais, falhas = buscar(str(pedido["oficial"]), pegar)
+        oficiais, falhas, busca_oficial = buscar(str(pedido["oficial"]), pegar)
         erros += falhas
         for f in oficiais:
             m = next((x for x in (medir(u, f["pagina"]) for u in f["urls"] if u not in vistos) if x), None)
@@ -262,7 +263,8 @@ def sondar(pasta: Path) -> None:
         saida.append(m)
     (pasta / "fotos.json").write_text(json.dumps({
         "quando": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "candidatas": saida, "erros": erros}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        "candidatas": saida, "erros": erros, **({"busca_oficial": busca_oficial} if busca_oficial is not None else {})},
+        ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     pedido["status"] = "sondado"
     arq.write_text(json.dumps(pedido, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{pasta.name}: {len(saida)} candidatas, {len(erros)} erros")

@@ -21,7 +21,7 @@ ITEM = {"title": "Sessão do Congresso", "link": PAG, "date_taken": "2026-12-23T
 HTML = ('<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Some rights reserved</a>'
         '<meta content="https://live.staticflickr.com/65535/557_aaa1_b.jpg">'
         '{"displayUrl":"\\/\\/live.staticflickr.com\\/65535\\/557_bbb2_k.jpg"} live.staticflickr.com/65535/999_ccc3_o.jpg')
-GALERIA = ('<img src="/internet/bancoimagem/banco/2026/12/img20261221142330725PEQ.jpg" alt="Votação. Dep. Erika Kokay (PT-DF)">'
+GALERIA = ('<h3>Plenário – Sessão Deliberativa</h3><img src="/internet/bancoimagem/banco/2026/12/img20261221142330725PEQ.jpg" alt="Votação. Dep. Erika Kokay (PT-DF)">'
            '<img src="/logo.png" alt="Erika Kokay">')
 
 
@@ -34,8 +34,10 @@ def pegar(u):
 
 class FotoOficial(unittest.TestCase):
     def test_senado_com_credito_licenca_e_tamanho_grande(self):
-        fotos, erros = fo.buscar("Davi Alcolumbre", pegar)
+        fotos, erros, resumo = fo.buscar("Davi Alcolumbre", pegar)
         self.assertEqual(erros, [])
+        self.assertEqual(resumo["Agência Senado"], {"vistas": 1, "combinam": 1})
+        self.assertEqual(resumo["Banco de Imagens da Câmara"], {"vistas": 1, "combinam": 0})
         self.assertEqual(len(fotos), 1)
         self.assertEqual(fotos[0]["credito"], "Foto: Carolina Curi/Agência Senado (CC BY-SA 4.0)")
         self.assertEqual(fotos[0]["urls"], ["https://live.staticflickr.com/65535/557_bbb2_k.jpg"])
@@ -44,6 +46,14 @@ class FotoOficial(unittest.TestCase):
         f = fo.buscar("Erika Kokay", pegar)[0][0]
         self.assertEqual(f["urls"][0], "https://www.camara.leg.br/internet/bancoimagem/banco/2026/12/img20261221142330725.jpg")
         self.assertEqual(f["feita_em"], "2026-12-21")
+
+    def test_camara_acha_pelo_evento(self):
+        self.assertEqual(fo.buscar("plenário", pegar)[0][0]["legenda"][:8], "Plenário")
+
+    def test_conta_a_que_caiu_por_licenca(self):
+        fechada = lambda u: SimpleNamespace(text="All rights reserved") if u == PAG else pegar(u)  # noqa: E731
+        fotos, _, resumo = fo.buscar("Davi Alcolumbre", fechada)
+        self.assertEqual((fotos, resumo["Agência Senado"]["sem licença livre"]), ([], 1))
 
     def test_nome_parecido_nao_serve(self):
         self.assertEqual(fo.buscar("Davi Souza", pegar)[0], [])
@@ -63,7 +73,7 @@ class FotoOficial(unittest.TestCase):
             if "flickr" in u:
                 raise TimeoutError
             return pegar(u)
-        fotos, erros = fo.buscar("Erika Kokay", cai)
+        fotos, erros, _ = fo.buscar("Erika Kokay", cai)
         self.assertEqual((len(fotos), len(erros)), (1, 3))
 
     def test_autor_gravado_no_arquivo(self):
