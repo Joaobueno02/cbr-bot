@@ -1,4 +1,4 @@
-"""Números de bolso direto da fonte: DIEESE, IBGE e Banco Central (escolha do João, 25/12/2026).
+"""Números de bolso direto da fonte: DIEESE e Banco Central, que republica os do IBGE (escolha do João, 25/12/2026).
 
 Grava radar/dados.json. Quando sai número novo, o bot/rodada_curta.py avisa a rodada, que decide se vira pauta nossa.
 Roda no radar.yml, no máximo a cada 3 horas. Uma fonte fora do ar mantém o último número e não atrapalha as outras.
@@ -9,7 +9,7 @@ from __future__ import annotations
 import html
 import json
 import re
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -18,15 +18,16 @@ INTERVALO_H = 3
 UA = {"User-Agent": "Mozilla/5.0 (compatible; cbr-bot; dados)"}
 MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
 DIEESE = "https://www.dieese.org.br/analisecestabasica/salarioMinimo.html"
-IBGE = "https://servicodados.ibge.gov.br/api/v3/agregados/6381/periodos/-2/variaveis/4099?localidades=N1[all]"
-CALENDARIO = "https://servicodados.ibge.gov.br/api/v3/calendario/?qtd=100"
 BC = "https://api.bcb.gov.br/dados/serie/bcdata.sgs.{serie}/dados/ultimos/{n}?formato=json"
 SERIES = {  # chave: (série, nome, unidade, mínimo, máximo)
     "selic": (432, "Selic, a taxa básica de juros", "% ao ano", 1, 40),
     "ipca_mes": (433, "Inflação do mês (IPCA)", "%", -3, 5),
     "ipca_12m": (13522, "Inflação em 12 meses (IPCA)", "%", -1, 30),
+    "desemprego": (24369, "Desemprego", "%", 1, 30),   # a taxa da PNAD Contínua, do IBGE; a API do IBGE recusou o robô
     "inpc_mes": (188, "Inflação do mês para quem ganha até 5 mínimos (INPC)", "%", -3, 5),
 }
+FONTE = {"desemprego": "IBGE, via Banco Central", "ipca_mes": "IBGE, via Banco Central", "ipca_12m": "IBGE, via Banco Central",
+         "inpc_mes": "IBGE, via Banco Central"}
 
 
 def pegar(url: str):
@@ -62,17 +63,6 @@ def do_dieese(pegar=pegar) -> dict:
         reais(linhas[1][2]) if len(linhas) > 1 else None, salario_minimo=minimo, vezes_o_minimo=round(necessario / minimo, 2))}
 
 
-def do_ibge(pegar=pegar) -> dict:
-    serie = pegar(IBGE).json()[0]["resultados"][0]["series"][0]["serie"]
-    ordem = sorted(serie)
-    valor = float(serie[ordem[-1]])
-    if not 1 < valor < 30:
-        raise ValueError("desemprego fora da faixa")
-    ano, mes = int(ordem[-1][:4]), int(ordem[-1][4:])
-    return {"desemprego": item("Desemprego", valor, "%", f"trimestre encerrado em {MESES[mes - 1]} de {ano}", "IBGE",
-                               "https://www.ibge.gov.br", float(serie[ordem[-2]]) if len(ordem) > 1 else None)}
-
-
 def do_bc(pegar=pegar) -> dict:
     saida = {}
     for chave, (serie, nome, unidade, minimo, maximo) in SERIES.items():
@@ -83,22 +73,11 @@ def do_bc(pegar=pegar) -> dict:
         dia, mes, ano = pontos[-1]["data"].split("/")
         # a Selic é diária: o período é o valor, para não virar "novo" todo dia
         periodo = "em vigor" if chave == "selic" else f"{MESES[int(mes) - 1]} de {ano}"
-        saida[chave] = item(nome, valor, unidade, periodo, "Banco Central", "https://www.bcb.gov.br",
+        if chave == "desemprego":
+            periodo = f"trimestre encerrado em {periodo}"
+        saida[chave] = item(nome, valor, unidade, periodo, FONTE.get(chave, "Banco Central"), "https://www.bcb.gov.br",
                             float(pontos[0]["valor"]) if len(pontos) > 1 else None)
     return saida
-
-
-def agenda(hoje: date, pegar=pegar) -> list[dict]:
-    """O que o IBGE divulga nos próximos 15 dias."""
-    saida = []
-    for x in pegar(CALENDARIO).json().get("items", []):
-        try:
-            dia = datetime.strptime(x["data_divulgacao"][:10], "%d/%m/%Y").date()
-        except (KeyError, ValueError):
-            continue
-        if hoje <= dia <= hoje + timedelta(days=15):
-            saida.append({"dia": dia.isoformat(), "o_que": x.get("titulo", "")[:140]})
-    return sorted(saida, key=lambda x: (x["dia"], x["o_que"]))
 
 
 def juntar(antes: dict, novos: dict, agora: str) -> dict:
@@ -123,22 +102,16 @@ def main() -> None:
         antes = json.loads(SAIDA.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         antes = {}
-    if antes.get("quando", "") > (agora - timedelta(hours=INTERVALO_H)).strftime("%Y-%m-%dT%H:%M:%SZ") and not antes.get("erros"):
+    if antes.get("quando", "") > (agora - timedelta(hours=INTERVALO_H)).strftime("%Y-%m-%dT%H:%M:%SZ"):
         print("dados de bolso: coleta recente, nada a fazer")
         return
     novos, erros = {}, {}
-    for nome, funcao in (("DIEESE", do_dieese), ("IBGE", do_ibge), ("Banco Central", do_bc)):
+    for nome, funcao in (("DIEESE", do_dieese), ("Banco Central", do_bc)):
         try:
             novos.update(funcao())
         except Exception as e:
             erros[nome] = f"{type(e).__name__}: {e}"[:120]
-    proximas = antes.get("agenda_ibge", [])
-    try:
-        proximas = agenda(agora.date())
-    except Exception as e:
-        erros["agenda do IBGE"] = type(e).__name__
-    SAIDA.write_text(json.dumps({"quando": iso, "erros": erros, "numeros": juntar(antes.get("numeros", {}), novos, iso),
-                                 "agenda_ibge": proximas}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    SAIDA.write_text(json.dumps({"quando": iso, "erros": erros, "numeros": juntar(antes.get("numeros", {}), novos, iso)}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"dados de bolso: {len(novos)} número(s); erros: {erros or 'nenhum'}")
 
 

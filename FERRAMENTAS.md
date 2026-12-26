@@ -38,7 +38,7 @@ Serve como fonte oficial de número e de voto. Antes de usar:
 
 ## Números de bolso
 
-`radar/dados.json` traz direto da fonte o salário mínimo necessário (DIEESE), o desemprego (IBGE), a Selic e a inflação (Banco Central), com o número anterior, e a agenda do IBGE dos próximos 15 dias. Quando sai número novo, o `rodada_curta.py` mostra "número novo".
+`radar/dados.json` traz direto da fonte o salário mínimo necessário (DIEESE), a Selic, o desemprego e a inflação (Banco Central, que republica os números do IBGE), com o número anterior. Quando sai número novo, o `rodada_curta.py` mostra "número novo".
 
 - É pauta nossa: arte com o número e o que ele muda no bolso, sem copiar gráfico de ninguém.
 - Abra a página do órgão ou uma notícia que cite o número antes de publicar, e use como `fonte_primaria`. Se os dois não baterem, não publique.
