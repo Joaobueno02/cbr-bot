@@ -61,11 +61,17 @@ class FotoOficial(unittest.TestCase):
         self.assertFalse(fo.combina("", "qualquer"))
 
     def test_licenca(self):
-        for texto, espera in (("https://creativecommons.org/licenses/by/2.0/", "CC BY 2.0"),
-                              ("https://creativecommons.org/licenses/by-nd/2.0/", None),
-                              ("https://creativecommons.org/licenses/by-nc-sa/2.0/", None),
-                              ("https:\\/\\/creativecommons.org\\/publicdomain\\/mark\\/1.0\\/", "domínio público"),
-                              ("All rights reserved", None)):
+        def link(e):
+            return f'<a title="x" href="{e}" rel="license">Some rights reserved</a>'
+        todas = '{"url":"https://creativecommons.org/licenses/by-nc-nd/2.0/"},{"url":"https://creativecommons.org/licenses/by-nd/4.0/"}'
+        for texto, espera in ((link("https://creativecommons.org/licenses/by/2.0/"), "CC BY 2.0"),
+                              (link("https://creativecommons.org/licenses/by-sa/4.0/deed.en") + todas, "CC BY-SA 4.0"),
+                              (link("https://creativecommons.org/licenses/by-nd/2.0/"), None),
+                              (link("https://creativecommons.org/licenses/by-nc-sa/2.0/"), None),
+                              (link("https://creativecommons.org/publicdomain/mark/1.0/"), "domínio público"),
+                              (link("https://creativecommons.org/licenses/by/2.0/") + link("https://creativecommons.org/licenses/by-nd/2.0/"), None),
+                              ('{"license":12}' + todas, "CC BY-SA 4.0"), ('{"license":"6"}', None), ('{"license":4},{"license":6}', None),
+                              (todas, None), ("All rights reserved", None)):
             self.assertEqual(fo.licenca(texto), espera, texto)
 
     def test_fonte_fora_do_ar_nao_derruba_as_outras(self):
