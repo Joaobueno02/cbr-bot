@@ -1,102 +1,55 @@
 {
- "quando": "2026-12-26T11:41:04Z",
- "pauta_quando": "2026-12-26T11:41:03Z",
+ "quando": "2026-12-26T12:09:53Z",
+ "pauta_quando": "2026-12-26T12:09:52Z",
  "ok": true,
  "erro": null,
- "metodo": "regras + gemini",
+ "metodo": "regras",
  "ia": {
   "ia": "gemini",
-  "ok": true,
-  "erro": null,
-  "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 14,
-  "falhas_antes": null,
-  "pedidos_hoje": 11
+  "ok": false,
+  "erro": "Gemini: gemini-flash-latest: ReadTimeout",
+  "modelo": null,
+  "avaliados_agora": 0,
+  "pedidos_hoje": 13
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 125,
- "novos_3h": 5,
+ "total_assuntos": 144,
+ "novos_3h": 4,
  "esquentaram": 0,
  "candidatos": [
   {
-   "manchete": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+   "manchete": "Fachin resiste a tirar relatoria do caso Banco Master das mãos de Mendonça",
    "secoes": [
     "B"
    ],
-   "veiculos": 61,
-   "veiculos_3h": 8,
-   "na_pauta_desde": "2026-12-26T10:37:40Z",
-   "link": "https://jornalggn.com.br/politica/em-mensagem-de-natal-lula-comemora-fim-da-escala-6x1/",
-   "editoria": "economia",
-   "nota": 5,
+   "veiculos": 74,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-25T16:41:58Z",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
+   "editoria": "politica",
+   "nota": 6,
    "esquentou": false,
    "lente": [
-    "6x1"
-   ],
-   "ia": {
-    "editoria": "politica",
-    "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Pronunciamento de Lula sobre fim da escala 6x1 e bets.",
-    "soma": 6
-   }
+    "master",
+    "banco"
+   ]
   },
   {
-   "manchete": "Fiocruz: variante da Covid se espalha e já predomina no Brasil",
+   "manchete": "GDF vai criar estatal para absorver passivo do BRB ligado ao Banco Master - Campos 24 Horas | Seu Jornal Online",
    "secoes": [
     "B"
    ],
-   "veiculos": 104,
-   "veiculos_3h": 9,
-   "na_pauta_desde": "2026-12-26T10:37:40Z",
-   "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
-   "editoria": "saude",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "saude",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Alerta da Fiocruz sobre nova variante da Covid.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Trabalhadores podem se aposentar pelo INSS sem idade mínima",
-   "secoes": [
-    "C-nacional"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-26T11:41:03Z",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBWHRRNC1JaGdlMk9hdE9ub3dOSlRaYkZEdDVmTWwtRWR5Wk5IOUhDVWZQY3NOclRqUlg2RUFaZmZ5VER5UEpsQzhZUzdUMHpEcGNyb3E5NEZKaW93VzA4OTFINUFEODNjTnA0ZG1sZ1FmTi1TTFZxbHVtSQ?oc=5",
-   "editoria": "economia",
-   "nota": 5,
+   "veiculos": 21,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-25T15:07:04Z",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+   "editoria": "politica",
+   "nota": 6,
    "esquentou": false,
    "lente": [
-    "trabalhador",
-    "inss"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "boato",
-    "motivo": "Regra previdenciária sem contexto oficial claro.",
-    "soma": 5
-   }
+    "master",
+    "banco"
+   ]
   },
   {
    "manchete": "China exige fim das ameaças militares dos EUA contra Cuba e promete apoio à ilha",
@@ -104,8 +57,8 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 48,
-   "veiculos_3h": 10,
+   "veiculos": 61,
+   "veiculos_3h": 18,
    "na_pauta_desde": "2026-12-25T09:32:56Z",
    "link": "https://www.rfi.fr/br/am%C3%A9ricas/20261225-china-exige-fim-das-amea%C3%A7as-militares-dos-eua-contra-cuba-e-promete-apoio-%C3%A0-ilha",
    "editoria": "america_latina",
@@ -121,34 +74,6 @@
     "repetido": false,
     "risco": "",
     "motivo": "Tensões geopolíticas envolvendo EUA, China e Cuba.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Fachin resiste a saída de Mendonça da relatoria do Banco Master",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 71,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-25T16:41:58Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
-   "editoria": "politica",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "master",
-    "banco"
-   ],
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Disputa no STF sobre relatoria de caso envolvendo banco.",
     "soma": 4
    }
   },
@@ -183,11 +108,10 @@
   {
    "manchete": "Al menos trece muertos por un incendio en una residencia de ancianos en el sur de Brasil",
    "secoes": [
-    "B",
-    "C-internacional"
+    "B"
    ],
    "veiculos": 11,
-   "veiculos_3h": 3,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-26T09:08:10Z",
    "link": "https://www.telesurtv.net/incendio-residencia-ancianos-brasil-fallecidos/",
    "editoria": "gerais",
@@ -209,37 +133,103 @@
    }
   },
   {
-   "manchete": "Buque militar de Estados Unidos con helicópteros es avistado frente a las costas de Cuba, informa ‘NTN24’",
+   "manchete": "Roupa Nova anuncia aposentadoria: 'Chegou a hora de descansar'",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 5,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-26T12:09:52Z",
+   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/26/roupa-nova-anuncia-fim-da-banda-apos-46-anos-o-tempo-impoe-seu-ritmo-e-chegou-a-hora-de-descansar.ghtml",
+   "editoria": "economia",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "aposentad"
+   ]
+  },
+  {
+   "manchete": "Fiocruz: variante da Covid se espalha e já predomina no Brasil",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 97,
+   "veiculos_3h": 13,
+   "na_pauta_desde": "2026-12-26T10:37:40Z",
+   "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+   "editoria": "saude",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Lei Rouanet é desconhecida por mais da metade dos brasileiros, afirma Datafolha",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 7,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-26T02:26:42Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/lei-rouanet-e-desconhecida-por-mais-da-metade-dos-brasileiros-afirma-datafolha.shtml",
+   "editoria": "eleicoes",
+   "nota": 4,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Curso de Medicina da UCS conquista nota máxima no Enamed 2026",
    "secoes": [
     "B",
     "D-america_latina"
    ],
-   "veiculos": 8,
+   "veiculos": 6,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-26T09:08:10Z",
-   "link": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
+   "na_pauta_desde": "2026-12-26T12:09:52Z",
+   "link": "https://g1.globo.com/ba/bahia/edicao/2026/12/26/videos-do-g1-e-tv-bahia-sabado-26-de-dezembro-de-2026.ghtml",
    "editoria": "america_latina",
    "nota": 4,
    "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Movimentação militar dos EUA próxima a Cuba.",
-    "soma": 4
-   }
+   "lente": []
+  },
+  {
+   "manchete": "“Casa Branca de Inverno” e ida à igreja: Os planos de Trump para as festas de fim de ano",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-25T22:13:46Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONVdRR2F6VERCWmpKZ1dNUElodzBEZXNLNFhadC1tMk1lSHRvanFlU2FjZkVfMXozOWF2WE04QVF3azRsRVA1OVZ4MTY3aWc2RTQ3Sm15bzdjMGZtOGV4R3pBb1BmYU1xdzM0bTUzZEdFVEdYRVFBYk9RaDRQNmh0ZGFuWm52X19jWDVXalZWUWV3OVh0YktMNnVxZHlJVlJVWkFpdmtMVmkxZkF6N2J0Mm9HbHpMc0xfeGc?oc=5",
+   "editoria": "roca",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "trump"
+   ]
+  },
+  {
+   "manchete": "O salário mínimo vai mudar em janeiro e há mais gente a ganhar com isso do que pensas",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-26T12:09:52Z",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mZDZoWjEyYWZERmtTT05IaE1nS2tPejNDTEotS0JxeEFXSDNTOW8zaEV1TUQyQ25LV1NaMVZOcXppa1lYM0RoSDJTeXNFZS1XNkpHSzVpSnU?oc=5",
+   "editoria": "economia",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "salario"
+   ]
   }
  ],
  "rebaixados": [
   {
    "manchete": "Sul do AM entra no radar de avanço do garimpo; relatório cita vulnerabilidade em municípios com Terras indígenas",
    "veiculos": 2,
-   "veiculos_3h": 2,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-26T09:08:10Z",
    "esquentou": false,
    "ia": {
@@ -273,42 +263,6 @@
    }
   },
   {
-   "manchete": "Governo divulga calendário de pagamento do Bolsa Família em 2027; veja datas",
-   "veiculos": 10,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-26T09:08:10Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Calendário de benefício social afeta milhões, mas rende pouco aprofundamento.",
-    "soma": 3
-   }
-  },
-  {
-   "manchete": "Processo seletivo da UFMG oferece 106 vagas para refugiados e pessoas em acolhimento humanitário",
-   "veiculos": 2,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-26T10:37:40Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "educacao",
-    "I": 2,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ação afirmativa importante para refugiados na universidade pública.",
-    "soma": 3
-   }
-  },
-  {
    "manchete": "645 milhões de pessoas enfrentam a fome no mundo; terceiro setor surge como força de resistência",
    "veiculos": 1,
    "veiculos_3h": 1,
@@ -328,8 +282,8 @@
   },
   {
    "manchete": "Brasil envia missão humanitária ao Paraguai após enchentes históricas",
-   "veiculos": 36,
-   "veiculos_3h": 8,
+   "veiculos": 20,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-26T00:28:10Z",
    "esquentou": false,
    "ia": {
@@ -346,8 +300,8 @@
   },
   {
    "manchete": "PL assume dívida de campanha de Flávio e pagará R$ 5,5 milhões a Duda Lima",
-   "veiculos": 4,
-   "veiculos_3h": 1,
+   "veiculos": 5,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-26T09:08:10Z",
    "esquentou": false,
    "ia": {
@@ -363,90 +317,126 @@
    }
   },
   {
-   "manchete": "Salário mínimo, ajuste e juros: o que defende Samuel Pessôa",
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-26T11:41:03Z",
-   "esquentou": false,
+   "manchete": "Exposição no Rio mostra ofícios quilombolas no Pará e Maranhão",
+   "veiculos": 5,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-25T15:07:04Z",
+   "esquentou": true,
    "ia": {
-    "editoria": "economia",
+    "editoria": "gerais",
     "I": 1,
-    "V": 0,
+    "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Visão de economista liberal sobre juros e salário mínimo.",
-    "soma": 1
+    "motivo": "Exposição cultural quilombola, baixa repercussão imediata.",
+    "soma": 2
    }
   },
   {
-   "manchete": "Trabalhadores do handling da Ryanair começam esta sexta-feira greve até final do ano",
-   "veiculos": 3,
-   "veiculos_3h": 0,
+   "manchete": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
+   "veiculos": 89,
+   "veiculos_3h": 17,
+   "na_pauta_desde": "2026-12-25T13:09:16Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "politica",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": true,
+    "risco": "",
+    "motivo": "Já publicado anteriormente sobre reprovação do Congresso.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Trump fija un plazo para decidir si lanza un ataque militar contra Cuba",
+   "veiculos": 4,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-26T10:37:40Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": true,
+    "risco": "",
+    "motivo": "Repete assunto sobre prazos de Trump para ataque a Cuba.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Benfica: ir às compras sem fome",
+   "veiculos": 1,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-26T11:41:03Z",
    "esquentou": false,
    "ia": {
-    "editoria": "gerais",
-    "I": 1,
+    "editoria": "fora",
+    "I": 0,
     "V": 0,
     "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Greve de empresa aérea em outro país.",
-    "soma": 1
-   }
-  },
-  {
-   "manchete": "Governo federal fixa novo salário mínimo em R$ 1.743 para 2027",
-   "veiculos": 55,
-   "veiculos_3h": 9,
-   "na_pauta_desde": "2026-12-26T02:40:31Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 3,
-    "P": 3,
-    "formato": "reels",
-    "repetido": true,
-    "risco": "",
-    "motivo": "Fato já abordado nos posts anteriores sobre o novo mínimo.",
-    "soma": 6
+    "motivo": "Dica de comportamento e entretenimento sobre compras.",
+    "soma": 0
    }
   }
  ],
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
+   "manchete": "Lula destaca fim da escala 6×1 e promete tarifa zero aos fins de semana em 2027",
+   "veiculos": 68,
+   "veiculos_3h": 9,
+   "motivo": "repetido (20261224-2215-lula-tarifa-zero-2027)"
+  },
+  {
+   "manchete": "Licença-paternidade será ampliada a partir de 2027; veja prazos e como solicitar benefício",
+   "veiculos": 59,
+   "veiculos_3h": 15,
+   "motivo": "sem editoria"
+  },
+  {
    "manchete": "At least 13 killed in nursing home fire in Brazil",
    "veiculos": 42,
-   "veiculos_3h": 9,
+   "veiculos_3h": 7,
    "motivo": "fora: crime ou tragedia (killed)"
   },
   {
    "manchete": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
-   "veiculos": 33,
-   "veiculos_3h": 2,
+   "veiculos": 36,
+   "veiculos_3h": 4,
    "motivo": "fora: crime ou tragedia (mortos)"
   },
   {
-   "manchete": "Rússia retoma ataques à Ucrânia após fim da trégua de Natal e convoca 286 mil homens para 2027",
-   "veiculos": 32,
-   "veiculos_3h": 16,
+   "manchete": "Rússia retoma ataques contra Kiev após trégua de Natal",
+   "veiculos": 31,
+   "veiculos_3h": 14,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
    "manchete": "São Paulo registra o Natal mais quente da história devido ao El Niño",
-   "veiculos": 25,
-   "veiculos_3h": 3,
+   "veiculos": 27,
+   "veiculos_3h": 4,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Incêndio em casa de repouso deixa 14 mortos em Santa Catarina",
-   "veiculos": 23,
-   "veiculos_3h": 14,
+   "manchete": "Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
+   "veiculos": 27,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Incêndio em lar de idosos deixa ao menos 14 mortos em SC; há risco de desabamento",
+   "veiculos": 24,
+   "veiculos_3h": 15,
    "motivo": "fora: crime ou tragedia (mortos)"
   },
   {
@@ -456,27 +446,9 @@
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Brasil fecha compra de obuseiros de Israel dias após saída de Netanyahu",
-   "veiculos": 18,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Dos provincias más confirmaron que no tendrán PASO en 2027 y ya son cuatro los distritos que las suspendieron",
-   "veiculos": 14,
-   "veiculos_3h": 2,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Lula fará live neste sábado em meio à expectativa de anúncio de ministros",
-   "veiculos": 14,
-   "veiculos_3h": 2,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Incêndio em lar de idosos deixa ao menos 14 mortos em SC; há risco de desabamento",
-   "veiculos": 13,
-   "veiculos_3h": 4,
+   "manchete": "Incêndio em casa de repouso deixa 14 mortos em Santa Catarina",
+   "veiculos": 21,
+   "veiculos_3h": 13,
    "motivo": "fora: crime ou tragedia (mortos)"
   }
  ]
