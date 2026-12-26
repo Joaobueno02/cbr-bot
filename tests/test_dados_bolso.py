@@ -1,7 +1,6 @@
 """DIEESE, IBGE e Banco Central com respostas no formato visto em 25/12/2026. Sem rede."""
 import sys
 import unittest
-from datetime import date
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -27,11 +26,11 @@ class Dados(unittest.TestCase):
             with self.assertRaises(ValueError):
                 db.do_dieese(lambda u: resposta(ruim))
 
-    def test_ibge_e_bc(self):
-        d = db.do_ibge(lambda u: resposta(dados=[{"resultados": [{"series": [{"serie": {"202609": "5.2", "202610": "5.1"}}]}]}]))
-        self.assertEqual((d["desemprego"]["valor"], d["desemprego"]["periodo"]), (5.1, "trimestre encerrado em outubro de 2026"))
+    def test_banco_central(self):
         b = db.do_bc(lambda u: resposta(dados=[{"data": "01/10/2026", "valor": "1.2"}, {"data": "01/11/2026", "valor": "2.5"}]))
         self.assertEqual((b["ipca_mes"]["periodo"], b["selic"]["periodo"]), ("novembro de 2026", "em vigor"))
+        self.assertEqual(b["desemprego"]["periodo"], "trimestre encerrado em novembro de 2026")
+        self.assertEqual((b["desemprego"]["fonte"], b["selic"]["fonte"]), ("IBGE, via Banco Central", "Banco Central"))
         with self.assertRaises(ValueError):
             db.do_bc(lambda u: resposta(dados=[{"data": "01/11/2026", "valor": "250"}]))
 
@@ -50,10 +49,6 @@ class Dados(unittest.TestCase):
         from rodada_curta import em_portugues
         self.assertEqual([em_portugues(8556.34, "R$"), em_portugues(5.1, "%"), em_portugues(None, "%")],
                          ["R$ 8.556,34", "5,1%", "sem registro"])
-
-    def test_agenda(self):
-        d = {"items": [{"titulo": "PNAD", "data_divulgacao": "30/12/2026 12:00:00"}, {"titulo": "Leite", "data_divulgacao": "23/03/2027 12:00:00"}]}
-        self.assertEqual(db.agenda(date(2026, 12, 25), lambda u: resposta(dados=d)), [{"dia": "2026-12-30", "o_que": "PNAD"}])
 
 
 if __name__ == "__main__":

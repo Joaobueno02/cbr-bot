@@ -32,6 +32,7 @@ from PIL import Image, ImageFilter, ImageStat
 RAIZ = Path(__file__).resolve().parent.parent
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/141.0 Safari/537.36")
+UA_WIKIMEDIA = "cbr-bot/1.0 (robo de pagina de noticias; python-requests)"  # a Wikimedia recusa navegador falso
 MAX_POR_PAGINA = 20
 # área aproximada da foto na arte (estimativa: o render ajusta pelo tamanho do texto)
 AREAS = {"feed": (1080, 880), "story": (1080, 960), "quadrado": (1080, 1080)}
@@ -39,6 +40,13 @@ PEQUENA = (1600, 1080)    # abaixo disso (largura ou altura) tenta a versão mai
 MAX_VARIANTES = 4
 LIMITE_NITIDEZ = 120      # mesmo corte do bot/conferir_design.py
 LIMITE_AMPLIACAO = 1.15   # acima disso o conferir_design dá grave
+
+
+def agente(url: str) -> str:
+    """O Wikimedia pede que robô se identifique como robô."""
+    from urllib.parse import urlsplit
+    casa = urlsplit(url).hostname or ""
+    return UA_WIKIMEDIA if casa.endswith(("wikimedia.org", "wikipedia.org")) else UA
 
 
 def nitidez(im: Image.Image, largura_exibida: int = 1080) -> float:
@@ -153,7 +161,7 @@ class Coletor(HTMLParser):
 
 def medir(url: str, referer: str) -> dict | None:
     try:
-        r = requests.get(url, headers={"User-Agent": UA, "Referer": referer}, timeout=30)
+        r = requests.get(url, headers={"User-Agent": agente(url), "Referer": referer}, timeout=30)
         r.raise_for_status()
         im = Image.open(io.BytesIO(r.content))
         im.load()
@@ -168,7 +176,7 @@ def sondar(pasta: Path) -> None:
     resultados, vistos, erros = [], set(), []
     for url in pedido.get("urls", []):
         try:
-            r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
+            r = requests.get(url, headers={"User-Agent": agente(url)}, timeout=30)
             r.raise_for_status()
         except Exception as e:
             erros.append(f"{url}: {type(e).__name__}")
