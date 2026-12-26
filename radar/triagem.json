@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-26T01:07:37Z",
- "pauta_quando": "2026-12-26T01:07:35Z",
+ "quando": "2026-12-26T02:26:44Z",
+ "pauta_quando": "2026-12-26T02:26:42Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,52 +8,78 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 12,
-  "falhas_antes": null,
-  "pedidos_hoje": 2
+  "modelo": "gemini-3.5-flash",
+  "avaliados_agora": 13,
+  "falhas_antes": "gemini-3.5-flash: ReadTimeout",
+  "pedidos_hoje": 6
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 153,
- "novos_3h": 9,
+ "total_assuntos": 139,
+ "novos_3h": 13,
  "esquentaram": 0,
  "candidatos": [
   {
-   "manchete": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
+   "manchete": "Decreto fixa salário-mínimo em R$ 1.743 a partir de 1º de janeiro",
    "secoes": [
-    "B",
-    "D-terra"
+    "B"
    ],
-   "veiculos": 65,
-   "veiculos_3h": 7,
-   "na_pauta_desde": "2026-12-25T00:09:13Z",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
-   "editoria": "roca",
+   "veiculos": 79,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-24T20:09:08Z",
+   "link": "https://www.poder360.com.br/poder-governo/perdao-de-dividas-do-mei-comeca-em-janeiro-entenda-as-regras/",
+   "editoria": "economia",
    "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "salario"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Decreto oficializa o novo valor do mínimo e afeta diretamente a classe trabalhadora.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Ônibus municipais de São Paulo têm tarifa zero neste Natal (25); gratuidade também vale no Ano Novo e no aniversário da capital",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 21,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-24T20:09:08Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-registra-366c-e-bate-novo-recorde-de-calor-nesta-sexta-25-de-natal.shtml",
+   "editoria": "economia",
+   "nota": 5,
    "esquentou": false,
    "lente": [
     "tarifa zero"
    ],
    "ia": {
-    "editoria": "politica",
+    "editoria": "gerais",
     "I": 3,
     "V": 3,
-    "P": 3,
-    "formato": "carrossel",
+    "P": 1,
+    "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Anúncios importantes de Lula sobre transporte, apostas e custo de vida.",
+    "motivo": "Tarifa zero em SP nas festas beneficia trabalhadores e o povo.",
     "soma": 6
    }
   },
   {
-   "manchete": "PJ.2.1 vira variante predominante da Covid-19 no Brasil, aponta Fiocruz",
+   "manchete": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, diz novo levantamento da Fiocruz",
    "secoes": [
     "A",
     "B"
    ],
    "veiculos": 91,
-   "veiculos_3h": 10,
+   "veiculos_3h": 7,
    "na_pauta_desde": "2026-12-25T02:08:10Z",
    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
    "editoria": "saude",
@@ -63,40 +89,40 @@
    "ia": {
     "editoria": "saude",
     "I": 3,
-    "V": 3,
+    "V": 2,
     "P": 2,
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Nova variante predominante da Covid-19 afeta a saúde pública nacional.",
-    "soma": 6
+    "motivo": "Fiocruz alerta para nova variante da Covid-19 predominante em todo o país.",
+    "soma": 5
    }
   },
   {
-   "manchete": "Licença-paternidade sobe de 5 para 10 dias e terá salário pago pelo INSS",
+   "manchete": "Desaceleração do emprego se espalha e põe freio em pedidos de demissão",
    "secoes": [
-    "B"
+    "B",
+    "C-nacional"
    ],
-   "veiculos": 11,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-24T20:09:08Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZFlMSlg3OUgtc05kbGc0c0p4WW96OF9NMDJFeDZmei1NZ2U1emFpaHNyV05JNHVQYVFFMnVOeE9zNTJkZUpRZTdDQmR5TDNva2pORFhhajZTTkRTZXFmMVc2Vm9ac2lQdUNlMFJXUW9HRVpLSmVZSENSSkRvbjU2SFJhY25aRVFPQmJpUDJxeFI?oc=5",
+   "veiculos": 3,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-26T02:26:42Z",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
    "editoria": "economia",
-   "nota": 7,
+   "nota": 4,
    "esquentou": false,
    "lente": [
-    "salario",
-    "inss"
+    "demissa"
    ],
    "ia": {
-    "editoria": "politica",
+    "editoria": "economia",
     "I": 3,
     "V": 2,
     "P": 2,
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Avanço importante em direito trabalhista e familiar, afeta milhões de pais.",
+    "motivo": "Desaceleração do emprego e medo de demissão afetam a segurança dos trabalhadores.",
     "soma": 5
    }
   },
@@ -128,50 +154,170 @@
    }
   },
   {
-   "manchete": "São Paulo pode ter novos recordes de calor nesta sexta (25) de Natal e no sábado (26)",
+   "manchete": "Datafolha: Avaliação negativa do STF recua para 40% após recorde histórico",
    "secoes": [
-    "A"
+    "B"
    ],
-   "veiculos": 5,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-24T22:03:29Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-pode-ter-novos-recordes-de-calor-nesta-sexta-25-de-natal-e-no-sabado-26.shtml",
-   "editoria": "gerais",
-   "nota": 3,
+   "veiculos": 88,
+   "veiculos_3h": 10,
+   "na_pauta_desde": "2026-12-25T13:09:16Z",
+   "link": "https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-stf-recua-para-40-apos-recorde-historico.shtml",
+   "editoria": "eleicoes",
+   "nota": 4,
    "esquentou": false,
-   "lente": []
+   "lente": [],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Datafolha registra queda na rejeição ao STF após pico histórico de impopularidade.",
+    "soma": 4
+   }
   },
   {
-   "manchete": "Governo Federal lança concurso com salário de R$ 17,7 mil, provas em Goiânia e vagas para quem tem diploma em qualquer área",
+   "manchete": "Gonet pede retorno imediato de Fachin ao comando do caso Banco Master; entenda",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 54,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-26T00:28:10Z",
+   "link": "https://www.gazetadopovo.com.br/republica/gonet-nao-cita-lei-ou-constituicao-para-justificar-saida-de-mendonca-do-caso-master/",
+   "editoria": "politica",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "master",
+    "banco"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Disputa no STF sobre o comando das investigações do escândalo do Banco Master.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Milei prevê fim da inflação argentina, mas país está em recessão",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 13,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-25T20:08:08Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-diz-que-preve-fim-inevitavel-da-inflacao-na-argentina.shtml",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "milei"
+   ],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Contradição econômica na Argentina afeta debate sobre austeridade.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Servidores públicos federais pedem investigação em seu próprio plano de saúde que investiu no Banco Master",
    "secoes": [
     "C-nacional"
    ],
    "veiculos": 1,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-26T01:07:35Z",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSzJleEFMdTU4WkxFTUxJN1Qtd050NVJoSHZKS0F3TGZrYmF2OHQ5aEF3Z2pHbWxMbTZtekZDUE5EUGpmYWlKQkdyZjZfS3VHT0RnWVBDWU1tYWlDNDc3NXRaazl4VHdfREpmR1RreVkzSm0wYnhKYjRKaC1vSnN0Ty14eGFSVDVacU5IY2NSUmlYTEs2ZC1ac0JhMnFMVWFsNUlzTnRaenRETmFvWDBGaGJmTmJISnNKWDFNTVU5Z0V0anlNeHRUTnlLWklwaElFZjdlN3hhSGpTeVRGVXVKUE5GT2ZoOE9rZ21z?oc=5",
-   "editoria": "politica",
-   "nota": 3,
+   "na_pauta_desde": "2026-12-26T02:26:42Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTNMQ0VUdHFuanlsZE5ETERLZzRtZ0xYUHVhdXZVbXJNc1FMbzdjaEZOeDFMMjM3N0t0NUc5Sy1xSjl2QUFKdHpiUnA3cTFzNGREMjRmVWhvSW1qU1ZtTFBrX3dQRWhscV9FQnJoMVhMWXZ1VVhBWmVrME5EWXoxSEx6TUUxMUZaTnRIT2JOQ0s5STJITVVlcktZakw3ZXVGSzE1NzFtbW8xZTczSFpqSkhPZTdhOHhlcnFhMU1WUFNvbGFBNzNHZXR3NNIB0AFBVV95cUxQWGt0YkNYSDQ4M19qRFpyei02VEF1Z2JKZUtNTzJVZFdlWDBLTVdtQ2c4NnBYY3lMVHBQMDZvVHlhWXQ1ZWJhXzE4dlRvQndaT0pxMDJmakRLZDdVZmFsUkZaSlVRaDdjckM5Q2RLemJwdzVhaUUxbjFlUkJPZFlDcVpjOUd6a1FpOThUNldPT2Z2aTE5UFZjdTlRdjZUYkZzSnFXWlVmMExLWlRhRkpEbVlka0xyVDVjNlM4d1pxTmduR3JMUnRpaVZEUFR0b3h0?oc=5",
+   "editoria": "saude",
+   "nota": 4,
    "esquentou": false,
    "lente": [
-    "salario",
-    "vagas"
-   ]
+    "master",
+    "banco"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "Acusação de irregularidade financeira sem conclusão oficial",
+    "motivo": "Servidores exigem apuração sobre investimento de seu plano de saúde no Banco Master.",
+    "soma": 4
+   }
   },
   {
-   "manchete": "Quanto deveria ser o salário mínimo para sustentar uma família de 4 pessoas no Brasil, segundo o Dieese",
+   "manchete": "Alerta vermelho de calor atinge 2.257 cidades; veja sinais de insolação",
    "secoes": [
-    "C-pesquisa"
+    "A"
    ],
    "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-26T00:28:10Z",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQkpNblYwcHdJcnNoVUZ6eXpMTUJNeFZkZ2ZBaXk1WTBxcnNFNkNDU0FEZzN4c3U3TWJSem9aWFpaZVFrNzVldG9qdlRmNS11WkhxdVY5MnhDMTBkbmt5UVAzYUVEWjhaUlhQV01WRWlJRkJoaktaVWZPMEkxQnd2X2FMa1dSOEZmaTc2cVVzeE1uSWlFTzVsVHpLMEJhd2hzWnAtc1hTVlFQbGNESGJGUGtrODUyUlRkb0VEZ3VuM2IwMWxEMm5aVE5hdHFKWkVkbDY0?oc=5",
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-25T22:00:13Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFltUDAtQzdra2NickdoRjI0cHNydjVTNWNoMjRIaGg2Rk42Y3NYaGd6RDhlbm14QnNlTXFlY3B2T1ZsMDlmWjN6bGpSaXFrcmIwV3QwbEpRQmVGZnFhck1Beks4V3J0WnhaYk9lVG9sQ25NUDllbk1SZVE4YktHbXRoS0R5WXdJbHcyZk9Hdm5uVkt6aVR3SUUyYzBmSm8tRDFySUlucFF4NUhxVXhr?oc=5",
+   "editoria": "gerais",
+   "nota": 1,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Onda de calor afeta milhões, mas o post original contém erro no texto.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Aluguel caro no Rio afasta morador de perto da praia",
+   "secoes": [
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-26T02:26:42Z",
+   "link": "https://c-level.folha.uol.com.br/negocios/2026/12/aluguel-caro-no-rio-afasta-morador-de-perto-da-praia.shtml",
    "editoria": "economia",
    "nota": 3,
    "esquentou": false,
    "lente": [
-    "salario"
+    "aluguel"
+   ]
+  },
+  {
+   "manchete": "No Pará, fumaça se espalha por cidades que ficam a 300 km dos focos das queimadas",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2026-12-26T02:26:42Z",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/no-para-fumaca-se-espalha-por-cidades-que-ficam-a-300-km-dos-focos-das-queimadas.ghtml",
+   "editoria": "gerais",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "queimada"
    ]
   },
   {
@@ -183,22 +329,6 @@
    "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-26T00:28:10Z",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnAzMGZ5NnF4clNXaG93eW1Ea25JcHk0SVBQV0RFSm5JallFdGh3NFQ4bS1MVHZTOXoyNG9lQ0tiUUJqVGZCRVdFMEtxRzE4Q3c0NUxkYUhoWHJOSkwxcE5uaGRoaF84V2s5dldDX0tHdjVwMmlQTFpfVzJINU9OSEVNby1YOFZobmE0SjI5YUtaQ21BeThmQUdpQ1p2eUVEQldRWWxFWjhyeFJGX2lnd2hHLTBEWXFNU3FWcXN30gHMAUFVX3lxTE1JcEpUbFVHTzVFaWFrd1ZwdGdZaWhYNzVVVVhBdl9HcVl4ZmJ5QTdyT3d0S0dEbDB3bTA4eU5SWWdrQ1laUnFRTmhrY2lQLTVGQU9FaDY5NndzUlFnWjJGNXZCN3JzTmFZMDJDWkJhdGJOT25NTV90ei1UbEU1YUNFeGpvWURKemlpOFFRZi0yNXFDVkl0eFVzem5UQ1lfN0lZX19yQ2NaR1d0Szl0dFRKWDRMWjlOblpacW9xMXJsUnZjX0RjeWlBVWJBaA?oc=5",
-   "editoria": "roca",
-   "nota": 3,
-   "esquentou": false,
-   "lente": [
-    "fome"
-   ]
-  },
-  {
-   "manchete": "Natal Sem Fome distribui mais de 100 toneladas de alimentos em São Sebastião do Passé",
-   "secoes": [
-    "D-terra"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-26T00:28:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmJHSy1hdjVCd3RWN2ZHNXMwVzdHTGJ2SW16TVNvY0JqdkctY3V4MExmaHVLWkhBMG5YN2VWMUJ3Z3RmeW1MU3NnMjBoX1hKNmpyc0txMHZPd0NxODZoOWZnVzlja2tpMWIxakdmb2R5b3pPUHU2bDBsd0pSZE1nM1NSTmlPZG51M1pLWEJaMUxEX1Q2S0JkWmlTcDlDUGs2TjlCYlpyeFdTMG9PR2ZlRFBSWXJUNmJpTzk1cVFzY0Q?oc=5",
    "editoria": "roca",
    "nota": 3,
    "esquentou": false,
@@ -223,17 +353,46 @@
    ]
   },
   {
+   "manchete": "Quanto deveria ser o salário mínimo para sustentar uma família de 4 pessoas no Brasil, segundo o Dieese",
+   "secoes": [
+    "C-pesquisa"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-26T00:28:10Z",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQkpNblYwcHdJcnNoVUZ6eXpMTUJNeFZkZ2ZBaXk1WTBxcnNFNkNDU0FEZzN4c3U3TWJSem9aWFpaZVFrNzVldG9qdlRmNS11WkhxdVY5MnhDMTBkbmt5UVAzYUVEWjhaUlhQV01WRWlJRkJoaktaVWZPMEkxQnd2X2FMa1dSOEZmaTc2cVVzeE1uSWlFTzVsVHpLMEJhd2hzWnAtc1hTVlFQbGNESGJGUGtrODUyUlRkb0VEZ3VuM2IwMWxEMm5aVE5hdHFKWkVkbDY0?oc=5",
+   "editoria": "economia",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "salario"
+   ]
+  },
+  {
    "manchete": "Justiça dá 12 horas para Sabesp normalizar abastecimento de água em Botucatu (SP)",
    "secoes": [
     "A",
-    "B",
     "C-nacional"
    ],
-   "veiculos": 3,
+   "veiculos": 2,
    "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-26T00:28:10Z",
-   "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/justica-da-12-horas-para-sabesp-normalizar-abastecimento-de-agua-em-botucatu-sp.shtml",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-da-12-horas-para-sabesp-normalizar-abastecimento-de-agua-em-botucatu-sp.shtml",
    "editoria": "gerais",
+   "nota": 2,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Novos ministros de Lula: 18 de 41 pastas definidas antes da posse",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-26T02:26:42Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQV9tY0VveW9nMUd4R2pHNnFsT2hDTnFsTnlDY1FGSTF1VWZUeFhUWktlenNvbHJHazJxWnIwWlNTREQ2UGxzQWhBZEp5eDBBZGlHdmNHN05VdHZQUFI3ZWRwNUV2YnFWNUcwZGVpWm9kN01ocmlwa0UzMUNvbl85Yl9wQ3FTN1dNbVlVcnQ0OFdTOEVGMzNhQkFCZUU5X2NLN2FGTkRTdTJTM3RGS3lkU2tBb0JMOUk?oc=5",
+   "editoria": "politica",
    "nota": 2,
    "esquentou": false,
    "lente": []
@@ -244,7 +403,7 @@
     "A"
    ],
    "veiculos": 1,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-26T00:28:10Z",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0NXZHMwc0JRbjNzLXhGU3NiTnJTMFpsR3BkNWRiYUVTN0VvN2FMS2lfTThNQnAtNlFQcV9jOEhaVDFLSHRHUmlYSUJGZ0Q5STFyWGZkcVZHOVZNMnJKM0VuZzNpR3VlU0pvbUZNS2QteW1QNlVFcGJQV0lieUlGYnBRdnFPRFNVLVVsNkM3R1oxVmQyb3F5MmUweUpGbTZsT3J5SmM3ZVBrUEs2Smp4SERJX1ZlWGY3OUHSAb8BQVVfeXFMUDJTcE04NE5icFFWZ1M2ZEJtMHNGZHhSY2gwNnhXWGVyd3VZRE5memdEOWRuRTB4aDdiNTdSY2dGUUgtNkRpTVpBUWlJS1N4a09CNFhZcEVxYWY2OWtaTTVmVWdWWFgxVXluU1dFUUpZY2RRYlFGVmxqanBMVHFDTnR5UEtRdnVZZUVWOVhFTFp2Nm93dGwweFVidnU1Z19hbHBXVmlDWWx5OUNBQTJZQW1tUmtkdkJISG1JMUUwMGM?oc=5",
    "editoria": "gerais",
@@ -279,59 +438,13 @@
    "nota": 1,
    "esquentou": false,
    "lente": []
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": null,
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 0,
-   "veiculos_3h": 0,
-   "na_pauta_desde": null,
-   "link": null,
-   "editoria": "gerais",
-   "nota": 1,
-   "esquentou": false,
-   "lente": []
   }
  ],
  "rebaixados": [
   {
-   "manchete": "PGR propõe excluir quatro ministros de eventual sorteio para novo relator do caso Master",
-   "veiculos": 66,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-26T00:28:10Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "politica",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Bastidores judiciais e manobras da PGR no caso Master.",
-    "soma": 3
-   }
-  },
-  {
    "manchete": "Fachin diz que pedido da PGR para reassumir relatoria do Master será analisado com \"rigor jurídico\"",
-   "veiculos": 34,
-   "veiculos_3h": 5,
+   "veiculos": 29,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-25T16:41:58Z",
    "esquentou": false,
    "ia": {
@@ -347,27 +460,27 @@
    }
   },
   {
-   "manchete": "Ministério da Saúde alerta que 95% dos idosos e gestantes estão com vacina contra covid-19 atrasada",
-   "veiculos": 10,
+   "manchete": "Natal Sem Fome leva mais de 100 toneladas de alimentos a São Sebastião do Passé",
+   "veiculos": 2,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-26T01:07:35Z",
+   "na_pauta_desde": "2026-12-26T00:28:10Z",
    "esquentou": false,
    "ia": {
-    "editoria": "saude",
-    "I": 2,
-    "V": 1,
+    "editoria": "roca",
+    "I": 1,
+    "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Baixa cobertura vacinal em grupos de risco alertada pelo Ministério.",
+    "motivo": "Ação comunitária de combate à fome na Bahia mobiliza volume expressivo de alimentos.",
     "soma": 3
    }
   },
   {
    "manchete": "Cesta Básica Nacional Soberana & Horas do Salário Mínimo 2027 (ICST-27 #126) — DATAX 3.0",
    "veiculos": 1,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2026-12-26T01:07:35Z",
    "esquentou": false,
    "ia": {
@@ -402,8 +515,8 @@
   },
   {
    "manchete": "Brasil envia missão humanitária ao Paraguai após enchentes históricas",
-   "veiculos": 19,
-   "veiculos_3h": 18,
+   "veiculos": 22,
+   "veiculos_3h": 20,
    "na_pauta_desde": "2026-12-26T00:28:10Z",
    "esquentou": false,
    "ia": {
@@ -419,27 +532,27 @@
    }
   },
   {
-   "manchete": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
-   "veiculos": 15,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-25T15:07:04Z",
-   "esquentou": false,
+   "manchete": "Mendoza y Santa Cruz eliminaron las Paso y ya son cuatro las provincias que no tendrán primarias",
+   "veiculos": 8,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-25T23:09:07Z",
+   "esquentou": true,
    "ia": {
-    "editoria": "politica",
+    "editoria": "america_latina",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Mudança em cargo de comunicação de governo.",
+    "motivo": "Fim das primárias em províncias argentinas tem baixo impacto para o leitor brasileiro.",
     "soma": 2
    }
   },
   {
-   "manchete": "Milei dice que inflación en Argentina \"cae\" y anticipa \"el año más importante de la historia\"",
-   "veiculos": 2,
-   "veiculos_3h": 1,
+   "manchete": "Brasil envía una misión humanitaria a Paraguay por las inundaciones",
+   "veiculos": 4,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2026-12-26T00:28:10Z",
    "esquentou": false,
    "ia": {
@@ -450,7 +563,43 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Declaração de Milei sobre economia argentina.",
+    "motivo": "Ajuda humanitária ao Paraguai reflete solidariedade, mas tem baixo alcance político local.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Trindade e Tobago corta relações com Cuba após mais de 50 anos e Havana acusa \"submissão total\" aos EUA",
+   "veiculos": 5,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-25T09:32:56Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Trindade e Tobago corta relações com Cuba.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Javier Milei busca suavizar su discurso tras su año más complicado y con la mirada puesta en la campaña de 2027",
+   "veiculos": 4,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-25T11:10:32Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Mudança de tom de Milei visando eleição distante tem baixo apelo imediato.",
     "soma": 2
    }
   },
@@ -471,27 +620,30 @@
     "motivo": "Exposição cultural quilombola, baixa repercussão imediata.",
     "soma": 2
    }
-  },
-  {
-   "manchete": "Cuba não tem petróleo, diz Trump ao comparar ilha com Venezuela",
-   "veiculos": 9,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-25T00:09:13Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 1,
-    "V": 1,
-    "P": 0,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Declaração isolada de Trump sobre política externa.",
-    "soma": 2
-   }
   }
  ],
  "obrigatorios": [
+  {
+   "manchete": "Incêndio em casa de repouso deixa ao menos 13 mortos em SC",
+   "secoes": [
+    "A",
+    "B",
+    "C-nacional"
+   ],
+   "veiculos": 16,
+   "veiculos_3h": 15,
+   "na_pauta_desde": "2026-12-26T01:07:35Z",
+   "link": "https://mais.uol.com.br/v/17435339",
+   "editoria": null,
+   "nota": null,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-26T00:53:49Z",
+    "legenda": "Uma tragédia marcou a noite de Natal em Santa Catarina. Nesta sexta-feira (25), um incêndio devastou uma instituição de acolhimento de idosos em Porto Belo, no ",
+    "link": "https://www.instagram.com/p/DhZHAv2Ad0p/"
+   },
+   "triagem": "fora: crime ou tragedia (mortos)"
+  },
   {
    "manchete": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
    "secoes": [
@@ -531,32 +683,13 @@
    "triagem": "fora: entretenimento (bbb)"
   },
   {
-   "manchete": "Seu Jorge lança versão de música de Roberto Carlos: 'Enorme alegria'",
-   "secoes": [
-    "A"
-   ],
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-26T00:28:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0NXZHMwc0JRbjNzLXhGU3NiTnJTMFpsR3BkNWRiYUVTN0VvN2FMS2lfTThNQnAtNlFQcV9jOEhaVDFLSHRHUmlYSUJGZ0Q5STFyWGZkcVZHOVZNMnJKM0VuZzNpR3VlU0pvbUZNS2QteW1QNlVFcGJQV0lieUlGYnBRdnFPRFNVLVVsNkM3R1oxVmQyb3F5MmUweUpGbTZsT3J5SmM3ZVBrUEs2Smp4SERJX1ZlWGY3OUHSAb8BQVVfeXFMUDJTcE04NE5icFFWZ1M2ZEJtMHNGZHhSY2gwNnhXWGVyd3VZRE5memdEOWRuRTB4aDdiNTdSY2dGUUgtNkRpTVpBUWlJS1N4a09CNFhZcEVxYWY2OWtaTTVmVWdWWFgxVXluU1dFUUpZY2RRYlFGVmxqanBMVHFDTnR5UEtRdnVZZUVWOVhFTFp2Nm93dGwweFVidnU1Z19hbHBXVmlDWWx5OUNBQTJZQW1tUmtkdkJISG1JMUUwMGM?oc=5",
-   "editoria": "gerais",
-   "nota": 1,
-   "parceiro": {
-    "perfil": "brasilforadacaverna",
-    "quando": "2026-12-25T22:58:38Z",
-    "legenda": "Seu Jorge - seujorge preparou uma surpresa para o público nesta véspera de Natal. À meia-noite de quinta-feira (24), o artista lançou sua versão de “As Curvas d",
-    "link": "https://www.instagram.com/p/DhY5xMLhXZc/"
-   },
-   "triagem": "candidato"
-  },
-  {
-   "manchete": "PJ.2.1 vira variante predominante da Covid-19 no Brasil, aponta Fiocruz",
+   "manchete": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, diz novo levantamento da Fiocruz",
    "secoes": [
     "A",
     "B"
    ],
    "veiculos": 91,
-   "veiculos_3h": 10,
+   "veiculos_3h": 7,
    "na_pauta_desde": "2026-12-25T02:08:10Z",
    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
    "editoria": "saude",
@@ -570,16 +703,35 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "Lula anuncia tarifa zero no transporte público para fins de semana a partir de 2027",
+   "manchete": "Seu Jorge lança versão de música de Roberto Carlos: 'Enorme alegria'",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-26T00:28:10Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0NXZHMwc0JRbjNzLXhGU3NiTnJTMFpsR3BkNWRiYUVTN0VvN2FMS2lfTThNQnAtNlFQcV9jOEhaVDFLSHRHUmlYSUJGZ0Q5STFyWGZkcVZHOVZNMnJKM0VuZzNpR3VlU0pvbUZNS2QteW1QNlVFcGJQV0lieUlGYnBRdnFPRFNVLVVsNkM3R1oxVmQyb3F5MmUweUpGbTZsT3J5SmM3ZVBrUEs2Smp4SERJX1ZlWGY3OUHSAb8BQVVfeXFMUDJTcE04NE5icFFWZ1M2ZEJtMHNGZHhSY2gwNnhXWGVyd3VZRE5memdEOWRuRTB4aDdiNTdSY2dGUUgtNkRpTVpBUWlJS1N4a09CNFhZcEVxYWY2OWtaTTVmVWdWWFgxVXluU1dFUUpZY2RRYlFGVmxqanBMVHFDTnR5UEtRdnVZZUVWOVhFTFp2Nm93dGwweFVidnU1Z19hbHBXVmlDWWx5OUNBQTJZQW1tUmtkdkJISG1JMUUwMGM?oc=5",
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2026-12-25T22:58:38Z",
+    "legenda": "Seu Jorge - seujorge preparou uma surpresa para o público nesta véspera de Natal. À meia-noite de quinta-feira (24), o artista lançou sua versão de “As Curvas d",
+    "link": "https://www.instagram.com/p/DhY5xMLhXZc/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Lula promete tarifa zero no transporte público aos fins de semana em 2027",
    "secoes": [
     "A",
     "B",
     "D-terra"
    ],
-   "veiculos": 45,
+   "veiculos": 95,
    "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-25T00:09:13Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYS1tV1U1Z1R0aGpENFZvUW1qUTE0Z3dHZjRMYUluZ1ladm01Um5GNHF0cGFGcUhteFo0czFrbnRaS19rallXdTJCbHZKdmNhVDFXSm9KcWgwbkt1a2NNbTFfWEJZU09NV1pNN21KcS1xZXRIZXViN0k0NTBmMXU4ZmVURjU4YlZnU3NR?oc=5",
+   "link": "https://jornalggn.com.br/politica/em-mensagem-de-natal-lula-comemora-fim-da-escala-6x1/",
    "editoria": "roca",
    "nota": 8,
    "parceiro": {
@@ -588,19 +740,19 @@
     "legenda": "No pronunciamento de Natal, em cadeia nacional na noite de ontem (24), o presidente Lula anunciou que pretende implantar a tarifa zero no transporte público — ô",
     "link": "https://www.instagram.com/p/DhYHUsFhavg/"
    },
-   "triagem": "candidato"
+   "triagem": "repetido (20261224-2215-lula-tarifa-zero-2027)"
   },
   {
-   "manchete": "Planalto afirma que segurança para a posse de Lula está garantida",
+   "manchete": "Novos ministros de Lula: 18 de 41 pastas definidas antes da posse",
    "secoes": [
     "A"
    ],
    "veiculos": 1,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2026-12-25T22:00:13Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOHZ2OWdVVUVNM084YjdpU3FEeVo2MVc3bU5fOVdBYjNhTzVEbVZmZlJQU3NMcVRqRHZxby0zb2h0TjJfcWdBdDRtTGl3Y1AyQmUyQTFSRElVQ2ZhRkhqclFydmVUTWxLNkdWWnowX3djd0lMZ3dzRDdybjlJelFBRDdkYXhzSVRkWFBHSHZPdnMyNXBRTGZ4VHMxMXJMQXV6?oc=5",
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-26T02:26:42Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQV9tY0VveW9nMUd4R2pHNnFsT2hDTnFsTnlDY1FGSTF1VWZUeFhUWktlenNvbHJHazJxWnIwWlNTREQ2UGxzQWhBZEp5eDBBZGlHdmNHN05VdHZQUFI3ZWRwNUV2YnFWNUcwZGVpWm9kN01ocmlwa0UzMUNvbl85Yl9wQ3FTN1dNbVlVcnQ0OFdTOEVGMzNhQkFCZUU5X2NLN2FGTkRTdTJTM3RGS3lkU2tBb0JMOUk?oc=5",
    "editoria": "politica",
-   "nota": 3,
+   "nota": 2,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-25T20:00:35Z",
@@ -610,16 +762,16 @@
    "triagem": "candidato"
   },
   {
-   "manchete": "São Paulo pode ter novos recordes de calor nesta sexta (25) de Natal e no sábado (26)",
+   "manchete": "Alerta vermelho de calor atinge 2.257 cidades; veja sinais de insolação",
    "secoes": [
     "A"
    ],
-   "veiculos": 5,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-24T22:03:29Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-pode-ter-novos-recordes-de-calor-nesta-sexta-25-de-natal-e-no-sabado-26.shtml",
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2026-12-25T22:00:13Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFltUDAtQzdra2NickdoRjI0cHNydjVTNWNoMjRIaGg2Rk42Y3NYaGd6RDhlbm14QnNlTXFlY3B2T1ZsMDlmWjN6bGpSaXFrcmIwV3QwbEpRQmVGZnFhck1Beks4V3J0WnhaYk9lVG9sQ25NUDllbk1SZVE4YktHbXRoS0R5WXdJbHcyZk9Hdm5uVkt6aVR3SUUyYzBmSm8tRDFySUlucFF4NUhxVXhr?oc=5",
    "editoria": "gerais",
-   "nota": 3,
+   "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
     "quando": "2026-12-25T15:40:11Z",
@@ -632,13 +784,12 @@
    "manchete": "Justiça dá 12 horas para Sabesp normalizar abastecimento de água em Botucatu (SP)",
    "secoes": [
     "A",
-    "B",
     "C-nacional"
    ],
-   "veiculos": 3,
+   "veiculos": 2,
    "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-26T00:28:10Z",
-   "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/justica-da-12-horas-para-sabesp-normalizar-abastecimento-de-agua-em-botucatu-sp.shtml",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-da-12-horas-para-sabesp-normalizar-abastecimento-de-agua-em-botucatu-sp.shtml",
    "editoria": "gerais",
    "nota": 2,
    "parceiro": {
@@ -681,9 +832,9 @@
    "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
-    "quando": "2026-12-25T22:47:16Z",
-    "legenda": "POESIA 📖 Manuel Bandeira (1886–1968) é um dos maiores poetas da língua portuguesa: recifense, voz central do modernismo brasileiro, fez poesia do cotidiano — da",
-    "link": "https://www.instagram.com/p/DhY4bcnBnRO/"
+    "quando": "2026-12-25T17:12:31Z",
+    "legenda": "FOTO HISTÓRICA 📷 A Garota de Ipanema no verão de 1965. Helô Pinheiro tinha 17 anos quando, a caminho do mar, passava em frente ao Bar Veloso, em Ipanema. Da mes",
+    "link": "https://www.instagram.com/p/DhYSJSDBj9H/"
    },
    "triagem": "candidato"
   },
@@ -700,9 +851,9 @@
    "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
-    "quando": "2026-12-25T17:12:31Z",
-    "legenda": "FOTO HISTÓRICA 📷 A Garota de Ipanema no verão de 1965. Helô Pinheiro tinha 17 anos quando, a caminho do mar, passava em frente ao Bar Veloso, em Ipanema. Da mes",
-    "link": "https://www.instagram.com/p/DhYSJSDBj9H/"
+    "quando": "2026-12-25T14:31:29Z",
+    "legenda": "FOTO HISTÓRICA 📷 O menino e a árvore de Natal. Na manhã de 8 de novembro de 2021, Gabriel Silva - gabrielsilvaofcc, na época com apenas 12 anos, revirava o Lixã",
+    "link": "https://www.instagram.com/p/DhX_dShhbyx/"
    },
    "triagem": "candidato"
   },
@@ -738,73 +889,73 @@
    "nota": 1,
    "parceiro": {
     "perfil": "brasilforadacaverna",
-    "quando": "2026-12-25T14:31:29Z",
-    "legenda": "FOTO HISTÓRICA 📷 O menino e a árvore de Natal. Na manhã de 8 de novembro de 2021, Gabriel Silva - gabrielsilvaofcc, na época com apenas 12 anos, revirava o Lixã",
-    "link": "https://www.instagram.com/p/DhX_dShhbyx/"
+    "quando": "2026-12-25T22:47:16Z",
+    "legenda": "POESIA 📖 Manuel Bandeira (1886–1968) é um dos maiores poetas da língua portuguesa: recifense, voz central do modernismo brasileiro, fez poesia do cotidiano — da",
+    "link": "https://www.instagram.com/p/DhY4bcnBnRO/"
    },
    "triagem": "candidato"
   }
  ],
  "descartados_mais_quentes": [
   {
-   "manchete": "Datafolha: reprovação do Congresso sobe para 32% e apenas 20% dos brasileiros aprovam desempenho dos parlamentares",
-   "veiculos": 45,
-   "veiculos_3h": 3,
-   "motivo": "repetido (20261225-2115-datafolha-congresso-32)"
+   "manchete": "Lula promete tarifa zero no transporte público aos fins de semana em 2027",
+   "veiculos": 95,
+   "veiculos_3h": 5,
+   "motivo": "repetido (20261224-2215-lula-tarifa-zero-2027)"
   },
   {
-   "manchete": "Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
-   "veiculos": 33,
-   "veiculos_3h": 12,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Itamaraty repudia declarações dos EUA sobre uso da força contra Cuba",
-   "veiculos": 32,
-   "veiculos_3h": 3,
-   "motivo": "repetido (20261223-2330-itamaraty-eua-cuba)"
-  },
-  {
-   "manchete": "Trump diz que decide nas próximas semanas se ataca Cuba",
-   "veiculos": 30,
-   "veiculos_3h": 3,
-   "motivo": "repetido (20261224-1915-trump-cuba-semanas)"
-  },
-  {
-   "manchete": "São Paulo chega a 36,6ºC e tem o Natal mais quente já registrado; Belo Horizonte também bate recorde",
-   "veiculos": 24,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Ucrânia diz que ataques russos deixaram dois mortos durante 1° cessar-fogo de fim de ano",
-   "veiculos": 24,
-   "veiculos_3h": 2,
+   "manchete": "Dois mortos na Ucrânia enquanto Moscovo e Kiev trocam acusações de violações da trégua de Natal",
+   "veiculos": 60,
+   "veiculos_3h": 15,
    "motivo": "fora: crime ou tragedia (mortos)"
   },
   {
-   "manchete": "Atendimentos médicos aumentam 31% no Rio de Janeiro durante onda de calor",
+   "manchete": "Sobe para 64 o número de mortos em enxurrada de lama no sudeste do Peru",
    "veiculos": 23,
-   "veiculos_3h": 9,
-   "motivo": "sem editoria"
+   "veiculos_3h": 6,
+   "motivo": "fora: crime ou tragedia (mortos)"
   },
   {
    "manchete": "Lula tem 6 mulheres confirmadas para novo governo, mas total deve ficar abaixo de 2023",
    "veiculos": 23,
-   "veiculos_3h": 3,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Sobe para 64 o número de mortos em enxurrada de lama no sudeste do Peru",
+   "manchete": "Harry Potter estreia nova série neste Natal; saiba como e onde assistir",
    "veiculos": 22,
    "veiculos_3h": 2,
-   "motivo": "fora: crime ou tragedia (mortos)"
+   "motivo": "fora: entretenimento (serie)"
   },
   {
    "manchete": "Israel fecha embaixada e consulado no Brasil após ataque ao Irã",
    "veiculos": 19,
-   "veiculos_3h": 9,
+   "veiculos_3h": 2,
    "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Finlândia diz que objeto abatido pelo país seria um míssil de cruzeiro russo",
+   "veiculos": 18,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Incêndio em casa de repouso deixa ao menos 13 mortos em SC",
+   "veiculos": 16,
+   "veiculos_3h": 15,
+   "motivo": "fora: crime ou tragedia (mortos)"
+  },
+  {
+   "manchete": "Previsão do tempo para Rio de Janeiro hoje: alerta de grande perigo de onda de calor e temperaturas estáveis",
+   "veiculos": 16,
+   "veiculos_3h": 5,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Papa León XIV: \"Que la paz de la Navidad se difunda hoy en todo el mundo\"",
+   "veiculos": 15,
+   "veiculos_3h": 2,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   }
  ]
 }
