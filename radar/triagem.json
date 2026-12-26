@@ -1,20 +1,21 @@
 {
- "quando": "2026-12-26T15:46:13Z",
- "pauta_quando": "2026-12-26T15:46:12Z",
+ "quando": "2026-12-26T15:55:19Z",
+ "pauta_quando": "2026-12-26T15:55:18Z",
  "ok": true,
  "erro": null,
- "metodo": "regras",
+ "metodo": "regras + gemini",
  "ia": {
   "ia": "gemini",
-  "ok": false,
-  "erro": "Gemini: gemini-3.5-flash: ReadTimeout | gemini-3.5-flash: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-flash-latest: HTTP 503 This model is currently experiencing high",
-  "modelo": null,
-  "avaliados_agora": 0,
-  "pedidos_hoje": 19
+  "ok": true,
+  "erro": null,
+  "modelo": "gemini-3.5-flash-lite",
+  "avaliados_agora": 17,
+  "falhas_antes": null,
+  "pedidos_hoje": 20
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 136,
- "novos_3h": 8,
+ "total_assuntos": 143,
+ "novos_3h": 10,
  "esquentaram": 2,
  "candidatos": [
   {
@@ -23,14 +24,15 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 45,
-   "veiculos_3h": 27,
+   "veiculos": 69,
+   "veiculos_3h": 39,
    "na_pauta_desde": "2026-12-26T02:26:42Z",
-   "link": "https://www.gazetadopovo.com.br/mundo/passageiros-de-cruzeiro-avistam-navio-de-guerra-dos-eua-perto-da-costa-de-cuba/",
+   "link": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
    "editoria": "america_latina",
    "nota": 5,
    "esquentou": false,
    "lente": [],
+   "outras_manchetes": 1,
    "ia": {
     "editoria": "america_latina",
     "I": 3,
@@ -44,29 +46,39 @@
    }
   },
   {
-   "manchete": "Salário mínimo sobe para R$ 1.743 e SC negocia novo piso regional",
+   "manchete": "Lula oficializa salário mínimo de R$ 1.743 a partir de janeiro de 2027",
    "secoes": [
     "B"
    ],
-   "veiculos": 19,
-   "veiculos_3h": 2,
+   "veiculos": 46,
+   "veiculos_3h": 10,
    "na_pauta_desde": "2026-12-26T02:40:31Z",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNjFUaGhpRzg3VkFka1RiYVVpTU55ejgwd1VpVWxBZjFFS3Vjd0NHYzd2eEs0TVM2WWRHVF9xV2VDY1M5MlcwZVhuSC1GY3VsYURwQVNSWmpZM1pteEJ5NWxJQTJjbUh5RTQxVEN4QVZ1ZVB0eGZOYjNoeVBjTjdFUlBhRGJ1amVIVjhhbzV4dUU1TEptQmU0SA?oc=5",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/walter-porto/2026/12/conheca-livros-que-devem-ser-destaques-no-brasil-em-2027.shtml",
    "editoria": "economia",
-   "nota": 7,
+   "nota": 6,
    "esquentou": false,
    "lente": [
-    "salario",
-    "piso"
-   ]
+    "salario"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 3,
+    "P": 3,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Salário mínimo afeta diretamente a vida e o bolso da classe trabalhadora.",
+    "soma": 6
+   }
   },
   {
    "manchete": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
    "secoes": [
     "B"
    ],
-   "veiculos": 68,
-   "veiculos_3h": 24,
+   "veiculos": 81,
+   "veiculos_3h": 28,
    "na_pauta_desde": "2026-12-25T16:41:58Z",
    "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
    "editoria": "politica",
@@ -74,24 +86,72 @@
    "esquentou": false,
    "lente": [
     "master"
-   ]
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Caso Master envolve corrupção de alto nível e atrai forte interesse.",
+    "soma": 6
+   }
   },
   {
-   "manchete": "Decreto de Lula fixa mínimo em R$ 1.743 e leva reajuste de 7,5% a aposentados, BPC e MEI",
+   "manchete": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
    "secoes": [
-    "B"
+    "B",
+    "D-terra"
    ],
-   "veiculos": 24,
-   "veiculos_3h": 10,
-   "na_pauta_desde": "2026-12-26T02:40:31Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY1ZfV0JfdnNscDhyMkJCb24wc2pfQkwxelVUandlWXN0MEZkM0xqNGxTMXA3eVlpZTM1NGFsWEZ6M0I2Zm1oNXZkZE5XUktHaVFMYnlOSnR3XzkxZWFWbUNzR3hYd2VTbTlseE5mTmhlT2EzM0hncUUxR3k2cEtGaTZmczZxdkRQSlNFNWUycFhyTUU2TVZud3hnTTV5LTJ2YnhSeEFWT2Jwcm85d3U1elZFbWlGZ0RNb3hsX1h2c1RLNUxEeEN5MQ?oc=5",
-   "editoria": "politica",
+   "veiculos": 49,
+   "veiculos_3h": 9,
+   "na_pauta_desde": "2026-12-26T14:09:59Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-o-fim-das-bets-no-brasil-impactou-a-vida-de-apostadores.shtml",
+   "editoria": "roca",
    "nota": 6,
    "esquentou": false,
    "lente": [
-    "aposentad",
-    "reajuste"
-   ]
+    "6x1"
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Medidas de grande impacto popular como fim da escala 6x1 e bets.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Cuba instala sirenes e prepara tropas diante de possível ataque dos EUA",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 4,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-26T14:09:59Z",
+   "link": "https://www.diariodocentrodomundo.com.br/cuba-instala-sirenes-tropas-possivel-ofensiva-eua/",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 3,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Agressão imperialista e ameaça militar a Cuba.",
+    "soma": 5
+   }
   },
   {
    "manchete": "Brasil envia missão humanitária ao Paraguai após enchentes históricas",
@@ -99,7 +159,7 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 45,
+   "veiculos": 47,
    "veiculos_3h": 15,
    "na_pauta_desde": "2026-12-26T00:28:10Z",
    "link": "https://www.cartacapital.com.br/politica/brasil-envia-ajuda-humanitaria-ao-paraguai-apos-enchentes/",
@@ -125,7 +185,7 @@
     "B"
    ],
    "veiculos": 14,
-   "veiculos_3h": 9,
+   "veiculos_3h": 10,
    "na_pauta_desde": "2026-12-26T09:08:10Z",
    "link": "https://www.diariodocentrodomundo.com.br/pl-assume-divida-campanha-flavio-bolsonaro-duda-lima/",
    "editoria": "eleicoes",
@@ -152,8 +212,8 @@
    "secoes": [
     "B"
    ],
-   "veiculos": 13,
-   "veiculos_3h": 7,
+   "veiculos": 15,
+   "veiculos_3h": 8,
    "na_pauta_desde": "2026-12-26T09:08:10Z",
    "link": "https://www.telesurtv.net/incendio-residencia-ancianos-brasil-fallecidos/",
    "editoria": "gerais",
@@ -175,51 +235,30 @@
    }
   },
   {
-   "manchete": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 47,
-   "veiculos_3h": 8,
-   "na_pauta_desde": "2026-12-26T14:09:59Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-o-fim-das-bets-no-brasil-impactou-a-vida-de-apostadores.shtml",
-   "editoria": "economia",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "6x1"
-   ]
-  },
-  {
-   "manchete": "Rio Paraguai bate recorde em Assunção após chuvas mortais do El Niño",
+   "manchete": "Rafael Fonteles anuncia nomeação de mais de 2 mil aprovados em concursos da Saúde e Educação",
    "secoes": [
     "B",
-    "D-america_latina"
+    "C-nacional"
    ],
-   "veiculos": 11,
-   "veiculos_3h": 7,
-   "na_pauta_desde": "2026-12-25T18:07:42Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQmpJOGtvMk93Z0ZiWFd3dEtyUmp0T3RxdWJYc0c5cy0zS1VNWjZBcTF3Z2Y0aHZCXzc3UGRmNEJKbGhWN3N5Zk9scHJqam9rQ25TYy1fNkpjNXZFNEJqMm9RVDFqY1g5ZjJXeXJ5R1ZITndBSjVBLUVGTXFTenM5NFZwYTJZaGVWR1ZIUDY1Smp1QUl0aG52bjZxbFA4VFVBUk9lZS0yOHhzTE5aUEI0OVdR0gG2AUFVX3lxTFA4a0gwRlVuSnh6MzNnTDBnRXg2eVIxbUFocy13cDdvZWlRNHZKQUpmVlh6Y2lxalFvRm13OXZHQmFJQ0h3VTMtVV9icV9SYXNLVlpNSVhFeU5HdGtLRXBJb29nQ2lPeEVsejd2ZEZCU01pd0NaV2NKX3REcWVEdjNMSGtBdTZSUmdBMzZ1Zmd4N0NSSmFaUWUwNHMwQ2lRdGMwY2h0alVfQVl2T09SSHpId3hZdkhR?oc=5",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "'Ele é um verdadeiro herói', diz familiar de idosa salva de incêndio por vizinho em SC",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 9,
+   "veiculos": 6,
    "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-26T13:08:26Z",
-   "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/ele-e-um-verdadeiro-heroi-diz-familiar-de-idosa-salva-de-incendio-por-vizinho-em-sc.shtml",
-   "editoria": "gerais",
-   "nota": 5,
+   "na_pauta_desde": "2026-12-26T14:09:59Z",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVy1uUER5QUdfN0k0MzJsNFVKMGp4ZzNURUVBWG5ZSXludE04VVgtaHNmckdacEVNb1Nmc2xDbm9VMVNNVEZXd1F3c3JXZjVDVzVKX0tzc2xHSnVWaTdSX1NTaGNDR0ptLU16LTBKTUM4cnoxRExocXF3d3BkM251anNSTFhDZ9IBlAFBVV95cUxOUFZZSVBzTjFJZGFDbVZNU1VBVDd1M2VQQTI5LTZzZkppanpyMnpWVko2dXlfaVRvUjNnVjBwdjBpSzQyRF9td3VPY3p0c1RtejV2cEJ1Q0M5Q3VrcElmYkg1SExIZzllY0x0Q3VnVTU1M1h5Q1cxWUF2NXkwV0xKSWM2X1pGcWJ4TDE0X0tRNFpOejdT?oc=5",
+   "editoria": "saude",
+   "nota": 4,
    "esquentou": false,
-   "lente": [
-    "incendio"
-   ]
+   "lente": [],
+   "ia": {
+    "editoria": null,
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Nomeação de aprovados em concursos fortalece serviços públicos.",
+    "soma": 4
+   }
   },
   {
    "manchete": "Caso Master: Fachin não decide sobre afastamento de Mendonça e dá prazo para ele se manifestar",
@@ -227,8 +266,8 @@
     "B",
     "C-nacional"
    ],
-   "veiculos": 7,
-   "veiculos_3h": 6,
+   "veiculos": 6,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2026-12-26T15:46:12Z",
    "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/26/caso-master-fachin-nao-decide-sobre-afastamento-de-mendonca-e-da-prazo-para-ele-se-manifestar.htm",
    "editoria": "politica",
@@ -236,43 +275,47 @@
    "esquentou": false,
    "lente": [
     "master"
-   ]
+   ],
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Desdobramento institucional do Caso Master no STF.",
+    "soma": 4
+   }
   },
   {
-   "manchete": "Datafolha: 32% avaliam Congresso como ruim ou péssimo",
+   "manchete": "Anvisa proíbe venda de alvejante, esmaltes e finalizador de cabelo; veja quais são",
    "secoes": [
     "B"
    ],
    "veiculos": 20,
-   "veiculos_3h": 10,
-   "na_pauta_desde": "2026-12-25T13:09:16Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml",
-   "editoria": "eleicoes",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
-   "manchete": "Homem que resgatou idosos de incêndio em asilo de SC tem 26% do corpo queimado",
-   "secoes": [
-    "B",
-    "C-nacional"
-   ],
-   "veiculos": 3,
    "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-26T15:46:12Z",
-   "link": "https://www.brasil247.com/sul/homem-que-resgatou-idosos-de-incendio-em-asilo-de-sc-tem-26-do-corpo-queimado/",
-   "editoria": "gerais",
+   "na_pauta_desde": "2026-12-26T02:40:31Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEZULXZqRkFFUWpMaHAwQ1R5LTdFQUJJVlZyejZBbEZRLUxYNHdEUlRJaE5LNVNXRk1PQS0tX0JzNGxkSFFXZ0pvdlhSV1pIYVB1ampNM2lpTllwaldUUW9MaV83cDNXd0Z2M0RfeXRDbzlIV1Y4SGpDOGFTUjhHTHpOdnhfdk1naVhPUTNUOE5jb0NaZUtMRDgxbUtreG1sZl9rc2F6aDVsU2tqR3MzYXBMWmcwQdIBuwFBVV95cUxQYm9OOTNhSUxIU1R2ekp3RlNXaWU2SVM3bVd6T0FTVjhnQzhQdmY5dThlYnVlV1l2cjZKeGk1c3dnNDVQSExyWGNzVEhuT0stMXh0UG9LS0xRczZERVIzTkl6cnhWckZES0oyV2VWVDZOS1F1dTJrOG5STm9CbVN2VlVjSzBTQS04cGZDWVV0U24yRFphQ1FDMGJCUGE5M0g3cThlM0swX01FQ0N2bk5Gcnk5REZuaWgyZkZj?oc=5",
+   "editoria": "saude",
    "nota": 4,
    "esquentou": false,
-   "lente": [
-    "incendio"
-   ]
+   "lente": [],
+   "ia": {
+    "editoria": "saude",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Proibição da Anvisa atinge produtos de consumo comum.",
+    "soma": 4
+   }
   },
   {
    "manchete": "Arnaldo Jardim defende seguro rural obrigatório para acesso ao Plano Safra",
    "secoes": [
-    "B",
     "C-nacional",
     "D-terra"
    ],
@@ -286,20 +329,6 @@
    "lente": []
   },
   {
-   "manchete": "Anvisa proíbe venda de alvejante, esmaltes e finalizador de cabelo; veja quais são",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 19,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-26T02:40:31Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEZULXZqRkFFUWpMaHAwQ1R5LTdFQUJJVlZyejZBbEZRLUxYNHdEUlRJaE5LNVNXRk1PQS0tX0JzNGxkSFFXZ0pvdlhSV1pIYVB1ampNM2lpTllwaldUUW9MaV83cDNXd0Z2M0RfeXRDbzlIV1Y4SGpDOGFTUjhHTHpOdnhfdk1naVhPUTNUOE5jb0NaZUtMRDgxbUtreG1sZl9rc2F6aDVsU2tqR3MzYXBMWmcwQdIBuwFBVV95cUxQYm9OOTNhSUxIU1R2ekp3RlNXaWU2SVM3bVd6T0FTVjhnQzhQdmY5dThlYnVlV1l2cjZKeGk1c3dnNDVQSExyWGNzVEhuT0stMXh0UG9LS0xRczZERVIzTkl6cnhWckZES0oyV2VWVDZOS1F1dTJrOG5STm9CbVN2VlVjSzBTQS04cGZDWVV0U24yRFphQ1FDMGJCUGE5M0g3cThlM0swX01FQ0N2bk5Gcnk5REZuaWgyZkZj?oc=5",
-   "editoria": "saude",
-   "nota": 4,
-   "esquentou": false,
-   "lente": []
-  },
-  {
    "manchete": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
    "secoes": [
     "D-america_latina"
@@ -308,22 +337,6 @@
    "veiculos_3h": 2,
    "na_pauta_desde": "2026-12-26T15:46:12Z",
    "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "trump"
-   ]
-  },
-  {
-   "manchete": "Trump decidirá en \"las próximas dos semanas\" si ordena acción militar en Cuba",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-26T10:37:40Z",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xeWVVT0N0cmYtd2ZDZ002VGdBOFR0TGpEM0hHbnR1S3pIN0RIblNuQXpHQzRpb2p6eXRrSXRSVE9sYTYzOGtrYTJiUnM5VVlkdno2RWtLLVZtRkNGN3BScllfMTBOX2w1a2FfVWJoUGpERFhfdzR5N9IBjAFBVV95cUxOS2lqbkVQSVpBTUtFTTBDbk5nVG80UVRyTVJkUFNsSUdQalF5TWo3OW9XT0w2Q0dIQnIwU0F3ZHhhS2RHdFRFOVM3NGI3VDBUMWlzN3JZamE1OTBiUWp3QjdFSVlZMjFVY0JDYU43RWlnNlpxOUJIS3gwcE1maGFpTHl5dm52bGl1SWdqOA?oc=5",
    "editoria": "america_latina",
    "nota": 4,
    "esquentou": false,
@@ -348,81 +361,167 @@
    ]
   },
   {
-   "manchete": "Não é só Lisboa. Bragança também enfrenta greve e lixo acumula nas ruas",
+   "manchete": "Ceará Sem Fome: 1.300 cozinhas e 130 mil refeições por dia",
    "secoes": [
-    "C-nacional"
+    "D-terra"
    ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2026-12-26T15:46:12Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUWxyYU1fdVV3Unl3VVpHNGJyUS1uOFBxX3NpNlRoMHpSck9xNnVvMlY3Q1hvUll0QnQ2Q05fUXF3YjlzNTRCQWpHUFdaOENiQTRtVHRoZGNsX0FIeFdMRnVsaC1MUE5meHRzeko2bHJJTFh2emc4TUJmSjNSLUk1cnF2bmt0Rl9zTm1rZU9ObERDQk5zbndqTmNwOGQtaHZ0WU5pRUJPbGJtQ0lwbUlfdEJ0eFNVN3hSMXc?oc=5",
-   "editoria": "economia",
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-26T15:55:18Z",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVDViYVA5TVhwS1dzZ0xCaFYxTmYtVHVpSnRRYUs3UGZ4WU9TNmhoTDF6NGVud0dEamJMdGNTbXU1dks3YmszMzh5VVJOVVh3NzdYVkNPcXdNTzhwYnp3QUtuaXhlM1V4Rk8teTZSY19oM2ItXzNia3ZKQzVqM3BwczFybTFoQQ?oc=5",
+   "editoria": "roca",
    "nota": 3,
    "esquentou": false,
    "lente": [
-    "greve"
+    "fome"
    ]
   },
   {
-   "manchete": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC",
+   "manchete": "Uma iguana mergulha no mar gelado para almoçar, e nos anos de fome o corpo dela faz o que parecia erro de medida",
    "secoes": [
-    "C-nacional"
+    "D-terra"
    ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
+   "veiculos": 1,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2026-12-26T15:09:50Z",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml",
-   "editoria": "gerais",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSWVhUUc1YmttbzZnWEp6amIzcXpjRVhPUlVPODRIcEx6eVhZVzZ5OUplR252VEJUdTdRMWFIcFJhSng5bzJVTTVzcTh4QWJuQUxlbE1oMkQ3X1dJT0wxMW1Ma0VkMmQ1bVcwNS1sWEFKeFhoZ2JZOTJVbkNrb0VyQ29OdG5XMTJuelhlNUgtdGh0QXZEN1MzUDI0OENfNnRJLTBsTHMtWmE0Vm1ZUlNjRnVSbVRXT21hd3BCZE0xQ0pmSC1SR3hjbDduTXp1WXRDTnotZTNzanJka1p1SG1xVG9MSjJFUXc?oc=5",
+   "editoria": "roca",
    "nota": 3,
    "esquentou": false,
    "lente": [
-    "incendio"
+    "fome"
+   ]
+  },
+  {
+   "manchete": "Famílias do Afeganistão vendem filhas para não morrerem de fome",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-26T14:09:59Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3dteV9jVVF6UU80MWlWb1BOYXRQYk9JZTlHbk9hMjJ0LVN5ZkxEdEdEa19qMjQ2SVJoRGFLZFhWbDkyZUtBQ25kcWlJRUl3dzM3UVU5VURIaGpDa3Z2UUJYajN3M3NjSFB4ZXI3ekZlZElMVFVTVTdpcHd4bjB2YUFYX3RSd3RkNTBkSE5JUGxzYTRCRDFWLThoT2ktUk9MWXFTdEFrUlRnUQ?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "fome"
+   ]
+  },
+  {
+   "manchete": "Cultura: Mostra reúne ofícios quilombolas no Rio Exposição Entre Mares, Rios e Florestas fica até agosto de 2027 no Museu do Folclore, no Catete, com entrada gratuita, informa a Agência Brasil.",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2026-12-26T15:09:50Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVA4dFlQcUtha1NmbXMzbVZZdDBHcXV2cVN5QTFhUWNVUVg1SmJWd3NKSkZhNDFvSDVDaGNkZl95dlF5SmxfZkhJVkxzbkVCQjVTSFV5cHVDc2ZCTWdwRGFVWVliUXlKajdYUmhLU3RRVlg1cjkyTkJDc1lKeE5RMXVVaEV3MERENmRVVEUwWjB2MGxH?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "quilombola"
    ]
   }
  ],
  "rebaixados": [
   {
-   "manchete": "Rafael Fonteles anuncia nomeação de mais de 2 mil aprovados em concursos da Saúde e Educação",
-   "veiculos": 6,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2026-12-26T14:09:59Z",
+   "manchete": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias útei",
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-26T09:08:10Z",
    "esquentou": false,
    "ia": {
-    "editoria": "politica",
+    "editoria": "economia",
     "I": 2,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Nomeação de aprovados em concursos públicos.",
+    "motivo": "Mudança técnica no calendário de pagamento do Bolsa Família.",
     "soma": 3
    }
   },
   {
-   "manchete": "Peça sobre Keynes reflete inquietação que levou ao fim da escala 6x1 no Brasil",
+   "manchete": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC",
    "veiculos": 3,
    "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-26T13:08:26Z",
+   "na_pauta_desde": "2026-12-26T15:09:50Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Promessa governamental de fiscalização após tragédia.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Agricultura familiar de MT movimenta R$ 120 milhões em crédito rural e recebe 150 tratores",
+   "veiculos": 3,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-26T15:09:50Z",
    "esquentou": false,
    "ia": {
     "editoria": "roca",
+    "I": 2,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Investimento em crédito e maquinário para agricultura familiar.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Rio Paraguai bate recorde em Assunção após chuvas mortais do El Niño",
+   "veiculos": 11,
+   "veiculos_3h": 8,
+   "na_pauta_desde": "2026-12-25T18:07:42Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Conexão cultural com a luta pelo fim da escala 6x1.",
+    "motivo": "Enchente em outro país com menor impacto direto no Brasil.",
     "soma": 2
    }
   },
   {
-   "manchete": "De Mar del Plata a Miami: Brasil, México y Canadá frente a Trump",
-   "veiculos": 4,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2026-12-26T09:08:10Z",
+   "manchete": "Incêndio em SC: autoridades buscam origem do fogo; cilindros de oxigênio podem ter acelerado chamas, dizem bombeiros",
+   "veiculos": 6,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2026-12-26T14:09:59Z",
    "esquentou": false,
+   "ia": {
+    "editoria": "gerais",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Desdobramentos técnicos do incêndio em SC.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Bolívia prende dois juízes após decisão que beneficiou suspeitos do PCC",
+   "veiculos": 5,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-26T09:08:10Z",
+   "esquentou": true,
    "ia": {
     "editoria": "america_latina",
     "I": 1,
@@ -431,15 +530,33 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Análise de relações continentais frente às políticas dos EUA.",
+    "motivo": "Prisão de juízes na Bolívia repercute pouco no Brasil.",
     "soma": 2
    }
   },
   {
-   "manchete": "Ministro Padilha alerta para pico de calor extremo neste Natal e orienta que população se proteja",
-   "veiculos": 14,
+   "manchete": "Alckmin diz que não há decisão sobre tranferir Coaf para Segurança Pública: 'Normalmente fica na Fazenda ou no Banco Central'",
+   "veiculos": 3,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2026-12-26T15:55:18Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "politica",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Declaração de Alckmin sobre estrutura administrativa.",
+    "soma": 2
+   }
+  },
+  {
+   "manchete": "Cerca de 15 pessoas passam mal após refeição no Hospital Tarcísio Maia, em Mossoró",
+   "veiculos": 7,
    "veiculos_3h": 5,
-   "na_pauta_desde": "2026-12-25T15:07:04Z",
+   "na_pauta_desde": "2026-12-26T15:09:50Z",
    "esquentou": false,
    "ia": {
     "editoria": "saude",
@@ -449,102 +566,90 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Alerta de saúde pública para onda de calor.",
+    "motivo": "Problema sanitário em hospital.",
     "soma": 2
    }
   },
   {
-   "manchete": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
-   "veiculos": 86,
-   "veiculos_3h": 26,
-   "na_pauta_desde": "2026-12-25T13:09:16Z",
+   "manchete": "Vizinho que ajudou a salvar idosos em incêndio está internado com 26% do corpo queimado",
+   "veiculos": 4,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2026-12-26T15:46:12Z",
    "esquentou": false,
    "ia": {
-    "editoria": "politica",
-    "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": true,
-    "risco": "",
-    "motivo": "Já publicado anteriormente sobre reprovação do Congresso.",
-    "soma": 6
-   }
-  },
-  {
-   "manchete": "Buque militar de Estados Unidos con helicópteros es avistado frente a las costas de Cuba, informa ‘NTN24’",
-   "veiculos": 9,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2026-12-26T02:26:42Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 3,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": true,
-    "risco": "",
-    "motivo": "Fato já coberto nas postagens anteriores sobre Cuba.",
-    "soma": 5
-   }
-  },
-  {
-   "manchete": "Roupa Nova anuncia aposentadoria: 'Chegou a hora de descansar'",
-   "veiculos": 59,
-   "veiculos_3h": 42,
-   "na_pauta_desde": "2026-12-26T12:09:52Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "fora",
-    "I": 0,
-    "V": 0,
+    "editoria": "gerais",
+    "I": 1,
+    "V": 1,
     "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Aposentadoria de banda de música é pauta de entretenimento, sem relevância política.",
-    "soma": 0
+    "motivo": "Atualização sobre estado de saúde de vizinho em incêndio.",
+    "soma": 2
    }
   },
   {
-   "manchete": "Contentores cheios e lixo nas ruas devido à greve em cinco concelhos de Bragança",
-   "veiculos": 4,
-   "veiculos_3h": 2,
+   "manchete": "Incêndio atinge loja de motos elétricas no Padre Eustáquio, em BH",
+   "veiculos": 3,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2026-12-26T15:09:50Z",
    "esquentou": false,
    "ia": {
-    "editoria": "fora",
-    "I": 0,
-    "V": 0,
+    "editoria": "gerais",
+    "I": 1,
+    "V": 1,
     "P": 0,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Notícia municipal de Portugal sem efeito no Brasil.",
-    "soma": 0
+    "motivo": "Incidente local sem vítimas ou repercussão política.",
+    "soma": 2
    }
   }
  ],
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
+   "manchete": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+   "veiculos": 71,
+   "veiculos_3h": 8,
+   "motivo": "sem editoria"
+  },
+  {
    "manchete": "Ucrânia e Rússia denunciam violações horas antes do fim da trégua de Natal",
-   "veiculos": 52,
-   "veiculos_3h": 19,
+   "veiculos": 50,
+   "veiculos_3h": 20,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
+   "manchete": "At least 13 dead in fire at retirement home in southern Brazil",
+   "veiculos": 41,
+   "veiculos_3h": 7,
+   "motivo": "fora: crime ou tragedia (dead)"
+  },
+  {
    "manchete": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
-   "veiculos": 38,
+   "veiculos": 40,
    "veiculos_3h": 8,
    "motivo": "fora: crime ou tragedia (mortos)"
   },
   {
    "manchete": "Incêndio em casa de repouso deixa 13 mortos na noite de Natal em SC",
-   "veiculos": 35,
-   "veiculos_3h": 19,
+   "veiculos": 39,
+   "veiculos_3h": 18,
    "motivo": "fora: crime ou tragedia (mortos)"
+  },
+  {
+   "manchete": "Lula deve anunciar restante do ministério na Live do Exército neste sábado",
+   "veiculos": 31,
+   "veiculos_3h": 15,
+   "motivo": "sem editoria"
+  },
+  {
+   "manchete": "'Temos que vistoriar casas de repouso do país', diz Lula após tragédia em SC",
+   "veiculos": 27,
+   "veiculos_3h": 26,
+   "motivo": "sem editoria"
   },
   {
    "manchete": "Dos provincias más confirmaron que no tendrán PASO en 2027 y ya son cuatro los distritos que las suspendieron",
@@ -553,39 +658,15 @@
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Trump diz que sancionará lei contra acesso da China a chips de IA, e Pequim promete reagir",
-   "veiculos": 26,
-   "veiculos_3h": 4,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "'Temos que vistoriar casas de repouso do país', diz Lula após tragédia em SC",
-   "veiculos": 21,
-   "veiculos_3h": 20,
-   "motivo": "sem editoria"
-  },
-  {
    "manchete": "São Paulo registra 36,6°C e tem Natal mais quente desde 1943",
-   "veiculos": 19,
-   "veiculos_3h": 6,
+   "veiculos": 27,
+   "veiculos_3h": 7,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Lula adia anúncio de ministros para dia do ano novo: 'Se não começo ano com notícia velha'",
-   "veiculos": 18,
-   "veiculos_3h": 17,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Governo brasileiro fecha contrato de R$ 45 milhões com empresa israelense após saída de Netanyahu",
-   "veiculos": 18,
-   "veiculos_3h": 2,
-   "motivo": "sem editoria"
-  },
-  {
-   "manchete": "Lula divulgará novos ministros em live neste sábado",
-   "veiculos": 15,
-   "veiculos_3h": 9,
+   "manchete": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+   "veiculos": 20,
+   "veiculos_3h": 8,
    "motivo": "sem editoria"
   }
  ]
