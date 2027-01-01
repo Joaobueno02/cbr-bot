@@ -1,0 +1,55 @@
+name: Radar de notícias e parceiros
+
+on:
+  schedule:
+    - cron: "50 0-2,9-23 * * *"   # de hora em hora, das 6h50 às 23h50 (Brasília), antes das rodadas
+    - cron: "20 0-2,9-23 * * *"   # meia hora depois: só manchetes, sem gastar chamadas do Instagram
+  workflow_dispatch:
+
+concurrency:
+  group: radar-cbr
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    # Segredos ficam no ambiente "producao". Em Settings > Environments, só a main pode usar.
+    environment:
+      name: producao
+      deployment: false
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Dependências
+        run: pip install -r requirements-leve.txt
+      - name: Radar de manchetes
+        run: python bot/radar.py
+      # triagem: regras (sem IA) + nota do Gemini (API grátis do AI Studio) e pré-apuração dos 3 melhores.
+      # Grava radar/triagem.json, que a rodada do Claude lê primeiro. Sem a chave, fica só a regra;
+      # com erro, a rodada usa a pauta.md como antes; o radar não cai.
+      - name: Triagem da pauta (regras + Gemini)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python bot/triagem.py || echo "triagem falhou; a rodada usa a pauta.md"
+      - name: Números de bolso (DIEESE e Banco Central)
+        run: python bot/dados_bolso.py || echo "números de bolso falharam; o radar segue"
+      # o feed da BFC e da Luz (radar/parceiros.json) agora é lido a cada 20 min pelo alertas.yml
+      - name: Trava anti-vazamento e commit
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          git config user.name "cbr-bot"
+          git config user.email "cbr-bot@users.noreply.github.com"
+          git add radar
+          [ -z "$(git diff --cached --name-only)" ] && { echo "nada mudou"; exit 0; }
+          python bot/checar_vazamento.py $(git diff --cached --name-only)
+          git commit -m "radar $(date -u +%FT%TZ)"
+          bash bot/empurrar.sh
