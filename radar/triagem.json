@@ -1,6 +1,6 @@
 {
- "quando": "2027-01-02T16:26:57Z",
- "pauta_quando": "2027-01-02T16:26:56Z",
+ "quando": "2027-01-02T16:37:47Z",
+ "pauta_quando": "2027-01-02T16:37:46Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,49 +9,76 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 13,
+  "avaliados_agora": 5,
   "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
-  "pedidos_hoje": 14
+  "pedidos_hoje": 16
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 147,
- "novos_3h": 8,
- "esquentaram": 0,
+ "total_assuntos": 149,
+ "novos_3h": 9,
+ "esquentaram": 1,
  "candidatos": [
   {
-   "manchete": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+   "manchete": "Novas regras para MEI e aposentadoria entram em vigor nesta sexta-feira (01)",
    "secoes": [
     "B"
    ],
-   "veiculos": 89,
-   "veiculos_3h": 24,
-   "na_pauta_desde": "2027-01-01T21:09:04Z",
+   "veiculos": 99,
+   "veiculos_3h": 27,
+   "na_pauta_desde": "2027-01-01T16:24:57Z",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/reajuste-de-beneficio-do-inss-acima-do-minimo-sera-conhecido-no-dia-12.shtml",
    "editoria": "economia",
    "nota": 5,
-   "esquentou": false,
+   "esquentou": true,
    "lente": [
-    "salario"
+    "aposentad"
    ],
    "ia": {
-    "editoria": "politica",
+    "editoria": "economia",
     "I": 3,
     "V": 3,
     "P": 2,
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Direito trabalhista inédito para pais e famílias.",
+    "motivo": "Novas regras previdenciárias e fiscais afetam diretamente autônomos e futuros aposentados.",
     "soma": 6
    }
   },
   {
-   "manchete": "Presidente Lula veta proteção contra cortes em verbas de universidades e institutos federais",
+   "manchete": "Salário mínimo será de R$ 1.743 a partir desta sexta (1º), com alta de 7,52%",
    "secoes": [
     "B"
    ],
-   "veiculos": 49,
+   "veiculos": 26,
    "veiculos_3h": 6,
+   "na_pauta_desde": "2027-01-01T21:09:04Z",
+   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/primeiro-eclipse-de-2027-acontece-em-6-de-fevereiro-veja-o-calendario",
+   "editoria": "economia",
+   "nota": 6,
+   "esquentou": false,
+   "lente": [
+    "salario"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Atinge o bolso de milhões de trabalhadores e aposentados diretamente.",
+    "soma": 6
+   }
+  },
+  {
+   "manchete": "Lula veta proteção de verbas de universidades e institutos federais contra cortes",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 47,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2027-01-01T15:09:03Z",
    "link": "https://www.gazetadopovo.com.br/republica/lula-contraria-o-pt-e-veta-protecao-de-verbas-para-universidades-contra-bloqueio/",
    "editoria": "educacao",
@@ -68,7 +95,7 @@
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Veto de Lula em verbas de universidades mobiliza a base.",
+    "motivo": "Veto de verbas para universidades públicas gera forte conflito e atinge serviços.",
     "soma": 6
    }
   },
@@ -100,33 +127,6 @@
    }
   },
   {
-   "manchete": "Novas regras para MEI e aposentadoria entram em vigor nesta sexta-feira (01)",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 18,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2027-01-02T01:11:30Z",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWDJqeGVDc1d5Zng2Sm5uUUk4TkpNS1lCTkRSTHpRc2pOZ3pyQUJuUnV3RUNmeW0wOXp1b3RYRnIwaFYxaFE1bk9hdmpIWUhRQ0N4elA3RkJTOW1hdExWTElKRUs2NzlMZ194eUJtMndBc2w2RFpxRTg4b1FCX3A0elAtUzdudTNqQkRLcVNrVXcxVjBDNnhPdy1OYzdIakxLUV94cUE0M2JQUmh6N1JyVUw3bi0yTUlTQ1lxNEFFLVN6Sk9MbUZPQXpvS2hWSU1qeXM3bVVlQWlTSFI5dGlv0gHuAUFVX3lxTE9WMnFtbFlsRHVDcUt3QTRyN09zM2ZtNUZBQ053Z0hKaW5wZWdUUEVuYkFIX1Z0OGthZHctSWlPUk5VUGI3cVpieDJzdGNCUkl4Mi1aRGR3MFpPcEV2ZkxZdTFWMFktTjU0cDRGVHF6MFhodVRkOUNrUWQwVEZSTEdZRmFMNUlWeG82YXhval82djFKb2RSOTVuYko1NFBOcmplcUxraEQ4X09NdFU5QldQNDF5M2F4Ylc2VXJjZDl6aXM5QVJqcWNubGoxeGFlMnJwMFdOeS04NDBLRTl4UVRFYl9aWENuSEMwMmo4MlE?oc=5",
-   "editoria": "economia",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "aposentad"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Mudanças no MEI e aposentadoria afetam trabalhadores informais.",
-    "soma": 5
-   }
-  },
-  {
    "manchete": "Cesta básica terá imposto zero em 2027",
    "secoes": [
     "D-terra"
@@ -154,69 +154,14 @@
    }
   },
   {
-   "manchete": "Axel Kicillof viajará a Brasil para participar de la asunción de Lula en medio de la tensión entre Milei y el gobierno brasileño",
-   "secoes": [
-    "B",
-    "D-america_latina"
-   ],
-   "veiculos": 9,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2027-01-01T10:07:50Z",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTkdmUi02S2JpZ3pURHBqajI5RjhCWGp6S1NPSENMaTBRdFFkUUZlZTJQWE5HTkJuLVhhZUtHckN2aEpYbm5qUHNuNXZCbGg2UllTc2Q4MzZjeUxXYnZMekR5ajNDLXpNbmlfMnBKNFFPYjBpRzMzWjZmSUN5R05TLUZQY296MWc3a2NmTHQ3c3RibEtZNVZiVlJMLTdqTzMtUlJvUG9lWVdnUXk0MnRSa05sWGFhMG9WQzRBeDYtbDZtc2NpZDE4OXFSb0kyVVBlcjRWTDFHV1VfQTJWdm9mMjRuR3NEUTVxdXNyQzZIUTRnbkFDVlE?oc=5",
-   "editoria": "america_latina",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Tensões geopolíticas e posse presidencial na região.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Venezuela: um ano após a queda de Maduro, ‘vivemos como pobres em um país de ricos’",
-   "secoes": [
-    "B",
-    "C-internacional",
-    "D-america_latina"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2027-01-02T14:24:23Z",
-   "link": "https://www.rfi.fr/br/am%C3%A9ricas/20270102-venezuela-um-ano-ap%C3%B3s-a-queda-de-maduro-vivemos-como-pobres-em-um-pa%C3%ADs-de-ricos",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "checar premissas e contexto político da fonte",
-    "motivo": "Debate sobre situação econômica venezuelana e impactos na vida da população pobre.",
-    "soma": 4
-   }
-  },
-  {
    "manchete": "Cuba reconhece que fabricava drones ‘defensivos’ em instalação bombardeada pelos EUA",
    "secoes": [
     "D-america_latina"
    ],
-   "veiculos": 20,
+   "veiculos": 29,
    "veiculos_3h": 1,
    "na_pauta_desde": "2027-01-01T16:24:57Z",
-   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/cuba-reconhece-programa-de-drones-para-defesa-mas-nega-ameaca-aos-eua.shtml",
+   "link": "https://www.gazetadopovo.com.br/mundo/cuba-mostra-drones-em-empresa-militar-bombardeada-e-diz-que-sao-defensivos-inteligencia-dos-eua-ve-ameaca/",
    "editoria": "america_latina",
    "nota": 5,
    "esquentou": false,
@@ -230,6 +175,60 @@
     "repetido": false,
     "risco": "",
     "motivo": "Atualização sobre o conflito envolvendo os EUA e Cuba.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Por qué Trump vuelve a atacar Irán y por qué ahora, días después del operativo contra Cuba",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 4,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-02T15:12:27Z",
+   "link": "https://www.bbc.com/mundo/articles/cqkggx83wzljo?at_medium=RSS&at_campaign=rss",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "trump"
+   ],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Ameaças e ações imperialistas dos EUA contra o Irã.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Axel Kicillof viajará a Brasil para participar de la asunción de Lula en medio de la tensión entre Milei y el gobierno brasileño",
+   "secoes": [
+    "C-internacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-02T16:37:46Z",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTkdmUi02S2JpZ3pURHBqajI5RjhCWGp6S1NPSENMaTBRdFFkUUZlZTJQWE5HTkJuLVhhZUtHckN2aEpYbm5qUHNuNXZCbGg2UllTc2Q4MzZjeUxXYnZMekR5ajNDLXpNbmlfMnBKNFFPYjBpRzMzWjZmSUN5R05TLUZQY296MWc3a2NmTHQ3c3RibEtZNVZiVlJMLTdqTzMtUlJvUG9lWVdnUXk0MnRSa05sWGFhMG9WQzRBeDYtbDZtc2NpZDE4OXFSb0kyVVBlcjRWTDFHV1VfQTJWdm9mMjRuR3NEUTVxdXNyQzZIUTRnbkFDVlE?oc=5",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [
+    "milei"
+   ],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Tensões geopolíticas e posse presidencial na região.",
     "soma": 4
    }
   },
@@ -267,8 +266,8 @@
     "B",
     "D-america_latina"
    ],
-   "veiculos": 13,
-   "veiculos_3h": 4,
+   "veiculos": 15,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2027-01-01T12:13:38Z",
    "link": "https://g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
    "editoria": "america_latina",
@@ -288,14 +287,39 @@
    }
   },
   {
-   "manchete": "NA PRÓXIMA TERÇA-FEIRA HÁ MANIFESTAÇÃO E GREVE NO HOSPITAL DISTRITAL DE SANTARÉM",
+   "manchete": "Cuba reconoce que fabricaba drones aéreos y navales en la instalación bombardeada por EE. UU.",
+   "secoes": [
+    "D-america_latina"
+   ],
+   "veiculos": 19,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-01T16:24:57Z",
+   "link": "https://www.jornada.com.mx/2027/01/02/mundo/015n1mun?partner=rss",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Cuba reconhece fabricação de drones após ataque dos EUA.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Sindicato convoca assembleia com BR7 para discutir greve em São Bernardo",
    "secoes": [
     "C-nacional"
    ],
    "veiculos": 2,
    "veiculos_3h": 2,
-   "na_pauta_desde": "2027-01-02T16:26:56Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzJQbmRXbHhpbWg3Vi1reHhuV1M3b3U3dFlRQjRPZHRlOWxGU25BMUNEYlZLa3NJdEdJNE12Yzl6TXUtVEdNT0lFdUtzOG1qcXR3bmVIV2p6cXdWbmp5dHF6YklzUWUyUnpoZnBaZUtaVEdPbHVZU1Zyc05PcG9WXzJRQXRrUGplQUQxODFGbVZvMjlhU29uTklXbnpSbXA0LV9MUmhuVmJadmRDeHJj?oc=5",
+   "na_pauta_desde": "2027-01-02T16:37:46Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFUzUm5sZ0hZbHRaZTVTVVNHeHVYR3RxUjlkcC1UNkhQYzBNM0p4S3NHZ2JhNmYwV2Fta3RxVTI5ZGJMZU5qNmtkbGlJRkI1OV9FTjdtb1hvTS02MkxURDFaTnR4SzdDb09pVXI2VXVnaUF6dnhTc1gxNW5Na3RCNFRqX21uRXVZRGpJOF9HNEJZVjFaZ3QxZndXalJ0TU1rTFBjZERBN0RYRVl2NzdVRGktZw?oc=5",
    "editoria": "economia",
    "nota": 3,
    "esquentou": false,
@@ -443,8 +467,8 @@
   },
   {
    "manchete": "Presidente do STF propõe reunião da Comissão de Regimento para buscar consenso sobre propostas de alteração regimental",
-   "veiculos": 38,
-   "veiculos_3h": 26,
+   "veiculos": 39,
+   "veiculos_3h": 28,
    "na_pauta_desde": "2027-01-02T12:15:31Z",
    "esquentou": true,
    "ia": {
@@ -460,9 +484,27 @@
    }
   },
   {
+   "manchete": "Kicillof asistirá a la asunción de Lula: qué otros dirigentes de la oposición concurrirán",
+   "veiculos": 30,
+   "veiculos_3h": 5,
+   "na_pauta_desde": "2027-01-02T16:37:46Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Visita internacional de oposição argentina à posse de Lula tem impacto limitado.",
+    "soma": 2
+   }
+  },
+  {
    "manchete": "Alguns benefícios do INSS não exigem biometria até junho de 2027. Saiba quais",
-   "veiculos": 12,
-   "veiculos_3h": 4,
+   "veiculos": 13,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2027-01-02T14:24:23Z",
    "esquentou": true,
    "ia": {
@@ -480,8 +522,8 @@
   {
    "manchete": "OPERAÇÃO POSSE PRESIDENCIAL: PRF coordena escolta de autoridades e reforça a segurança nas rodovias federais de acesso ao DF",
    "veiculos": 6,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2027-01-01T10:07:50Z",
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2027-01-02T16:37:46Z",
    "esquentou": true,
    "ia": {
     "editoria": "politica",
@@ -516,7 +558,7 @@
   {
    "manchete": "Novo salário mínimo sobe para R$ 1.743 e beneficia aposentados e pensionistas do INSS",
    "veiculos": 4,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2027-01-01T16:24:57Z",
    "esquentou": false,
    "ia": {
@@ -530,87 +572,69 @@
     "motivo": "Tema já publicado sobre o novo salário mínimo.",
     "soma": 6
    }
-  },
-  {
-   "manchete": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
-   "veiculos": 6,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2027-01-01T17:45:39Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "america_latina",
-    "I": 3,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": true,
-    "risco": "",
-    "motivo": "Movimentação militar dos EUA contra Cuba já noticiada.",
-    "soma": 5
-   }
   }
  ],
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
-   "manchete": "Irã confirma morte de figuras do alto escalão em ataques de EUA e Israel, mas não do líder supremo",
-   "veiculos": 153,
-   "veiculos_3h": 117,
-   "motivo": "fora: crime ou tragedia (morte)"
+   "manchete": "Brasil monitora nova onda de ataques dos EUA e de Israel ao Irã",
+   "veiculos": 164,
+   "veiculos_3h": 128,
+   "motivo": "sem editoria"
   },
   {
-   "manchete": "EE.UU. e Israel lanzan nuevos ataques a gran escala contra Irán, según Axios",
-   "veiculos": 32,
-   "veiculos_3h": 22,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
+   "manchete": "EUA e Israel voltam a atacar o Irã, e Trump sugere 50% de chances de que líder supremo foi morto",
+   "veiculos": 35,
+   "veiculos_3h": 12,
+   "motivo": "fora: crime ou tragedia (morto)"
   },
   {
    "manchete": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
-   "veiculos": 31,
-   "veiculos_3h": 5,
+   "veiculos": 33,
+   "veiculos_3h": 4,
    "motivo": "repetido (20270101-1515-ldo-veto-congresso)"
   },
   {
    "manchete": "Lula sustituye a Marina Silva por Jorge Viana en Medio Ambiente",
-   "veiculos": 30,
+   "veiculos": 31,
    "veiculos_3h": 5,
    "motivo": "sem editoria"
+  },
+  {
+   "manchete": "Ataque dos EUA e Israel tenta enterrar programa nuclear do Irã",
+   "veiculos": 31,
+   "veiculos_3h": 4,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
    "manchete": "EUA lançam pela primeira vez no Irão a \"Mãe de Todas as Bombas\"",
    "veiculos": 26,
-   "veiculos_3h": 6,
+   "veiculos_3h": 4,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Trump e Irã: presidente nega ataque iminente",
-   "veiculos": 26,
-   "veiculos_3h": 5,
+   "manchete": "Donald Trump afirmó que EE.UU. atacó a Irán con misiles y drones",
+   "veiculos": 22,
+   "veiculos_3h": 10,
    "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Trégua de Ano-Novo: 6 civis mortos e 10 mil violações",
+   "veiculos": 21,
+   "veiculos_3h": 5,
+   "motivo": "fora: crime ou tragedia (mortos)"
   },
   {
    "manchete": "Justiça mantém prisão de piloto de lancha após morte de goleiro do Santos",
-   "veiculos": 18,
-   "veiculos_3h": 3,
+   "veiculos": 20,
+   "veiculos_3h": 5,
    "motivo": "fora: esporte (goleiro)"
   },
   {
-   "manchete": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
-   "veiculos": 18,
-   "veiculos_3h": 2,
-   "motivo": "repetido (20270101-0715-fux-fim-turmas)"
-  },
-  {
    "manchete": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-   "veiculos": 16,
-   "veiculos_3h": 8,
+   "veiculos": 17,
+   "veiculos_3h": 9,
    "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Rio inicia 2027 com 40 mil casas sem energia e temperatura de 40ºC",
-   "veiculos": 16,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
   }
  ]
 }
