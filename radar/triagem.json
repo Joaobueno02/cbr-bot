@@ -1,6 +1,6 @@
 {
- "quando": "2027-01-02T13:09:27Z",
- "pauta_quando": "2027-01-02T13:09:26Z",
+ "quando": "2027-01-02T14:24:24Z",
+ "pauta_quando": "2027-01-02T14:24:23Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -8,28 +8,54 @@
   "ia": "gemini",
   "ok": true,
   "erro": null,
-  "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 15,
-  "falhas_antes": null,
-  "pedidos_hoje": 8
+  "modelo": "gemini-3.8-flash",
+  "avaliados_agora": 12,
+  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in | gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
+  "pedidos_hoje": 11
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 149,
- "novos_3h": 5,
- "esquentaram": 1,
+ "total_assuntos": 144,
+ "novos_3h": 8,
+ "esquentaram": 3,
  "candidatos": [
+  {
+   "manchete": "Lula veta proteção contra bloqueio de verbas em universidades e institutos federais",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 49,
+   "veiculos_3h": 9,
+   "na_pauta_desde": "2027-01-01T15:09:03Z",
+   "link": "https://www.gazetadopovo.com.br/republica/lula-contraria-o-pt-e-veta-protecao-de-verbas-para-universidades-contra-bloqueio/",
+   "editoria": "educacao",
+   "nota": 4,
+   "esquentou": true,
+   "lente": [],
+   "ia": {
+    "editoria": "educacao",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Veto de Lula em verbas de universidades gera forte contradição e impacto.",
+    "soma": 6
+   }
+  },
   {
    "manchete": "Cesta básica terá imposto zero em 2027; veja os alimentos beneficiados e quando começa",
    "secoes": [
+    "B",
     "D-terra"
    ],
-   "veiculos": 3,
-   "veiculos_3h": 1,
+   "veiculos": 4,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2027-01-01T16:24:57Z",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzB2RVh3TUV4WXM3VDY3am5kNWRkNWJWblZRLVo0UmhjUVpxOXQ5QXlMa2ZteEFmZ01aR1pSaDhTM3V1V2UyRVhGNEExMVJHYS1uamR6UjZiZThBTWtuUUdsT0UxekRoYnQ3bl8yUW9VemxFQkJsSTVfTEQyckRhOWNhMl81am9nR0lR?oc=5",
    "editoria": "roca",
    "nota": 4,
-   "esquentou": false,
+   "esquentou": true,
    "lente": [
     "cesta basica"
    ],
@@ -46,40 +72,13 @@
    }
   },
   {
-   "manchete": "Lula veta proteção contra cortes em verbas de universidades federais",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 44,
-   "veiculos_3h": 8,
-   "na_pauta_desde": "2027-01-01T15:09:03Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPam1oQm5sVHBySktjS0N1MmZJUTFVMEdjZFhubnBtem5UZld3V0I2cHU5bmljQzVjakpfd3AteEJJYzNyVWtwVlU5RkFicGFHd04wblMwMnpvemZSOU9oUTduVUpSalpDR2k4ME5FZWV1LXdvZ2xUQzlKa0xKV2U4RnpXZ2dTY3g2RlhwVEtIell1VzkyMVFrdC1wbVMyaGV2YWJxMg?oc=5",
-   "editoria": "educacao",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "corte"
-   ],
-   "ia": {
-    "editoria": "educacao",
-    "I": 3,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Ataque a universidades públicas afeta diretamente estudantes e trabalhadores da educação.",
-    "soma": 5
-   }
-  },
-  {
    "manchete": "Famílias reaproveitam material escolar para reduzir despesas",
    "secoes": [
     "B",
     "C-nacional"
    ],
-   "veiculos": 6,
-   "veiculos_3h": 6,
+   "veiculos": 5,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2027-01-02T12:15:31Z",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/familias-reaproveitam-material-escolar-para-reduzir-despesas",
    "editoria": "educacao",
@@ -99,12 +98,90 @@
    }
   },
   {
-   "manchete": "Pessimismo dos brasileiros com 2027 atinge maior nível desde 2020, aponta Datafolha",
+   "manchete": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde",
    "secoes": [
     "B"
    ],
-   "veiculos": 36,
-   "veiculos_3h": 5,
+   "veiculos": 37,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2027-01-01T23:52:37Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQU1UbXlmVXlaUTJwT1lvTHpFa0tZUUhsaE1ReC1Yd0FzamNGTkI3NFI1RnQyVkZzNU5HZzZzbF95cktNRzNpc3JqOXFVVU9VeEdVSEFKMWJ1MmRvRnlKc2R6SXhqclFwdkpkREFaMFRadGxNeFdLNGJOdi1McjBxSF8xaXB6aWxhMnNrUzRCYUVhMV9GdFBxN0otOXY0emhKV0JrVXBSQzAxZTQ1eUcydEd4NTE3VDFNSjRxNE5KSQ?oc=5",
+   "editoria": "saude",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "saude",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Alerta da Fiocruz liga precarização de energia a risco de morte no calor.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Venezuela: um ano após a queda de Maduro, ‘vivemos como pobres em um país de ricos’",
+   "secoes": [
+    "B",
+    "C-internacional",
+    "D-america_latina"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2027-01-02T14:24:23Z",
+   "link": "https://www.rfi.fr/br/am%C3%A9ricas/20270102-venezuela-um-ano-ap%C3%B3s-a-queda-de-maduro-vivemos-como-pobres-em-um-pa%C3%ADs-de-ricos",
+   "editoria": "america_latina",
+   "nota": 4,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "checar premissas e contexto político da fonte",
+    "motivo": "Debate sobre situação econômica venezuelana e impactos na vida da população pobre.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Cuba reconhece que fabricava drones 'defensivos' em local bombardeado pelos EUA",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 39,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2027-01-02T11:09:05Z",
+   "link": "https://www.gazetadopovo.com.br/mundo/cuba-mostra-drones-em-empresa-militar-bombardeada-e-diz-que-sao-defensivos-inteligencia-dos-eua-ve-ameaca/",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": true,
+   "lente": [],
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "carrossel",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Cuba admite produção de drones após ataque dos EUA.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Datafolha: brasileiros iniciam 2027 com pessimismo recorde",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 24,
+   "veiculos_3h": 2,
    "na_pauta_desde": "2027-01-01T10:07:50Z",
    "link": "https://www.gazetadopovo.com.br/republica/pessimismo-dos-brasileiros-com-o-ano-novo-bate-recorde-diz-datafolha/",
    "editoria": "eleicoes",
@@ -112,14 +189,42 @@
    "esquentou": false,
    "lente": [],
    "ia": {
-    "editoria": "gerais",
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Pesquisa Datafolha reflete humor popular e preocupação com o bolso no início do ano.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Axel Kicillof viajará a Brasil para participar de la asunción de Lula en medio de la tensión entre Milei y el gobierno brasileño",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 6,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2027-01-01T10:07:50Z",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdl9FUE53WjRycFAzTm1GYjY4V2NwSVZVdEIwa1ZNTE1SVG5iaWlQUW5ZUWpydEgtQ0o5N09ydDB0VFhTVmtPSW5vWTBqM2dhczQ0dmJ5U2N5aXplZ0VJdmJvX3E3RGI5U0NhY3VKNzk0QS1OekhrZU1Vbm5rbTFpOWpoamExMS1MMFZURWNNMmRFOE5ieC1JT1FWa0hhMTNqVnR3WjFobnRCN1FCN0MteUpPWUlsS09FMmpSR053bDl1ek5EcXcwblZMSDhUYUMtOGtDU29ublBJY3NlMmRKeDJKT1QtY1ZPajhyakVUWWNFSF84ZUs0clJyOHFNZnhsZXBhSlotemVCZw?oc=5",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [
+    "milei"
+   ],
+   "ia": {
+    "editoria": "america_latina",
     "I": 2,
     "V": 2,
     "P": 2,
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Pesquisa Datafolha mostra pessimismo econômico e social.",
+    "motivo": "Kicillof na posse de Lula tensiona geopolítica regional.",
     "soma": 4
    }
   },
@@ -151,156 +256,125 @@
    }
   },
   {
-   "manchete": "Cuba reconhece que fabricava drones 'defensivos' em local bombardeado pelos EUA",
+   "manchete": "Burnout: quando o trabalho adoece, o que muda nos direitos do trabalhador?",
    "secoes": [
-    "D-america_latina"
+    "C-pesquisa"
    ],
-   "veiculos": 29,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2027-01-02T11:09:05Z",
-   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/cuba-reconhece-programa-de-drones-para-defesa-mas-nega-ameaca-aos-eua.shtml",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": true,
-   "lente": [],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Cuba admite produção de drones após ataque dos EUA.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Axel Kicillof viajará a Brasil para participar de la asunción de Lula en medio de la tensión entre Milei y el gobierno brasileño",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 9,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2027-01-01T10:07:50Z",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdl9FUE53WjRycFAzTm1GYjY4V2NwSVZVdEIwa1ZNTE1SVG5iaWlQUW5ZUWpydEgtQ0o5N09ydDB0VFhTVmtPSW5vWTBqM2dhczQ0dmJ5U2N5aXplZ0VJdmJvX3E3RGI5U0NhY3VKNzk0QS1OekhrZU1Vbm5rbTFpOWpoamExMS1MMFZURWNNMmRFOE5ieC1JT1FWa0hhMTNqVnR3WjFobnRCN1FCN0MteUpPWUlsS09FMmpSR053bDl1ek5EcXcwblZMSDhUYUMtOGtDU29ublBJY3NlMmRKeDJKT1QtY1ZPajhyakVUWWNFSF84ZUs0clJyOHFNZnhsZXBhSlotemVCZw?oc=5",
-   "editoria": "america_latina",
-   "nota": 5,
-   "esquentou": false,
-   "lente": [
-    "milei"
-   ],
-   "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Kicillof na posse de Lula tensiona geopolítica regional.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Posse de Lula terá Venezuela, Cuba e Rússia, Milei fora da lista e EUA só com secretário adjunto",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 3,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2027-01-02T13:09:26Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZkppMktBQ3Rsc0NtTnkwbWVBUUtBMkE3dGx2TEw2UnFaYWhRYURZS25lQjhyaWZaZTRucUtBWVF0N1k2amVXejJJQ2FsX24zNlZQX094aF9iVFJuOVQ5ckR2cEtrbWhVTWZsVUJYM3NacXFyVmxhdElYVU5kSFMzaTA1dE05eU93Y0NyT1JTeVVuZHZjTU5iTzJldkI0Z3QyMDd1UHVxWmdaQUU2X010WW1uLUtmVl9kMGo5d0xQc0VENkg1?oc=5",
-   "editoria": "america_latina",
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-02T14:24:23Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNk9oMEktTjZnY2owSXoyRnR4MElPVmhwR0tfTWRhQUk2d1hvTHZOR2RzNWcyanVLc01oN0tNRmJOamx5UHdqZngyVlMyRi1YaHFsamNpTHRlZUd6anNDN2FBb1YxU1BVOEJsRy1KU1I0MThaU0U1OTVLbVlvZ1ZOTGxFdHYyQVl0SzNPUkcxaFRYUWg5aHg4NmhPVEhrNm45cVh5LTJvUFRfMUU?oc=5",
+   "editoria": "economia",
    "nota": 4,
    "esquentou": false,
    "lente": [
-    "milei"
+    "trabalhador",
+    "direito"
    ],
+   "ia": {
+    "editoria": "economia",
+    "I": 2,
+    "V": 2,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Explica direitos trabalhistas diante do adoecimento mental gerado pela sobrecarga de trabalho.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "Posse Lula: 133 países e 37 organismos internacionais confirmam presença; veja lista completa",
+   "secoes": [
+    "B",
+    "D-america_latina"
+   ],
+   "veiculos": 11,
+   "veiculos_3h": 4,
+   "na_pauta_desde": "2027-01-01T12:13:38Z",
+   "link": "https://g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
+   "editoria": "america_latina",
+   "nota": 5,
+   "esquentou": false,
+   "lente": [],
    "ia": {
     "editoria": "politica",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Lista de convidados para posse gera debates diplomáticos.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 36,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2027-01-01T23:52:37Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZWgtQU4tazBMTWJPZXBBOTlsY2RTaFRaT2R6XzFtMHhfY1lBbWE1SWZjTFc1NlBVSVNYRzdUckh6amRLVWdqenE5S3FrZ05vbnBtX0dLc1ZWS0VvbjhSUHlDTUE2WW1RSXlLbFc1REl6cmZVSE9VUmEwa1ZmNzQzRG1CNlZzWHIzWDI1dmFmOVhqc0hZRExidnFJakJnSkNIa3NYNW9zeGVFRjVSOFd5dTRyNVo1RHhoRHc?oc=5",
-   "editoria": "saude",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [],
-   "ia": {
-    "editoria": "saude",
     "I": 2,
     "V": 2,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Fiocruz alerta sobre impacto de ondas de calor na saúde.",
+    "motivo": "Cerimônia de posse com ampla representação internacional.",
     "soma": 4
    }
   },
   {
-   "manchete": "Júlia Zanatta tenta barrar participação do MST e de LGBTs em fórum do MEC",
+   "manchete": "Incêndio atinge edificação comercial em Fortaleza",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2027-01-02T14:24:23Z",
+   "link": "https://g1.globo.com/ce/ceara/noticia/2027/01/02/incendio-atinge-edificacao-comercial-em-fortaleza.ghtml",
+   "editoria": "gerais",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "incendio"
+   ]
+  },
+  {
+   "manchete": "MST pide reforzar solidaridad brasileña con Cuba",
    "secoes": [
     "D-terra"
    ],
    "veiculos": 1,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2027-01-02T12:15:31Z",
-   "link": "https://www.diariodocentrodomundo.com.br/julia-zanatta-tenta-barrar-participacao-do-mst-e-de-lgbts-em-forum-do-mec/",
+   "na_pauta_desde": "2027-01-02T14:24:23Z",
+   "link": "https://www.prensa-latina.cu/2027/01/02/mst-pide-reforzar-solidaridad-brasilena-con-cuba/",
    "editoria": "roca",
    "nota": 3,
    "esquentou": false,
    "lente": [
     "mst"
+   ]
+  },
+  {
+   "manchete": "Agricultura familiar: serviço de corte de silagem continua atendendo pequenos produtores de Itaquiraí",
+   "secoes": [
+    "D-terra"
    ],
-   "ia": {
-    "editoria": "educacao",
-    "I": 2,
-    "V": 2,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Tentativa de censura a movimentos sociais por parlamentar da extrema-direita.",
-    "soma": 4
-   }
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-02T14:24:23Z",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWDRpZmlPUEo4emRxWENyZzJweEdvTTllNTIxQ0YwOWRjay0tWEVtYXBVQjNzQXhFWm92YWVzZ3Z4ZHcyTVlnRnpmNnpZZjdPUTZwdTBuX1kwMWd5ZHRNYlY1NTNWa2ZvRnZsX0UyTXhZampMVk9tckgwZGpUVGNISENkNkpJNzRnZTgzaWk5QW9SMUh5UTBCalIzY0hCY3YzZmhSeExNVDBfdGNETmdHZDlOUm5JMnpxR21Vd3czYS1kRU5LdDBLc1ZpNjFKYkJxbDRWd3ZoQWZoaTZpWkVTSW16bzM?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "corte"
+   ]
+  },
+  {
+   "manchete": "Tia Fausta, uma poética quilombola no Sesc Ver-o-Peso: entrada gratuita",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-02T14:24:23Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFlBODJGRTZ5ZjRtLW4xSnBvLTVkZ05BRm1jNWVqR1lzbHF5cC1nZ2VWVXlXb2ZOM2dYWDBLQUFKUGlwTXpuUmtjTGJ6anY2MklMRmZNOTFoaUxwLWMxYjB0eWdsdGNRdC14ZEEzOFVBZ0p0VENXeElFdmtsN1J1QUxYZGtjR19feHRwSWJHRjExOFVpR2FkU3JSVFo2MlV4TGZfRW1R?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "quilombola"
+   ]
   }
  ],
  "rebaixados": [
-  {
-   "manchete": "Pernambuco chega a 333 cozinhas comunitárias na rede de combate à fome",
-   "veiculos": 1,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2027-01-02T13:09:26Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "roca",
-    "I": 2,
-    "V": 1,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Expansão de cozinhas comunitárias no combate à fome.",
-    "soma": 3
-   }
-  },
   {
    "manchete": "Morango tem maior índice de irregularidades com agrotóxicos, aponta Anvisa",
    "veiculos": 1,
@@ -320,20 +394,20 @@
    }
   },
   {
-   "manchete": "UFAM abre seleção para 77 professores substitutos com salários de até R$ 8.340",
-   "veiculos": 5,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2027-01-01T21:09:04Z",
-   "esquentou": true,
+   "manchete": "Pernambuco chega a 333 cozinhas comunitárias na rede de combate à fome",
+   "veiculos": 1,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-02T13:09:26Z",
+   "esquentou": false,
    "ia": {
-    "editoria": "educacao",
+    "editoria": "roca",
     "I": 2,
     "V": 1,
-    "P": 1,
+    "P": 2,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Oportunidade de emprego público em universidade federal.",
+    "motivo": "Expansão de cozinhas comunitárias no combate à fome.",
     "soma": 3
    }
   },
@@ -356,21 +430,39 @@
    }
   },
   {
-   "manchete": "NIKOLAS ALFINETA LULA APÓS VENCIMENTO DE PRAZO SOBRE O FIM DA FOME: \"ALGUÉM SABE ME DIZER SE ACABOU ONTEM?\"",
-   "veiculos": 6,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2027-01-01T17:11:05Z",
-   "esquentou": true,
+   "manchete": "MS Mantém Benefícios De ICMS Para Cesta Básica E Medicamentos",
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-02T01:11:30Z",
+   "esquentou": false,
    "ia": {
-    "editoria": "politica",
-    "I": 1,
-    "V": 2,
+    "editoria": "economia",
+    "I": 2,
+    "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Crítica de parlamentar oposicionista nas redes sociais.",
+    "motivo": "Manutenção de benefícios de ICMS para cesta básica e remédios.",
     "soma": 3
+   }
+  },
+  {
+   "manchete": "Alguns benefícios do INSS não exigem biometria até junho de 2027. Saiba quais",
+   "veiculos": 11,
+   "veiculos_3h": 7,
+   "na_pauta_desde": "2027-01-02T14:24:23Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "economia",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Informação de serviço burocrático sobre prazos de biometria para segurados do INSS.",
+    "soma": 2
    }
   },
   {
@@ -392,139 +484,139 @@
    }
   },
   {
-   "manchete": "Daniel Vorcaro recebe alta e retorna ao complexo penitenciário da Papudinha",
-   "veiculos": 49,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2027-01-02T10:07:56Z",
+   "manchete": "Aposentado que volta ao mercado de trabalho pode receber salário e aposentadoria ao mesmo tempo, mas precisa ficar atento a uma regra do INSS",
+   "veiculos": 2,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2027-01-02T14:24:23Z",
    "esquentou": false,
    "ia": {
-    "editoria": "gerais",
+    "editoria": "economia",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Caso policial sem grande impacto para a classe trabalhadora.",
+    "motivo": "Prestação de serviço sobre regras previdenciárias de quem precisa continuar trabalhando aposentado.",
     "soma": 2
    }
   },
   {
-   "manchete": "MDB planeja convenção em março após racha sobre apoio a Lula e Flávio",
-   "veiculos": 4,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2027-01-02T11:09:05Z",
+   "manchete": "Elecciones 2027: El campo define su futuro económico ante la continuidad o cambio del modelo Milei",
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-02T14:24:23Z",
    "esquentou": false,
    "ia": {
-    "editoria": "politica",
+    "editoria": "america_latina",
     "I": 1,
     "V": 1,
     "P": 1,
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Movimentação partidária interna sem impacto imediato relevante.",
+    "motivo": "Impacto das políticas neoliberais de Milei e disputa do agronegócio argentino nas eleições.",
     "soma": 2
    }
   },
   {
-   "manchete": "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
-   "veiculos": 3,
-   "veiculos_3h": 2,
+   "manchete": "Novo salário mínimo de R$ 1.743 entra em vigor nesta sexta-feira (1º)",
+   "veiculos": 180,
+   "veiculos_3h": 69,
+   "na_pauta_desde": "2027-01-02T01:11:30Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": true,
+    "risco": "",
+    "motivo": "Reajuste do salário mínimo para R$ 1.743 já foi noticiado pela página.",
+    "soma": 5
+   }
+  },
+  {
+   "manchete": "Fux sugere fim das turmas do STF, limite para decisões individuais e mudança em sistema de votação do plenário",
+   "veiculos": 39,
+   "veiculos_3h": 15,
    "na_pauta_desde": "2027-01-02T13:09:26Z",
    "esquentou": false,
    "ia": {
-    "editoria": "saude",
-    "I": 1,
-    "V": 1,
-    "P": 1,
+    "editoria": "politica",
+    "I": 2,
+    "V": 2,
+    "P": 2,
     "formato": "feed",
-    "repetido": false,
+    "repetido": true,
     "risco": "",
-    "motivo": "Mudança burocrática menor no atendimento médico do SUS.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Orçamento de Sorocaba mais que dobra em dez anos e chega a R$ 6,4 bilhões para 2027; Cultura recua",
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2027-01-02T11:09:05Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "gerais",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Orçamento municipal específico com menor alcance nacional.",
-    "soma": 2
+    "motivo": "Proposta de Fux de acabar com as Turmas já foi publicada anteriormente.",
+    "soma": 4
    }
   }
  ],
  "obrigatorios": [],
  "descartados_mais_quentes": [
   {
-   "manchete": "Retrospectiva: a guerra EUA x Irã e a escalada no Oriente Médio",
-   "veiculos": 101,
-   "veiculos_3h": 81,
+   "manchete": "Guerra no Irã se intensifica após novos ataques dos EUA e Israel: entenda últimos desdobramentos",
+   "veiculos": 150,
+   "veiculos_3h": 123,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Mega da Virada sorteia mais de R$ 1 bilhão às 11h desta sexta-feira",
-   "veiculos": 55,
-   "veiculos_3h": 19,
+   "manchete": "Sete apostas acertam os seis números da Mega da Virada 2026",
+   "veiculos": 37,
+   "veiculos_3h": 6,
    "motivo": "sem editoria"
   },
   {
    "manchete": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
-   "veiculos": 52,
+   "veiculos": 36,
    "veiculos_3h": 5,
    "motivo": "repetido (20270101-1115-raul-castro-obstaculos)"
   },
   {
-   "manchete": "Rússia e Ucrânia retomam hostilidades após trégua de Ano-Novo",
-   "veiculos": 34,
-   "veiculos_3h": 11,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
-   "manchete": "Trump retoma guerra contra Irã e diz que líder supremo pode ter sido morto",
+   "manchete": "Ataques ao Irã atingiram bunker do líder supremo, diz NYT",
    "veiculos": 32,
-   "veiculos_3h": 25,
-   "motivo": "fora: crime ou tragedia (morto)"
+   "veiculos_3h": 7,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
    "manchete": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
-   "veiculos": 31,
-   "veiculos_3h": 2,
+   "veiculos": 30,
+   "veiculos_3h": 3,
    "motivo": "repetido (20270101-1515-ldo-veto-congresso)"
   },
   {
-   "manchete": "EUA lançam pela primeira vez no Irão a \"Mãe de Todas as Bombas\"",
-   "veiculos": 26,
+   "manchete": "Lula sustituye a Marina Silva por Jorge Viana en Medio Ambiente",
+   "veiculos": 25,
    "veiculos_3h": 5,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
+   "motivo": "sem editoria"
   },
   {
    "manchete": "Clubes brasileiros lamentam morte de Arthur Sales, do Mamelodi Sundowns",
    "veiculos": 24,
-   "veiculos_3h": 4,
+   "veiculos_3h": 5,
    "motivo": "fora: crime ou tragedia (morte)"
   },
   {
-   "manchete": "Lula sustituye a Marina Silva por Jorge Viana en Medio Ambiente",
-   "veiculos": 23,
-   "veiculos_3h": 3,
-   "motivo": "sem editoria"
+   "manchete": "EE.UU. e Israel lanzan nuevos ataques a gran escala contra Irán, según Axios",
+   "veiculos": 18,
+   "veiculos_3h": 7,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
-   "veiculos": 19,
+   "manchete": "Raphael Veiga volta ao Palmeiras e diz retornar “melhor” após empréstimo",
+   "veiculos": 18,
    "veiculos_3h": 2,
-   "motivo": "fora: crime ou tragedia (dies)"
+   "motivo": "fora: esporte (palmeiras)"
+  },
+  {
+   "manchete": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+   "veiculos": 16,
+   "veiculos_3h": 7,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   }
  ]
 }
