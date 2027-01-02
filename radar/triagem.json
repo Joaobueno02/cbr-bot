@@ -1,6 +1,6 @@
 {
- "quando": "2027-01-02T16:37:47Z",
- "pauta_quando": "2027-01-02T16:37:46Z",
+ "quando": "2027-01-02T17:11:30Z",
+ "pauta_quando": "2027-01-02T17:11:28Z",
  "ok": true,
  "erro": null,
  "metodo": "regras + gemini",
@@ -9,76 +9,22 @@
   "ok": true,
   "erro": null,
   "modelo": "gemini-3.5-flash-lite",
-  "avaliados_agora": 5,
-  "falhas_antes": "gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in",
-  "pedidos_hoje": 16
+  "avaliados_agora": 12,
+  "falhas_antes": null,
+  "pedidos_hoje": 17
  },
  "regra": "1) Regras (sem IA) tiram o que está fora dos eixos e o repetido; 2) o Gemini dá a nota I/V/P em `ia` (sugestão, avalia só a manchete); 3) a nota final é do Claude. `rebaixados` = o Gemini achou fraco/fora/repetido; `descartados_mais_quentes` = a regra tirou. Os dois erram: confira. `esquentou` = ganhou muitos veículos desde que entrou. Obrigatórios = BFC/Luz/movimentos de hoje. Pré-apuração dos 3 primeiros em radar/pre_apuracao.json.",
- "total_assuntos": 149,
- "novos_3h": 9,
- "esquentaram": 1,
+ "total_assuntos": 158,
+ "novos_3h": 8,
+ "esquentaram": 0,
  "candidatos": [
-  {
-   "manchete": "Novas regras para MEI e aposentadoria entram em vigor nesta sexta-feira (01)",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 99,
-   "veiculos_3h": 27,
-   "na_pauta_desde": "2027-01-01T16:24:57Z",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/reajuste-de-beneficio-do-inss-acima-do-minimo-sera-conhecido-no-dia-12.shtml",
-   "editoria": "economia",
-   "nota": 5,
-   "esquentou": true,
-   "lente": [
-    "aposentad"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Novas regras previdenciárias e fiscais afetam diretamente autônomos e futuros aposentados.",
-    "soma": 6
-   }
-  },
-  {
-   "manchete": "Salário mínimo será de R$ 1.743 a partir desta sexta (1º), com alta de 7,52%",
-   "secoes": [
-    "B"
-   ],
-   "veiculos": 26,
-   "veiculos_3h": 6,
-   "na_pauta_desde": "2027-01-01T21:09:04Z",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/primeiro-eclipse-de-2027-acontece-em-6-de-fevereiro-veja-o-calendario",
-   "editoria": "economia",
-   "nota": 6,
-   "esquentou": false,
-   "lente": [
-    "salario"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 3,
-    "P": 2,
-    "formato": "carrossel",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Atinge o bolso de milhões de trabalhadores e aposentados diretamente.",
-    "soma": 6
-   }
-  },
   {
    "manchete": "Lula veta proteção de verbas de universidades e institutos federais contra cortes",
    "secoes": [
     "B"
    ],
-   "veiculos": 47,
-   "veiculos_3h": 4,
+   "veiculos": 46,
+   "veiculos_3h": 3,
    "na_pauta_desde": "2027-01-01T15:09:03Z",
    "link": "https://www.gazetadopovo.com.br/republica/lula-contraria-o-pt-e-veta-protecao-de-verbas-para-universidades-contra-bloqueio/",
    "editoria": "educacao",
@@ -100,12 +46,41 @@
    }
   },
   {
+   "manchete": "Salário-paternidade do INSS começa a valer; veja quem tem direito",
+   "secoes": [
+    "B"
+   ],
+   "veiculos": 15,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2027-01-01T16:24:57Z",
+   "link": "https://tnonline.uol.com.br/noticias/cotidiano/salario-paternidade-do-inss-comeca-a-valer-veja-quem-tem-direito-1186775",
+   "editoria": "economia",
+   "nota": 8,
+   "esquentou": false,
+   "lente": [
+    "salario",
+    "direito",
+    "inss"
+   ],
+   "ia": {
+    "editoria": "economia",
+    "I": 3,
+    "V": 3,
+    "P": 2,
+    "formato": "reels",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Afeta pais e recém-nascidos, tema de alta repercussão prática.",
+    "soma": 6
+   }
+  },
+  {
    "manchete": "Minha Casa Minha Vida: juros ficam menores para famílias com renda de R$ 5 mil a R$ 7,6 mil; veja as novas taxas",
    "secoes": [
     "B"
    ],
    "veiculos": 12,
-   "veiculos_3h": 4,
+   "veiculos_3h": 5,
    "na_pauta_desde": "2027-01-02T15:12:27Z",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVTVuRXc4MVNnc3Nha3V5bGxjaWhSYWgyWHhBX0l0VWMzR3ltd2IxcWlodW1TUmZxejBaUS1PaHNFYjJSallQUzFjSU5fUU1TSEwzajM2eE9xRUE3WlVHaXFwMnc4QTl2VVg4QTBOT1ZpYkd4NkR5MmV6M3c5VEdYcTN0bm5DSU44QnBUUEZjOENCUmJvdC1lRTJiczlTVmNjbXIxN2I2dklYQVpJa0hkOHFqc3JHQ3hJbDE0NmR6X1hqRUF6cDJ4QTd3bG5MZUVWa3lJ?oc=5",
    "editoria": "economia",
@@ -131,7 +106,7 @@
    "secoes": [
     "D-terra"
    ],
-   "veiculos": 2,
+   "veiculos": 3,
    "veiculos_3h": 0,
    "na_pauta_desde": "2027-01-01T16:24:57Z",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSldLQTcxZW5pT21ScFZIOUZrLU5rMFlPd3E0bWNLcGVFVkVPcTNocW50bk9ubXo5MzhYNjRXOUVQa0wwNFFNNDItc3FRMEtmeXpBLVdXTEFrSG84VDhfcmJuc0swWUFYa2wtX25DTUZ5SHFOVF9Zd0ZOR3FIT0R2UTFjVm05TXFm0gGOAUFVX3lxTE91M19pTnVZTTJKald2Y3Q5VTNoLVB0SWQ4dThMU0Z6dDRTOFJOSHpCUnRtSUZyNHB1Wlh2VkNPUkZQMUpiUHo2YU9CbzlxTi15dm8yWHh4QjBRb0E5dmQtVXRUSkR2T1pGazZ3SWF6dGJCOEl1dGFMbUEzcTZ0WE9JTF9SeF9pcGhlY0JRVEE?oc=5",
@@ -154,61 +129,35 @@
    }
   },
   {
-   "manchete": "Cuba reconhece que fabricava drones ‘defensivos’ em instalação bombardeada pelos EUA",
+   "manchete": "Fux propõe extinguir turmas do STF e deixar execução de penas na 1ª instância",
    "secoes": [
-    "D-america_latina"
+    "B"
    ],
-   "veiculos": 29,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2027-01-01T16:24:57Z",
-   "link": "https://www.gazetadopovo.com.br/mundo/cuba-mostra-drones-em-empresa-militar-bombardeada-e-diz-que-sao-defensivos-inteligencia-dos-eua-ve-ameaca/",
-   "editoria": "america_latina",
-   "nota": 5,
+   "veiculos": 19,
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2027-01-02T13:09:26Z",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/fux-propoe-extinguir-turmas-do-stf-e-deixar-execucao-de-penas-na-1a-instancia.shtml",
+   "editoria": "politica",
+   "nota": 4,
    "esquentou": false,
    "lente": [],
    "ia": {
-    "editoria": "america_latina",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Atualização sobre o conflito envolvendo os EUA e Cuba.",
-    "soma": 4
-   }
-  },
-  {
-   "manchete": "Por qué Trump vuelve a atacar Irán y por qué ahora, días después del operativo contra Cuba",
-   "secoes": [
-    "D-america_latina"
-   ],
-   "veiculos": 4,
-   "veiculos_3h": 1,
-   "na_pauta_desde": "2027-01-02T15:12:27Z",
-   "link": "https://www.bbc.com/mundo/articles/cqkggx83wzljo?at_medium=RSS&at_campaign=rss",
-   "editoria": "america_latina",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "trump"
-   ],
-   "ia": {
-    "editoria": "america_latina",
+    "editoria": "politica",
     "I": 2,
     "V": 2,
     "P": 2,
     "formato": "carrossel",
     "repetido": false,
     "risco": "",
-    "motivo": "Ameaças e ações imperialistas dos EUA contra o Irã.",
+    "motivo": "Proposta de Fux mexe com a estrutura do STF.",
     "soma": 4
    }
   },
   {
    "manchete": "Axel Kicillof viajará a Brasil para participar de la asunción de Lula en medio de la tensión entre Milei y el gobierno brasileño",
    "secoes": [
-    "C-internacional"
+    "C-internacional",
+    "D-america_latina"
    ],
    "veiculos": 2,
    "veiculos_3h": 1,
@@ -233,41 +182,13 @@
    }
   },
   {
-   "manchete": "Burnout: quando o trabalho adoece, o que muda nos direitos do trabalhador?",
-   "secoes": [
-    "C-pesquisa"
-   ],
-   "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2027-01-02T14:24:23Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNk9oMEktTjZnY2owSXoyRnR4MElPVmhwR0tfTWRhQUk2d1hvTHZOR2RzNWcyanVLc01oN0tNRmJOamx5UHdqZngyVlMyRi1YaHFsamNpTHRlZUd6anNDN2FBb1YxU1BVOEJsRy1KU1I0MThaU0U1OTVLbVlvZ1ZOTGxFdHYyQVl0SzNPUkcxaFRYUWg5aHg4NmhPVEhrNm45cVh5LTJvUFRfMUU?oc=5",
-   "editoria": "economia",
-   "nota": 4,
-   "esquentou": false,
-   "lente": [
-    "trabalhador",
-    "direito"
-   ],
-   "ia": {
-    "editoria": "economia",
-    "I": 2,
-    "V": 2,
-    "P": 2,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Explica direitos trabalhistas diante do adoecimento mental gerado pela sobrecarga de trabalho.",
-    "soma": 4
-   }
-  },
-  {
    "manchete": "Posse Lula: 133 países e 37 organismos internacionais confirmam presença; veja lista completa",
    "secoes": [
     "B",
     "D-america_latina"
    ],
-   "veiculos": 15,
-   "veiculos_3h": 5,
+   "veiculos": 14,
+   "veiculos_3h": 4,
    "na_pauta_desde": "2027-01-01T12:13:38Z",
    "link": "https://g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
    "editoria": "america_latina",
@@ -287,16 +208,41 @@
    }
   },
   {
-   "manchete": "Cuba reconoce que fabricaba drones aéreos y navales en la instalación bombardeada por EE. UU.",
+   "manchete": "Mais de 40 mil imóveis iniciam 2027 sem luz no Rio de Janeiro",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 8,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-01T11:10:19Z",
+   "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/mais-de-40-mil-imoveis-iniciam-2027-sem-luz-no-rio-de-janeiro.shtml",
+   "editoria": "gerais",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [],
+   "ia": {
+    "editoria": "gerais",
+    "I": 2,
+    "V": 2,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Falta de luz no Rio no calor afeta serviços públicos.",
+    "soma": 4
+   }
+  },
+  {
+   "manchete": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
    "secoes": [
     "D-america_latina"
    ],
-   "veiculos": 19,
+   "veiculos": 5,
    "veiculos_3h": 1,
-   "na_pauta_desde": "2027-01-01T16:24:57Z",
-   "link": "https://www.jornada.com.mx/2027/01/02/mundo/015n1mun?partner=rss",
+   "na_pauta_desde": "2027-01-01T17:45:39Z",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-deslocam-equipamentos-militares-para-possivel-novo-ataque-a-cuba-diz-jornal.shtml",
    "editoria": "america_latina",
-   "nota": 5,
+   "nota": 4,
    "esquentou": false,
    "lente": [],
    "ia": {
@@ -307,40 +253,70 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Cuba reconhece fabricação de drones após ataque dos EUA.",
+    "motivo": "Ameaça militar contínua dos EUA contra Cuba.",
     "soma": 4
    }
   },
   {
-   "manchete": "Sindicato convoca assembleia com BR7 para discutir greve em São Bernardo",
+   "manchete": "Inmet emite aviso de perigo para tempestade neste sábado",
    "secoes": [
-    "C-nacional"
+    "A"
    ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2027-01-02T16:37:46Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFUzUm5sZ0hZbHRaZTVTVVNHeHVYR3RxUjlkcC1UNkhQYzBNM0p4S3NHZ2JhNmYwV2Fta3RxVTI5ZGJMZU5qNmtkbGlJRkI1OV9FTjdtb1hvTS02MkxURDFaTnR4SzdDb09pVXI2VXVnaUF6dnhTc1gxNW5Na3RCNFRqX21uRXVZRGpJOF9HNEJZVjFaZ3QxZndXalJ0TU1rTFBjZERBN0RYRVl2NzdVRGktZw?oc=5",
-   "editoria": "economia",
+   "veiculos": 6,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-01T21:09:04Z",
+   "link": "https://iclnoticias.com.br/inmet-aviso-de-perigo-tempestade-21-estados/",
+   "editoria": "gerais",
    "nota": 3,
    "esquentou": false,
-   "lente": [
-    "greve"
-   ]
+   "lente": []
   },
   {
-   "manchete": "Fumaça de queimadas leva Santarém a suspender atividades de lazer em espaços públicos",
+   "manchete": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
    "secoes": [
-    "C-pesquisa"
+    "A"
    ],
-   "veiculos": 2,
-   "veiculos_3h": 2,
-   "na_pauta_desde": "2027-01-02T16:26:56Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbGlFdW9WZGpRdm4xd2VQckpOamxsck1nNFZ1cVNuNFR0WHM3LVBwcmVTemJZX0hZVU53WF9sRkdWSm92V29KVE81dWROdGx3LXVXcEN6Z200V0NKbDRHYXBrNUJ6N2tWMEFIZGJLWm96bmU3SmxOQXZZWHFQX3cyY2ZPak1raXdPbDZYaGxWQVhDRTNiZEhGZElWSVpSd3g4NDhwZE1Zd1h2SEh4WUVMemJzTFJzWVd3?oc=5",
+   "veiculos": 3,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-01T22:09:29Z",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2027/01/brb-segue-com-pix-fora-do-ar-pelo-3o-dia-seguido-apos-ocorrencia-de-seguranca.shtml",
    "editoria": "gerais",
    "nota": 3,
    "esquentou": false,
    "lente": [
-    "queimada"
+    "banco"
+   ]
+  },
+  {
+   "manchete": "Famílias com jovens com câncer terão prioridade na moradia; veja a regra",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-02T17:11:28Z",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DLTNwREl2aTV5Ym16eC1QX1NzRGx4RDFMT21GX2pmMkRRTXlKa2tPV0VhMnJVaVF6S190UVNndWEyRHJRUTBReUpfRTRHRHllUHRNRmpWUHB6bUloOFJCU2RTNGhXeDVoanpsWVhWdVdqdw?oc=5",
+   "editoria": "saude",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "moradia"
+   ]
+  },
+  {
+   "manchete": "STJ determina que Norte Energia forneça água e alimentos a aldeias indígenas no Pará",
+   "secoes": [
+    "C-nacional"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-02T14:24:23Z",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14WEdkUFlLcWJyM09EWmpEcGlfNkhhUkx3MmxmX3M5TWxCTjhDWk1DaHdRaF9BUmw1R2VLMmRKUnotcnI1Tk1USmpEUWN5QlA0TzZqa0k0NXk1RlB5ZWwtZmFIV2o5QUJKOVY2TWxranlZWlhQUmxN?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "indigena"
    ]
   },
   {
@@ -376,12 +352,28 @@
    ]
   },
   {
+   "manchete": "Três parlamentares disputam a presidência do Senado em 2027",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-02T17:11:28Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhoeGJONnZab0tSbldYT0NZRmZXM2k0UDFZUzdub2hSWEFBbnFVNVQ2dGd3NmRuUklCNWYwT1pwdmx0RzFNUk9kRk9oam9aQy10a193S0pjWkRlb1N0TjRpMFRFdldNX20wMTNTblpxU1NmSzUzNkV0ODBwS0diWTJyNWlvX29xd3Z1YWNqamUwRTFIRVlKYjFzakV4cEU?oc=5",
+   "editoria": "politica",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "pl"
+   ]
+  },
+  {
    "manchete": "Tia Fausta, uma poética quilombola no Sesc Ver-o-Peso: entrada gratuita",
    "secoes": [
     "D-terra"
    ],
    "veiculos": 1,
-   "veiculos_3h": 1,
+   "veiculos_3h": 0,
    "na_pauta_desde": "2027-01-02T14:24:23Z",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFlBODJGRTZ5ZjRtLW4xSnBvLTVkZ05BRm1jNWVqR1lzbHF5cC1nZ2VWVXlXb2ZOM2dYWDBLQUFKUGlwTXpuUmtjTGJ6anY2MklMRmZNOTFoaUxwLWMxYjB0eWdsdGNRdC14ZEEzOFVBZ0p0VENXeElFdmtsN1J1QUxYZGtjR19feHRwSWJHRjExOFVpR2FkU3JSVFo2MlV4TGZfRW1R?oc=5",
    "editoria": "roca",
@@ -390,9 +382,71 @@
    "lente": [
     "quilombola"
    ]
+  },
+  {
+   "manchete": "Cesta básica subiu 29,2% ao longo de 2026 em Londrina",
+   "secoes": [
+    "D-terra"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-01T15:09:03Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnczbG1wYm1JZUJTUG94N2VFajdfNHNXZGNfNzd1TEkwUGtkWnluS2JmdjVSV3VRU0xlbUhJWlFNRWFpQTVmQ3dNSGlMcFF2eU9ESjNGQjhoQklJX2Z1UDlZYmRKZWVqYkMteEwyaUdoUlRLOTBZRHpBbHdtTm9sNlViUm53cXRCTTlGUmp2eTE?oc=5",
+   "editoria": "roca",
+   "nota": 3,
+   "esquentou": false,
+   "lente": [
+    "cesta basica"
+   ]
+  },
+  {
+   "manchete": "Aos 81 anos, Lula segue como o líder mais velho do G20 em 2027",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-01T22:54:43Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZFhYY3RCUmMxbGN5RUpEQ2lQWk9fZGhXU1NrVmJIR2p6WkJNSTRCVnQya2pQZnI3czdHMzMxVS0xeVZHMjdVa3R3cC11TlBGWHBmMFlVVGljd1liLXZ6RzZ0OWFZWk5HaFJ2R3B2UFpBR2VjY1FEeEFnN0xjcFhrM0MyNm9UT0RRTjE0anVQZUtmXzBaQlExV0MxRHFlMFFscWRWenhKSQ?oc=5",
+   "editoria": "gerais",
+   "nota": 2,
+   "esquentou": false,
+   "lente": []
+  },
+  {
+   "manchete": "Janja anuncia 170 delegações internacionais para a posse de Lula",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-01T13:11:13Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXZPbG9LVWgwbWh2enFNdnl3QzE3M0RPWU8tUVBPZ1BjWmFqNnJrcWZqM1BMVzl2YXBqRGp4RjluR0RUYURsWEZGUjkzclhvVm1TbVE1djRBT1Z0RVk0WXJJbVYzbjE2MWlJaUtoNktuZDg2TUdVLUlpU0IxOEhNcjFQZV9IYlVKU0doRFR4N1pPOENHZ3BUb1d2MjdKZ3FKWUJTZXJQVUY?oc=5",
+   "editoria": "gerais",
+   "nota": 2,
+   "esquentou": false,
+   "lente": []
   }
  ],
  "rebaixados": [
+  {
+   "manchete": "Trump destrói o tabuleiro geopolítico antes de perder o Congresso: da Venezuela a Cuba e Irã",
+   "veiculos": 2,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-02T17:11:28Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 2,
+    "V": 1,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Análise geopolítica ampla da atuação de Trump.",
+    "soma": 3
+   }
+  },
   {
    "manchete": "Funai aprova estudos para delimitar Terra Indígena Kalankó em Alagoas",
    "veiculos": 2,
@@ -408,6 +462,24 @@
     "repetido": false,
     "risco": "",
     "motivo": "Avanço na demarcação de terra indígena em Alagoas.",
+    "soma": 3
+   }
+  },
+  {
+   "manchete": "Posse de governadores em 2027: rombo nas contas e tensão com o Planalto marcam o início dos mandatos",
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-01T17:11:05Z",
+   "esquentou": false,
+   "ia": {
+    "editoria": "politica",
+    "I": 2,
+    "V": 1,
+    "P": 2,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Posse de governadores e crise fiscal nos estados.",
     "soma": 3
    }
   },
@@ -448,10 +520,10 @@
    }
   },
   {
-   "manchete": "MS Mantém Benefícios De ICMS Para Cesta Básica E Medicamentos",
+   "manchete": "Celina promete \"choque de gestão\" com plano de demissão voluntária no BRB",
    "veiculos": 2,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2027-01-02T01:11:30Z",
+   "veiculos_3h": 2,
+   "na_pauta_desde": "2027-01-02T15:12:27Z",
    "esquentou": false,
    "ia": {
     "editoria": "economia",
@@ -461,14 +533,14 @@
     "formato": "feed",
     "repetido": false,
     "risco": "",
-    "motivo": "Manutenção de benefícios de ICMS para cesta básica e remédios.",
+    "motivo": "Plano de demissão no BRB afeta servidores locais.",
     "soma": 3
    }
   },
   {
    "manchete": "Presidente do STF propõe reunião da Comissão de Regimento para buscar consenso sobre propostas de alteração regimental",
-   "veiculos": 39,
-   "veiculos_3h": 28,
+   "veiculos": 42,
+   "veiculos_3h": 30,
    "na_pauta_desde": "2027-01-02T12:15:31Z",
    "esquentou": true,
    "ia": {
@@ -484,9 +556,27 @@
    }
   },
   {
+   "manchete": "Opinion | Democrats, Trump and War Powers",
+   "veiculos": 10,
+   "veiculos_3h": 3,
+   "na_pauta_desde": "2027-01-01T11:10:19Z",
+   "esquentou": true,
+   "ia": {
+    "editoria": "america_latina",
+    "I": 1,
+    "V": 1,
+    "P": 1,
+    "formato": "feed",
+    "repetido": false,
+    "risco": "",
+    "motivo": "Opinião internacional em inglês sem foco direto no Brasil.",
+    "soma": 2
+   }
+  },
+  {
    "manchete": "Kicillof asistirá a la asunción de Lula: qué otros dirigentes de la oposición concurrirán",
-   "veiculos": 30,
-   "veiculos_3h": 5,
+   "veiculos": 28,
+   "veiculos_3h": 1,
    "na_pauta_desde": "2027-01-02T16:37:46Z",
    "esquentou": true,
    "ia": {
@@ -502,139 +592,453 @@
    }
   },
   {
-   "manchete": "Alguns benefícios do INSS não exigem biometria até junho de 2027. Saiba quais",
-   "veiculos": 13,
-   "veiculos_3h": 5,
-   "na_pauta_desde": "2027-01-02T14:24:23Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "economia",
-    "I": 1,
-    "V": 1,
-    "P": 1,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Informação de serviço burocrático sobre prazos de biometria para segurados do INSS.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "OPERAÇÃO POSSE PRESIDENCIAL: PRF coordena escolta de autoridades e reforça a segurança nas rodovias federais de acesso ao DF",
-   "veiculos": 6,
-   "veiculos_3h": 4,
-   "na_pauta_desde": "2027-01-02T16:37:46Z",
-   "esquentou": true,
-   "ia": {
-    "editoria": "politica",
-    "I": 1,
-    "V": 1,
-    "P": 0,
-    "formato": "feed",
-    "repetido": false,
-    "risco": "",
-    "motivo": "Operação de trânsito e segurança para posse.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Incêndio atinge edificação comercial em Fortaleza",
+   "manchete": "Polêmicas da Copa do Mundo, crime organizado e Master lideraram repercussão nas redes em 2026",
    "veiculos": 3,
-   "veiculos_3h": 3,
-   "na_pauta_desde": "2027-01-02T14:24:23Z",
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-02T00:24:30Z",
    "esquentou": false,
    "ia": {
     "editoria": "gerais",
     "I": 1,
     "V": 1,
-    "P": 0,
+    "P": 1,
     "formato": "feed",
     "repetido": false,
-    "risco": "Tragédia com vítimas",
-    "motivo": "Incêndio local sem grande repercussão política.",
-    "soma": 2
-   }
-  },
-  {
-   "manchete": "Novo salário mínimo sobe para R$ 1.743 e beneficia aposentados e pensionistas do INSS",
-   "veiculos": 4,
-   "veiculos_3h": 0,
-   "na_pauta_desde": "2027-01-01T16:24:57Z",
-   "esquentou": false,
-   "ia": {
-    "editoria": "economia",
-    "I": 3,
-    "V": 3,
-    "P": 1,
-    "formato": "reels",
-    "repetido": true,
     "risco": "",
-    "motivo": "Tema já publicado sobre o novo salário mínimo.",
-    "soma": 6
+    "motivo": "Retrospectiva vaga de redes sociais sem fato novo.",
+    "soma": 2
    }
   }
  ],
- "obrigatorios": [],
- "descartados_mais_quentes": [
+ "obrigatorios": [
   {
-   "manchete": "Brasil monitora nova onda de ataques dos EUA e de Israel ao Irã",
-   "veiculos": 164,
-   "veiculos_3h": 128,
-   "motivo": "sem editoria"
+   "manchete": "Ataques dos EUA e de Israel contra o Irã acendem a guerra no Oriente Médio",
+   "secoes": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "veiculos": 239,
+   "veiculos_3h": 183,
+   "na_pauta_desde": "2027-01-01T11:10:19Z",
+   "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/ataques-dos-eua-e-de-israel-contra-o-ira-acendem-a-guerra-no-oriente-medio.htm",
+   "editoria": null,
+   "nota": null,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T16:07:07Z",
+    "legenda": "Um vídeo divulgado por agências internacionais de notícias neste sábado (2) mostra um ataque com drone contra um prédio da embaixada dos Estados Unidos em Bagdá",
+    "link": "https://www.instagram.com/reel/DhsxHvCBwG3/"
+   },
+   "triagem": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "EUA e Israel voltam a atacar o Irã, e Trump sugere 50% de chances de que líder supremo foi morto",
-   "veiculos": 35,
-   "veiculos_3h": 12,
-   "motivo": "fora: crime ou tragedia (morto)"
+   "manchete": "Aos 81 anos, Lula segue como o líder mais velho do G20 em 2027",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-01T22:54:43Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZFhYY3RCUmMxbGN5RUpEQ2lQWk9fZGhXU1NrVmJIR2p6WkJNSTRCVnQya2pQZnI3czdHMzMxVS0xeVZHMjdVa3R3cC11TlBGWHBmMFlVVGljd1liLXZ6RzZ0OWFZWk5HaFJ2R3B2UFpBR2VjY1FEeEFnN0xjcFhrM0MyNm9UT0RRTjE0anVQZUtmXzBaQlExV0MxRHFlMFFscWRWenhKSQ?oc=5",
+   "editoria": "gerais",
+   "nota": 2,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T12:01:58Z",
+    "legenda": "⚡ O presidente Lula começa 2027, aos 81 anos, como o líder mais velho do G20, o grupo das maiores economias do mundo. A posse do quarto mandato é na terça-feira",
+    "link": "https://www.instagram.com/p/DhsU-LyBLRf/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T14:34:12Z",
+    "legenda": "_ailtonkrenak 🔥💭",
+    "link": "https://www.instagram.com/p/Dhsmh9yO-fV/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Janja anuncia 170 delegações internacionais para a posse de Lula",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-01T13:11:13Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXZPbG9LVWgwbWh2enFNdnl3QzE3M0RPWU8tUVBPZ1BjWmFqNnJrcWZqM1BMVzl2YXBqRGp4RjluR0RUYURsWEZGUjkzclhvVm1TbVE1djRBT1Z0RVk0WXJJbVYzbjE2MWlJaUtoNktuZDg2TUdVLUlpU0IxOEhNcjFQZV9IYlVKU0doRFR4N1pPOENHZ3BUb1d2MjdKZ3FKWUJTZXJQVUY?oc=5",
+   "editoria": "gerais",
+   "nota": 2,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T14:11:19Z",
+    "legenda": "⚡ A equipe de segurança da Presidência avalia se Lula deve desfilar em carro aberto ou fechado na posse de terça-feira (5), segundo a Folha de S.Paulo. O tradic",
+    "link": "https://www.instagram.com/p/Dhsj0_nBuzo/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Mais de 40 mil imóveis iniciam 2027 sem luz no Rio de Janeiro",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 8,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-01T11:10:19Z",
+   "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/mais-de-40-mil-imoveis-iniciam-2027-sem-luz-no-rio-de-janeiro.shtml",
+   "editoria": "gerais",
+   "nota": 3,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T14:07:07Z",
+    "legenda": "⚡ O Rio de Janeiro começou 2027 no escuro e no calor: na sexta-feira (1º), 39,8 mil clientes da Light permaneciam sem energia na cidade, alguns há mais de 48 ho",
+    "link": "https://www.instagram.com/p/DhsjXosBroZ/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Três parlamentares disputam a presidência do Senado em 2027",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-02T17:11:28Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhoeGJONnZab0tSbldYT0NZRmZXM2k0UDFZUzdub2hSWEFBbnFVNVQ2dGd3NmRuUklCNWYwT1pwdmx0RzFNUk9kRk9oam9aQy10a193S0pjWkRlb1N0TjRpMFRFdldNX20wMTNTblpxU1NmSzUzNkV0ODBwS0diWTJyNWlvX29xd3Z1YWNqamUwRTFIRVlKYjFzakV4cEU?oc=5",
+   "editoria": "politica",
+   "nota": 3,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T12:03:49Z",
+    "legenda": "⚡ Três nomes disputam a presidência do Senado: o atual presidente, Davi Alcolumbre (União Brasil-AP), que tenta a reeleição, Rogério Marinho (PL-RN) e Tereza Cr",
+    "link": "https://www.instagram.com/p/DhsVL_KBXrf/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-01T15:09:03Z",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2027/01/por-que-a-partir-desta-sexta-quem-completar-18-anos-nunca-mais-podera-comprar-cigarros-no-reino-unido.shtml",
+   "editoria": null,
+   "nota": null,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T14:06:02Z",
+    "legenda": "⚡ Quem procura o primeiro emprego começa 2027 com uma porta nova: a Lei nº 15.601/2026 criou o contrato de primeiro emprego na CLT para jovens de 18 a 29 anos q",
+    "link": "https://www.instagram.com/p/DhsjJfhhNxY/"
+   },
+   "triagem": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T03:07:09Z",
+    "legenda": "🔥💭",
+    "link": "https://www.instagram.com/p/DhrX64Wgkis/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Virada do ano no Rio registrou 87 ocorrências policiais",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-01T11:10:19Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2NIbU9yb0VTSTZKZVNCMTg5ckVoU3ZmcFNXODRZMXhRWVVXOHV1M1RBRWs1ZmVxZl9sYzR0cDhBZlU4M0ZSUzA0ZF96bkJXaGNIVWE0R2ZJbUVGbnRHNU9EdjFZcnRTOS1Dc1NYekNjVGcxUzdoOGJZcHBXdHNkNHM2N3dUc3M1ckdlcTBqQ2czVDluSXZfaGROQWg5MG5ELWNMUzRqZUJLZzBEcVU5LVBHV0rSAboBQVVfeXFMUFhFeHZHUkk3b09tUGpLcWJwTnhGQm41M1VRcTVNNnJPMk5iRlRQOEFMbjVrTlFWMnAtcTVtYVpzOThLNl9LVGRseFQ2eG0tTjM3U2drWS14a1pGMVB4LXQtSkhtdjVvM2J0U3RsS3dDckwxRHNyaVh1U2hXVFpfS251eXZIQkhYWDFBczMxTmZxT0NSYlVrS0tBVURVa1hiRktsSE1FUW4wYTZBUTFya25lbWxHdU1lMUZn?oc=5",
+   "editoria": "gerais",
+   "nota": 2,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T14:08:14Z",
+    "legenda": "⚡ A virada do ano no Rio de Janeiro reuniu 5 milhões de pessoas nos 13 palcos montados pela prefeitura, segundo o balanço da Riotur. Só em Copacabana, foram 2,6",
+    "link": "https://www.instagram.com/p/DhsjgNUBYH1/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 2,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T13:17:49Z",
+    "legenda": "As mentiras de Donald Trump para tentar justificar o injustificável. 🎥 gabriel.vera.lopes",
+    "link": "https://www.instagram.com/reel/DhsdghHsjBh/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-01T22:09:29Z",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2027/01/brb-segue-com-pix-fora-do-ar-pelo-3o-dia-seguido-apos-ocorrencia-de-seguranca.shtml",
+   "editoria": "gerais",
+   "nota": 3,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T11:56:39Z",
+    "legenda": "⚡ O Banco de Brasília (BRB) completou três dias seguidos com o serviço de Pix indisponível para envio, segundo o Jornal de Brasília. A instabilidade está relaci",
+    "link": "https://www.instagram.com/p/DhsUbI_hBnU/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T14:46:52Z",
+    "legenda": "Aquele formatinho que amamos!",
+    "link": "https://www.instagram.com/p/Dhsn-YOu_Ck/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": "gerais",
+   "nota": 1,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T12:21:44Z",
+    "legenda": "conceicaoevaristooficial 🔥💭",
+    "link": "https://www.instagram.com/p/DhsXXYMMzoC/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": null,
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 0,
+   "veiculos_3h": 0,
+   "na_pauta_desde": null,
+   "link": null,
+   "editoria": null,
+   "nota": null,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T12:05:45Z",
+    "legenda": "⚡ Dezenas de pessoas morreram e outras estão desaparecidas depois que avalanches sepultaram uma vila remota no vale de Gurez, nos Himalaias indianos, segundo in",
+    "link": "https://www.instagram.com/p/DhsVbP_s1LZ/"
+   },
+   "triagem": "fora: crime ou tragedia (desaparecid)"
+  },
+  {
+   "manchete": "Dois em cada três motoristas e entregadores de aplicativo dizem não ter reserva financeira, aponta pesquisa",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 1,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-02T17:11:28Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2027/01/dois-em-cada-tres-motoristas-e-entregadores-de-aplicativo-dizem-nao-ter-reserva-financeira-aponta-pesquisa.shtml",
+   "editoria": "gerais",
+   "nota": 2,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T11:59:52Z",
+    "legenda": "⚡ Dois em cada três motoristas e entregadores de aplicativo (66,4%) dizem não ter dinheiro guardado para pagar as contas se precisarem parar de trabalhar, segun",
+    "link": "https://www.instagram.com/p/DhsU0NbhQTI/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Inmet emite aviso de perigo para tempestade neste sábado",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 6,
+   "veiculos_3h": 1,
+   "na_pauta_desde": "2027-01-01T21:09:04Z",
+   "link": "https://iclnoticias.com.br/inmet-aviso-de-perigo-tempestade-21-estados/",
+   "editoria": "gerais",
+   "nota": 3,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T03:03:10Z",
+    "legenda": "O Instituto Nacional de Meteorologia (Inmet) colocou 21 estados brasileiros sob alerta amarelo de perigo potencial para tempestades neste sábado (2). A previsão",
+    "link": "https://www.instagram.com/p/DhrXb_JApJh/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Posse de governadores em 2027: rombo nas contas e tensão com o Planalto marcam o início dos mandatos",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 2,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-01T17:11:05Z",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNHZLMFlUMnc5VXpFc3ppS0hBV2NzVllidGhjcTFNSDNiblg0MzZOMTk1QjhXUWVieEZwRXE4eWx6X3lPREZoTHppVWxEMEptX3R3bXljYTNvMUUtQk4wV2U0RE9MWE5GUUlwWEtoT3daMFpkYzhjUF95Nm5XWTV5MF9lSllnYjNqbnNXd01GUEpFcFhzend6TGN3WW1fMGpPRDIyS1FIbFM5N3JtQ2RYLWNPWTFTclhzNll0UnJ4Ql91MThkTmtrb1JsU3JkZ25peWp3YVNmckZEbkY5UGc?oc=5",
+   "editoria": "politica",
+   "nota": 4,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T14:09:29Z",
+    "legenda": "⚡ Os governadores eleitos em 2026 tomam posse na quarta-feira (6) diante de um desafio comum: as contas dos estados no limite. A nova data, um dia depois da pos",
+    "link": "https://www.instagram.com/p/DhsjosdBeWB/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "Polêmicas da Copa do Mundo, crime organizado e Master lideraram repercussão nas redes em 2026",
+   "secoes": [
+    "A"
+   ],
+   "veiculos": 3,
+   "veiculos_3h": 0,
+   "na_pauta_desde": "2027-01-02T00:24:30Z",
+   "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2027/01/polemicas-da-copa-do-mundo-crime-organizado-e-master-lideraram-repercussao-nas-redes-em-2026.shtml",
+   "editoria": "politica",
+   "nota": 5,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T14:12:58Z",
+    "legenda": "⚡ O escândalo do Banco Master, a Copa do Mundo e o crime organizado foram os temas que dominaram as redes sociais brasileiras em 2026, segundo levantamento da c",
+    "link": "https://www.instagram.com/p/DhskBP2BjkC/"
+   },
+   "triagem": "candidato"
+  },
+  {
+   "manchete": "EUA lançam pela primeira vez no Irão a \"Mãe de Todas as Bombas\"",
+   "secoes": [
+    "A",
+    "B"
+   ],
+   "veiculos": 24,
+   "veiculos_3h": 6,
+   "na_pauta_desde": "2027-01-02T11:09:05Z",
+   "link": "https://www.gazetadopovo.com.br/mundo/promotoria-do-ira-proibe-filmar-alvos-atacados-e-usar-starlink-eua-teriam-lancado-a-moab/",
+   "editoria": null,
+   "nota": null,
+   "parceiro": {
+    "perfil": "brasilforadacaverna",
+    "quando": "2027-01-02T16:40:47Z",
+    "legenda": "⚡ Os Estados Unidos usaram pela primeira vez nesta guerra a GBU-43/B MOAB, a “mãe de todas as bombas”, considerada a a maior bomba convencional do arsenal estad",
+    "link": "https://www.instagram.com/p/Dhs02mShSvH/"
+   },
+   "triagem": "fora: internacional sem Brasil nem América Latina"
+  }
+ ],
+ "descartados_mais_quentes": [
+  {
+   "manchete": "Ataques dos EUA e de Israel contra o Irã acendem a guerra no Oriente Médio",
+   "veiculos": 239,
+   "veiculos_3h": 183,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Irã nega morte Mojtaba Khamenei, líder supremo do país e um dos alvo dos EUA e Israel",
+   "veiculos": 62,
+   "veiculos_3h": 26,
+   "motivo": "fora: crime ou tragedia (morte)"
   },
   {
    "manchete": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
-   "veiculos": 33,
-   "veiculos_3h": 4,
+   "veiculos": 31,
+   "veiculos_3h": 7,
    "motivo": "repetido (20270101-1515-ldo-veto-congresso)"
   },
   {
    "manchete": "Lula sustituye a Marina Silva por Jorge Viana en Medio Ambiente",
-   "veiculos": 31,
+   "veiculos": 30,
    "veiculos_3h": 5,
    "motivo": "sem editoria"
   },
   {
-   "manchete": "Ataque dos EUA e Israel tenta enterrar programa nuclear do Irã",
-   "veiculos": 31,
-   "veiculos_3h": 4,
-   "motivo": "fora: internacional sem Brasil nem América Latina"
-  },
-  {
    "manchete": "EUA lançam pela primeira vez no Irão a \"Mãe de Todas as Bombas\"",
-   "veiculos": 26,
-   "veiculos_3h": 4,
+   "veiculos": 24,
+   "veiculos_3h": 6,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Donald Trump afirmó que EE.UU. atacó a Irán con misiles y drones",
-   "veiculos": 22,
-   "veiculos_3h": 10,
+   "manchete": "EUA e Israel lançam novos ataques aéreos contra o Irã; Teerã promete resposta 'esmagadora e decisiva'",
+   "veiculos": 17,
+   "veiculos_3h": 2,
    "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Trégua de Ano-Novo: 6 civis mortos e 10 mil violações",
-   "veiculos": 21,
-   "veiculos_3h": 5,
-   "motivo": "fora: crime ou tragedia (mortos)"
+   "manchete": "Ucrânia e Rússia trocam acusações de violações de cessar-fogo",
+   "veiculos": 16,
+   "veiculos_3h": 3,
+   "motivo": "fora: internacional sem Brasil nem América Latina"
   },
   {
-   "manchete": "Justiça mantém prisão de piloto de lancha após morte de goleiro do Santos",
-   "veiculos": 20,
-   "veiculos_3h": 5,
-   "motivo": "fora: esporte (goleiro)"
+   "manchete": "Maquiador de famosos é encontrado morto em frente a hospital em SP",
+   "veiculos": 15,
+   "veiculos_3h": 8,
+   "motivo": "fora: crime ou tragedia (morto)"
   },
   {
    "manchete": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-   "veiculos": 17,
-   "veiculos_3h": 9,
+   "veiculos": 14,
+   "veiculos_3h": 6,
    "motivo": "fora: internacional sem Brasil nem América Latina"
+  },
+  {
+   "manchete": "Gleisi Hoffmann revela cirurgia de emergência para retirar tumor no intestino",
+   "veiculos": 12,
+   "veiculos_3h": 2,
+   "motivo": "sem editoria"
   }
  ]
 }
